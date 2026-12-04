@@ -48,7 +48,7 @@ CASES = [
 
 def run_case(src, rel, fn, repin):
     with tempfile.TemporaryDirectory() as t:
-        for k in b.PINS:
+        for k in list(b.PINS) + list(b.CODE_PINS):
             os.makedirs(os.path.dirname(os.path.join(t, k)) or t, exist_ok=True)
             shutil.copy2(os.path.join(src, k), os.path.join(t, k))
         p = os.path.join(t, rel)
@@ -89,7 +89,20 @@ def main():
             rej, msg = run_case(a.inputs, rel, fn, repin)
             if not repin:
                 rej = rej and "pin" in msg
+            else:
+                rej = rej and "pin" not in msg and "research code" not in msg
             print("%-6s %s [%s]: %s" % ("PASS" if rej else "FAIL", name, "repinned" if repin else "pinned", msg)); ok &= rej
+    # a changed research script must be rejected by its recorded identity
+    with tempfile.TemporaryDirectory() as td:
+        for k in list(b.PINS) + list(b.CODE_PINS):
+            os.makedirs(os.path.dirname(os.path.join(td, k)), exist_ok=True)
+            shutil.copy2(os.path.join(a.inputs, k), os.path.join(td, k))
+        open(os.path.join(td, "petrol-case/code/cpi_deciles.py"), "a").write("\n# changed\n")
+        try:
+            b.render(td); good = False; msg = "accepted"
+        except b.Fail as e:
+            good = "research code" in str(e); msg = str(e)
+        print("%-6s changed research script rejected: %s" % ("PASS" if good else "FAIL", msg)); ok &= good
     # output tampering must fail --check, without writing tracked files
     with tempfile.TemporaryDirectory() as t:
         for rel in b.OUTPUTS:

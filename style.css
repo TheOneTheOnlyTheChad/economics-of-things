@@ -68,3 +68,10 @@ table.wide th,table.wide td{padding:5px 6px}
 details.explain{border:1px solid var(--line);padding:8px 12px;margin:12px 0}
 details summary{cursor:pointer;font-weight:500}
 .scroll tbody th[scope="row"]{white-space:nowrap}
+.prov{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}
+.prov h3{font:600 15px/1.3 var(--display);letter-spacing:.04em;margin:6px 0}
+.prov dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 12px;margin:0;font-size:12px}
+.prov dt{color:var(--dim)}
+.prov dd{margin:0;min-width:0;overflow-wrap:anywhere}
+@media (max-width:480px){.prov dl{grid-template-columns:minmax(0,1fr)}.prov dd{margin-bottom:4px}}
+.prov code,.src code{word-break:break-all}

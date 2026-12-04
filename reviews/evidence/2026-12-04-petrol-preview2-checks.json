@@ -1,0 +1,76 @@
+{
+ "tool": "Playwright Chromium + axe-core 4 (wcag2a, wcag2aa, wcag21aa, best-practice)",
+ "pages": {
+  "petrol.html": {
+   "scrollWidth_at_1280": 1280,
+   "scrollWidth_at_640": 640,
+   "scrollWidth_at_390": 390,
+   "axe_violations": [],
+   "axe_passes": 47,
+   "tab_stops_one_cycle": 41,
+   "tab_stops_by_tag": {
+    "A": 38,
+    "DIV": 2,
+    "SUMMARY": 1
+   },
+   "tab_stops_without_outline": [],
+   "script_elements": 0
+  },
+  "provenance.html": {
+   "scrollWidth_at_1280": 1280,
+   "scrollWidth_at_640": 640,
+   "scrollWidth_at_390": 390,
+   "axe_violations": [],
+   "axe_passes": 34,
+   "tab_stops_one_cycle": 39,
+   "tab_stops_by_tag": {
+    "A": 39
+   },
+   "tab_stops_without_outline": [],
+   "script_elements": 0
+  },
+  "index.html": {
+   "scrollWidth_at_1280": 1280,
+   "scrollWidth_at_640": 640,
+   "scrollWidth_at_390": 390,
+   "axe_violations": [],
+   "axe_passes": 32,
+   "tab_stops_one_cycle": 6,
+   "tab_stops_by_tag": {
+    "A": 6
+   },
+   "tab_stops_without_outline": [],
+   "script_elements": 0
+  },
+  "sources.html": {
+   "scrollWidth_at_1280": 1280,
+   "scrollWidth_at_640": 640,
+   "scrollWidth_at_390": 390,
+   "axe_violations": [],
+   "axe_passes": 33,
+   "tab_stops_one_cycle": 36,
+   "tab_stops_by_tag": {
+    "A": 36
+   },
+   "tab_stops_without_outline": [],
+   "script_elements": 0
+  }
+ },
+ "petrol_first_load_local": [
+  {
+   "url": "style.css?v=202612041321",
+   "decoded": 5083,
+   "gzip6_estimate": 1770
+  },
+  {
+   "url": "assets/brand/eot-mark.svg",
+   "decoded": 372,
+   "gzip6_estimate": 249
+  },
+  {
+   "url": "petrol.html",
+   "decoded": 39656,
+   "gzip6_estimate": 10137
+  }
+ ]
+}

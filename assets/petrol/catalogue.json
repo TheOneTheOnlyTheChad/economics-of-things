@@ -84,14 +84,57 @@
  },
  "rounding": {
   "rounding_range": "input-rounding bounds, not confidence intervals",
-  "shares": "rounded to 0.1%",
+  "shares": "rounded to 0.1%, except pump rounding shown to 0.001% (its share is about -0.0075%)",
   "cef_rounding_line": "0.680 over/under-recovery rounding + 0.22 adjustment-table pump rounding"
  },
+ "method": {
+  "source": "SRC-022",
+  "title": "Stats SA, Consumer Price Index: Sources and Methods 2026 (Report 01-41-01)",
+  "sections": "sections 8.1.1 and 8.2.3 (index formula and additive contributions); section 4.3 and Annexure 1 (fuel and lubricants hierarchy)",
+  "url": "https://www.statssa.gov.za/publications/Report-01-41-01/Report-01-41-012026.pdf"
+ },
+ "research_code": [
+  {
+   "path": "petrol-case/code/reconcile.py",
+   "bytes": 4243,
+   "sha256": "7ffdad8db8d4d8ac97845e599048018acdf96523dce2e98e9c8e3b7086698b3d"
+  },
+  {
+   "path": "petrol-case/code/parse_releases.py",
+   "bytes": 5893,
+   "sha256": "3e82de37648a329b9274dd86b8647fbb2e92cfdef42271e0f92d015e599d9a5a"
+  },
+  {
+   "path": "petrol-case/code/reconcile_monthly.py",
+   "bytes": 14180,
+   "sha256": "177b376f0dc1ecca29e6ba5a95c3a5ea2ea39faad58f8387ce26fd752b25902f"
+  },
+  {
+   "path": "petrol-case/code/cpi_fuel_series_v1_1.py",
+   "bytes": 14971,
+   "sha256": "cb7bbe3955ee229b3476fa331750cf08906decbf53a501d03c8de2e4092cbf0e"
+  },
+  {
+   "path": "petrol-case/code/cpi_deciles.py",
+   "bytes": 8832,
+   "sha256": "80a7eadba84ae82a6151382fbd484841cf4833e941a9bcd226dc6370dfbc829a"
+  }
+ ],
+ "builder": {
+  "path": "tools/build_petrol_module.py",
+  "sha256": "c86528537360082cb8de563b70b2435bb2163142e5d8ef2c30dc1678e5897e2a"
+ },
+ "provenance": "provenance.html (public extract of the source register for the sources used)",
  "outputs": [
   {
    "path": "petrol.html",
-   "bytes": 39473,
-   "sha256": "c432ca5c85fe276ee35dcde4689b659ce876be7b5f5856fd4635384a1d00dc69"
+   "bytes": 39656,
+   "sha256": "e0f7423cea9ce8eaa8900d183efcf4b9dfe5a44af4c93c0adddc2f272cda37a4"
+  },
+  {
+   "path": "provenance.html",
+   "bytes": 27875,
+   "sha256": "7091a212fc7c59a38ef556ff9245bdfc26d180de764edd0575161a37d42ef30f"
   },
   {
    "path": "assets/petrol/petrol-module.json",

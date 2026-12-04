@@ -30,6 +30,18 @@ PINS = {
     "petrol-case/data/cpi_deciles_2026.csv": (2204, "01445d6a7dce1f0ee23ec1619faae7a2002cda00af8b04d868e1367fee86e704"),
     "GPT-CURRENT-SOURCE-REGISTER-2026-12-04.csv": (23681, "3849557cfd44804107aaf7b5180b9b334ab83352344bc4d2a9d5d3b912f05f7d"),
 }
+# research code that produced the pinned data files: verified by identity, recorded in the catalogue, not executed here
+CODE_PINS = {
+    "petrol-case/code/reconcile.py": (4243, "7ffdad8db8d4d8ac97845e599048018acdf96523dce2e98e9c8e3b7086698b3d"),
+    "petrol-case/code/parse_releases.py": (5893, "3e82de37648a329b9274dd86b8647fbb2e92cfdef42271e0f92d015e599d9a5a"),
+    "petrol-case/code/reconcile_monthly.py": (14180, "177b376f0dc1ecca29e6ba5a95c3a5ea2ea39faad58f8387ce26fd752b25902f"),
+    "petrol-case/code/cpi_fuel_series_v1_1.py": (14971, "cb7bbe3955ee229b3476fa331750cf08906decbf53a501d03c8de2e4092cbf0e"),
+    "petrol-case/code/cpi_deciles.py": (8832, "80a7eadba84ae82a6151382fbd484841cf4833e941a9bcd226dc6370dfbc829a"),
+}
+# sources behind the module (current source register); excluded: SRC-015, 018, 020, 021 (register: not used in calculations)
+USED_SOURCES = ["SRC-%03d" % i for i in list(range(1, 15)) + [16, 17, 19] + list(range(22, 37))]
+METHOD = {"source": "SRC-022", "title": "Stats SA, Consumer Price Index: Sources and Methods 2026 (Report 01-41-01)",
+          "sections": "sections 8.1.1 and 8.2.3 (index formula and additive contributions); section 4.3 and Annexure 1 (fuel and lubricants hierarchy)"}
 REVIEWS = {
     "pump price": ("petrol-case/CLAUDE-PETROL-CASE-STEP1-PUMP-PRICE-v1.1-2026-12-04.md", "petrol-case/GPT-PETROL-STEP1-REVIEW-2026-12-04.md"),
     "2026 adjustments": ("petrol-case/CLAUDE-PETROL-CASE-STEP2-MONTHLY-v1.1-2026-12-04.md", "petrol-case/GPT-PETROL-STEP2-V11-AND-STEP3-INTERIM-REVIEW-2026-12-04.md"),
@@ -46,7 +58,7 @@ RELEASES = ["CEF-2026-%s-Change-%s" % x for x in [
     ("07", "01-Jul-2026"), ("08", "05-Aug-2026"), ("09", "02-Sep-2026"), ("10", "07-Oct-2026"), ("11", "04-Nov-2026"), ("12", "02-Dec-2026")]]
 BASELINE = "CEF-2025-12-Change-03-Dec-2025"
 STATSSA_POLICY = "https://www.statssa.gov.za/?page_id=425"
-OUTPUTS = ["petrol.html", "assets/petrol/petrol-module.json", "assets/petrol/catalogue.json"]
+OUTPUTS = ["petrol.html", "provenance.html", "assets/petrol/petrol-module.json", "assets/petrol/catalogue.json"]
 
 
 class Fail(Exception):
@@ -75,6 +87,11 @@ def read_inputs(root):
         b = open(p, "rb").read()
         need(len(b) == size and hashlib.sha256(b).hexdigest() == sha, "input does not match its pin: " + rel)
         data[rel] = b.decode("utf-8")
+    for rel, (size, sha) in CODE_PINS.items():
+        p = os.path.join(root, rel)
+        need(os.path.isfile(p), "missing research code: " + rel)
+        b = open(p, "rb").read()
+        need(len(b) == size and hashlib.sha256(b).hexdigest() == sha, "research code does not match its recorded identity: " + rel)
     return data
 
 
@@ -199,8 +216,10 @@ def model(inp):
     slate = [dec(r["delta_slate_levy"], "slate") for r in rec]
     need(all(v == 0 for v in slate[:4]) and slate[4] == D("122.7"), "text claim: slate zero through April, 122.70 from May")
     need(eff_date(RELEASES[4]) == "2026-05-06", "text claim: May effective date")
-    for sid in ("SRC-033", "SRC-034", "SRC-035", "SRC-036"):
+    for sid in USED_SOURCES:
         need(sid in reg, "register: missing " + sid)
+        r = reg[sid]
+        need((r["retained_bytes"] == "yes") == bool(r["sha256"]) and (r["retained_bytes"] in ("yes", "no")), "register: retained/hash inconsistent for " + sid)
 
     return {"groups": [(lab, groups[g]) for g, lab in order], "litre_total": litre_total, "path": path, "split": split,
             "split_total": split_total, "rounding_parts": (cv["rounding_of_over_under_recoveries"], cv["cef_adjustment_table_pump_rounding"]),
@@ -375,7 +394,7 @@ def page(m):
     a = H.append
     a('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
       '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">\n'
-      '<link rel="stylesheet" href="style.css?v=202612041400">\n<link rel="icon" href="assets/brand/favicon.ico" sizes="16x16 32x32 48x48">\n'
+      '<link rel="stylesheet" href="style.css?v=202612041321">\n<link rel="icon" href="assets/brand/favicon.ico" sizes="16x16 32x32 48x48">\n'
       '<link rel="icon" href="assets/brand/eot-mark-small.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">\n'
       '<title>The Economics of Things — Petrol and inflation, 2026</title>\n'
       '<meta name="description" content="What a litre of petrol in Gauteng was made of on 2 December 2026, how its regulated price moved through 2026, and what fuel contributed to measured inflation, from official records.">\n'
@@ -455,7 +474,7 @@ def page(m):
     need(all(set(x["lowest"]) <= {1, 2} for x in dd), "text claim: lowest always D1 or D2")
     a('<p>Stats SA publishes CPI for ten household <b>expenditure</b> deciles: decile 1 spends least, decile 10 most. These are spending groups, not income or wealth groups. From Dec 2025 to Oct 2026 the highest-spending decile had the highest annual rate in %d of the 11 months, and the lowest rate was always decile 1 or 2. <span class="tag">Published Stats SA rates; rankings and gaps are our comparison</span></p>\n' % top10)
     a('<figure>%s<figcaption>Annual CPI inflation, %%. Decile 10 is a solid line, the all-urban headline dashed, decile 1 dotted.</figcaption></figure>\n' % chart_deciles(m))
-    a('<div class="scroll" role="region" aria-label="Decile table, scrolls sideways" tabindex="0"><table class="wide"><caption>Annual CPI inflation (%) by expenditure decile, all urban. The last two rows list every highest and lowest decile, ties included.</caption><thead><tr><th scope="col">Decile</th>')
+    a('<div class="scroll" role="region" aria-label="Decile table, scrolls sideways" tabindex="0"><table class="wide"><caption>Annual CPI inflation (%) by expenditure decile, all urban. The Highest and Lowest rows list every highest and lowest decile, ties included.</caption><thead><tr><th scope="col">Decile</th>')
     for x in dd:
         a('<th scope="col" class="n">%s</th>' % mlabel(x["month"]).replace(" 20", "&nbsp;\u2019"))
     a('</tr></thead><tbody>\n')
@@ -491,9 +510,56 @@ def page(m):
     a('<section id="credits" aria-labelledby="h-cred"><h2 id="h-cred">Sources and credits</h2>\n'
       '<p><b>Basic data: Statistics South Africa. Calculations and presentation: The Economics of Things; our own processing.</b> Stats SA allows its information to be applied with that acknowledgement (%s).</p>'
       '<p>Pump prices and price structures: the Central Energy Fund\'s monthly price-adjustment releases, linked in table B. We cite selected numbers and present our own calculations and charts; we don\'t host or copy CEF\'s documents. No reuse licence was found in the locations we checked, so that status is recorded as unknown.</p>'
-      '<p>Method and review: built from reviewed research notes, each independently reviewed, and checked by a build script against pinned input files. Full source list on the %s page.</p>'
+      '<p>Method: %s, %s. Built from independently reviewed research notes by a build script that checks every pinned input. Source identities and check scopes: %s.</p>'
       '<p>Data keeps its publishers\' terms. The site\'s code is licensed AGPL-3.0.</p></section>\n'
-      % (cite(STATSSA_POLICY, "Stats SA copyright and disclaimer"), '<a href="sources.html#petrol">Sources</a>'))
+      % (cite(STATSSA_POLICY, "Stats SA copyright and disclaimer"), cite(reg[METHOD["source"]]["source_url"], "Stats SA CPI Sources and Methods 2026"), METHOD["sections"].split(";")[0], '<a href="provenance.html">provenance</a>'))
+    a('</main>\n<footer>The Economics of Things · sister site of <a href="https://theonetheonlythechad.github.io/mother-earth/">Mother Earth</a> · code under AGPL-3.0</footer>\n</body>\n</html>\n')
+    return "".join(H)
+
+
+def route(sid, r):
+    if r["retained_bytes"] != "yes":
+        return "not retained"
+    if "cefgroup" in r["source_url"]:
+        return "browser download via Chad's Chrome"
+    if r["retrieval_record_sast"] >= "2026-12-04 09:35":
+        return "manual browser download by Chad"
+    return "not recorded"
+
+
+def provenance(m):
+    reg = m["reg"]
+    H = []
+    a = H.append
+    a('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
+      '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">\n'
+      '<link rel="stylesheet" href="style.css?v=202612041321">\n<link rel="icon" href="assets/brand/favicon.ico" sizes="16x16 32x32 48x48">\n'
+      '<link rel="icon" href="assets/brand/eot-mark-small.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">\n'
+      '<title>The Economics of Things — Source provenance, petrol module</title>\n'
+      '<meta name="description" content="Identity, retrieval and check scope of every source behind the petrol and inflation page.">\n'
+      '</head>\n<body class="module">\n<header class="top">\n  <h1><a href="index.html"><picture><source media="(max-width:480px)" srcset="assets/brand/eot-mark-small.svg"><img class="brand-mark" src="assets/brand/eot-mark.svg" width="32" height="32" alt=""></picture>The Economics of Things</a></h1>\n'
+      '  <div class="promise">Source provenance</div>\n  <nav aria-label="Pages">\n    <a href="index.html">Home</a>\n    <a href="petrol.html">Petrol</a>\n    <a href="sources.html">Sources</a>\n  </nav>\n</header>\n<main>\n')
+    a('<h2 class="pagetitle">Source provenance: petrol and inflation, 2026</h2>\n')
+    a('<p>The sources behind the <a href="petrol.html">petrol page</a>, extracted from the project\'s source register. For each: the official link, whether we kept a private copy and its size and SHA-256 fingerprint, when and how it was retrieved, what it was used for, and what was actually checked. Copies are kept privately and are not published here. This page records identities and earlier check scopes; it isn\'t a fresh audit of the sources.</p>\n')
+    a('<ul class="notes"><li><b>Retained:</b> %d sources, each with a recorded fingerprint.</li><li><b>Not retained:</b> %d web originals (marked below); their content checks are historical and their bytes can\'t be re-verified.</li><li><b>Method:</b> %s (%s), %s.</li></ul>\n'
+      % (sum(1 for s in USED_SOURCES if reg[s]["retained_bytes"] == "yes"), sum(1 for s in USED_SOURCES if reg[s]["retained_bytes"] != "yes"),
+         esc(METHOD["title"]), cite(reg[METHOD["source"]]["source_url"], "link"), esc(METHOD["sections"])))
+    for sid in USED_SOURCES:
+        r = reg[sid]
+        kept = r["retained_bytes"] == "yes"
+        name = os.path.basename(r["relative_path"]) if r["relative_path"] else "web original"
+        a('<section class="prov" id="%s"><h3>%s · %s%s</h3><dl>' % (sid.lower(), sid, esc(name), "" if kept else " · not retained"))
+        a('<dt>Official link</dt><dd>%s</dd>' % cite(r["source_url"], r["source_url"].split("/")[2]))
+        a('<dt>Copy</dt><dd>%s</dd>' % ("%s bytes · SHA-256 <code>%s</code>" % ("{:,}".format(int(r["bytes"])), r["sha256"]) if kept else "not retained; no fingerprint"))
+        when = r["retrieval_record_sast"]
+        when = (when + " SAST") if len(when) > 10 else (when + " (no time recorded)")
+        a('<dt>Retrieved</dt><dd>%s · %s</dd>' % (esc(when), esc(route(sid, r))))
+        a('<dt>Used for</dt><dd>%s</dd>' % esc(r["current_use"]))
+        a('<dt>Checked</dt><dd>%s%s</dd>' % (esc(r["gpt_check_scope"]), (" (" + esc(r["locator"]) + ")") if r["locator"] else ""))
+        if r["open_note"] and r["open_note"] != "no":
+            a('<dt>Note</dt><dd>%s</dd>' % esc(r["open_note"]))
+        a('</dl></section>\n')
+    a('<p class="src">Extracted by <code>tools/build_petrol_module.py</code> from the pinned source register (23,681 bytes, SHA-256 <code>%s</code>). Retrieval routes come from Claude\'s status log; "not recorded" means the route wasn\'t logged.</p>\n' % PINS["GPT-CURRENT-SOURCE-REGISTER-2026-12-04.csv"][1])
     a('</main>\n<footer>The Economics of Things · sister site of <a href="https://theonetheonlythechad.github.io/mother-earth/">Mother Earth</a> · code under AGPL-3.0</footer>\n</body>\n</html>\n')
     return "".join(H)
 
@@ -514,7 +580,7 @@ def display_json(m):
     return json.dumps(j, indent=1, ensure_ascii=False, sort_keys=False) + "\n"
 
 
-def catalogue_json(outputs):
+def catalogue_json(outputs, method_url):
     c = {"schema": SCHEMA, "module": "petrol", "last_verified": LAST_VERIFIED,
          "inputs": [{"path": k, "bytes": v[0], "sha256": v[1]} for k, v in PINS.items()],
          "reviews": [{"topic": k, "note": a, "review": b} for k, (a, b) in REVIEWS.items()],
@@ -523,7 +589,11 @@ def catalogue_json(outputs):
          "units": {"price": "c/l", "rates": "annual % change", "contributions": "pp"},
          "grade_geography": "Petrol 95, Gauteng (inland zone); CPI national all urban",
          "dates": {"pump": "3 Dec 2025 to 2 Dec 2026 (effective dates)", "cpi": "Dec 2025 to Oct 2026", "index_base": "Dec 2024=100", "weights": "2023"},
-         "rounding": {"rounding_range": "input-rounding bounds, not confidence intervals", "shares": "rounded to 0.1%", "cef_rounding_line": "0.680 over/under-recovery rounding + 0.22 adjustment-table pump rounding"},
+         "rounding": {"rounding_range": "input-rounding bounds, not confidence intervals", "shares": "rounded to 0.1%, except pump rounding shown to 0.001% (its share is about -0.0075%)", "cef_rounding_line": "0.680 over/under-recovery rounding + 0.22 adjustment-table pump rounding"},
+         "method": dict(METHOD, url=method_url),
+         "research_code": [{"path": k, "bytes": v[0], "sha256": v[1]} for k, v in CODE_PINS.items()],
+         "builder": {"path": "tools/build_petrol_module.py", "sha256": hashlib.sha256(open(os.path.abspath(__file__), "rb").read()).hexdigest()},
+         "provenance": "provenance.html (public extract of the source register for the sources used)",
          "outputs": [{"path": k, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for k, b in outputs]}
     return json.dumps(c, indent=1, ensure_ascii=False) + "\n"
 
@@ -531,9 +601,11 @@ def catalogue_json(outputs):
 def render(root):
     m = model(read_inputs(root))
     html_b = page(m).encode("utf-8")
+    prov_b = provenance(m).encode("utf-8")
     data_b = display_json(m).encode("utf-8")
-    cat_b = catalogue_json([("petrol.html", html_b), ("assets/petrol/petrol-module.json", data_b)]).encode("utf-8")
-    return dict(zip(OUTPUTS, [html_b, data_b, cat_b]))
+    cat_b = catalogue_json([("petrol.html", html_b), ("provenance.html", prov_b), ("assets/petrol/petrol-module.json", data_b)],
+                           m["reg"][METHOD["source"]]["source_url"]).encode("utf-8")
+    return dict(zip(OUTPUTS, [html_b, prov_b, data_b, cat_b]))
 
 
 def main():
@@ -560,7 +632,7 @@ def main():
         if bad:
             print("FAIL: committed files differ from a fresh build: " + ", ".join(bad), file=sys.stderr)
             return 1
-        print("CHECK OK: %d inputs verified, %d outputs byte-identical" % (len(PINS), len(files)))
+        print("CHECK OK: %d inputs and %d research scripts verified, %d outputs byte-identical" % (len(PINS), len(CODE_PINS), len(files)))
         return 0
     for rel, b in files.items():
         op = os.path.join(a.out, rel)
