@@ -1,0 +1,517 @@
+{
+ "budgets": {
+  "base_page_html_decoded": 40000,
+  "static_page_decoded": 40000,
+  "script_decoded": 30000,
+  "data_file_decoded": 60000,
+  "first_activated_view_compressed_non_font": 40000
+ },
+ "base_page": {
+  "fuel/index.html": {
+   "decoded": 34791,
+   "gzip9": 8109,
+   "brotli11": 6244
+  },
+  "style.css": {
+   "decoded": 5083,
+   "gzip9": 1773,
+   "brotli11": 1502
+  },
+  "fuel/fuel.css": {
+   "decoded": 2553,
+   "gzip9": 981,
+   "brotli11": 812
+  },
+  "assets/brand/eot-mark.svg": {
+   "decoded": 372,
+   "gzip9": 247,
+   "brotli11": 218
+  },
+  "assets/brand/favicon.ico": {
+   "decoded": 3847,
+   "gzip9": 3835,
+   "brotli11": 3788
+  },
+  "assets/brand/eot-mark-small.svg": {
+   "decoded": 364,
+   "gzip9": 244,
+   "brotli11": 212
+  }
+ },
+ "base_page_total": {
+  "decoded": 47010,
+  "gzip9": 15189,
+  "brotli11": 12776
+ },
+ "static_pages": {
+  "fuel/events-2025q4.html": {
+   "decoded": 3136,
+   "gzip9": 1428,
+   "brotli11": 1071
+  },
+  "fuel/events-2026q1.html": {
+   "decoded": 13443,
+   "gzip9": 2887,
+   "brotli11": 2188
+  },
+  "fuel/events-2026q2.html": {
+   "decoded": 13933,
+   "gzip9": 2865,
+   "brotli11": 2139
+  },
+  "fuel/events-2026q3.html": {
+   "decoded": 14310,
+   "gzip9": 2859,
+   "brotli11": 2139
+  },
+  "fuel/events-2026q4.html": {
+   "decoded": 12140,
+   "gzip9": 2517,
+   "brotli11": 1882
+  },
+  "fuel/events.html": {
+   "decoded": 2281,
+   "gzip9": 1146,
+   "brotli11": 834
+  },
+  "fuel/t/EU-AT-diesel.html": {
+   "decoded": 13423,
+   "gzip9": 2726,
+   "brotli11": 1914
+  },
+  "fuel/t/EU-AT-petrol.html": {
+   "decoded": 13451,
+   "gzip9": 2688,
+   "brotli11": 1890
+  },
+  "fuel/t/EU-BE-diesel.html": {
+   "decoded": 13243,
+   "gzip9": 2703,
+   "brotli11": 1877
+  },
+  "fuel/t/EU-BE-petrol.html": {
+   "decoded": 13271,
+   "gzip9": 2646,
+   "brotli11": 1873
+  },
+  "fuel/t/EU-BG-diesel.html": {
+   "decoded": 13436,
+   "gzip9": 2655,
+   "brotli11": 1862
+  },
+  "fuel/t/EU-BG-petrol.html": {
+   "decoded": 13464,
+   "gzip9": 2620,
+   "brotli11": 1836
+  },
+  "fuel/t/EU-CY-diesel.html": {
+   "decoded": 13239,
+   "gzip9": 2657,
+   "brotli11": 1844
+  },
+  "fuel/t/EU-CY-petrol.html": {
+   "decoded": 13267,
+   "gzip9": 2597,
+   "brotli11": 1810
+  },
+  "fuel/t/EU-CZ-diesel.html": {
+   "decoded": 13463,
+   "gzip9": 2751,
+   "brotli11": 1950
+  },
+  "fuel/t/EU-CZ-petrol.html": {
+   "decoded": 13491,
+   "gzip9": 2747,
+   "brotli11": 1916
+  },
+  "fuel/t/EU-DE-diesel.html": {
+   "decoded": 13378,
+   "gzip9": 2738,
+   "brotli11": 1913
+  },
+  "fuel/t/EU-DE-petrol.html": {
+   "decoded": 13406,
+   "gzip9": 2707,
+   "brotli11": 1902
+  },
+  "fuel/t/EU-DK-diesel.html": {
+   "decoded": 13373,
+   "gzip9": 2673,
+   "brotli11": 1902
+  },
+  "fuel/t/EU-DK-petrol.html": {
+   "decoded": 13401,
+   "gzip9": 2636,
+   "brotli11": 1888
+  },
+  "fuel/t/EU-EE-diesel.html": {
+   "decoded": 13243,
+   "gzip9": 2676,
+   "brotli11": 1872
+  },
+  "fuel/t/EU-EE-petrol.html": {
+   "decoded": 13271,
+   "gzip9": 2614,
+   "brotli11": 1831
+  },
+  "fuel/t/EU-ES-diesel.html": {
+   "decoded": 13506,
+   "gzip9": 2723,
+   "brotli11": 1907
+  },
+  "fuel/t/EU-ES-petrol.html": {
+   "decoded": 13534,
+   "gzip9": 2717,
+   "brotli11": 1919
+  },
+  "fuel/t/EU-EU27-diesel.html": {
+   "decoded": 14394,
+   "gzip9": 2773,
+   "brotli11": 1954
+  },
+  "fuel/t/EU-EU27-petrol.html": {
+   "decoded": 14422,
+   "gzip9": 2748,
+   "brotli11": 1953
+  },
+  "fuel/t/EU-FI-diesel.html": {
+   "decoded": 13243,
+   "gzip9": 2676,
+   "brotli11": 1886
+  },
+  "fuel/t/EU-FI-petrol.html": {
+   "decoded": 13271,
+   "gzip9": 2671,
+   "brotli11": 1890
+  },
+  "fuel/t/EU-FR-diesel.html": {
+   "decoded": 13329,
+   "gzip9": 2722,
+   "brotli11": 1893
+  },
+  "fuel/t/EU-FR-petrol.html": {
+   "decoded": 13357,
+   "gzip9": 2648,
+   "brotli11": 1867
+  },
+  "fuel/t/EU-GR-diesel.html": {
+   "decoded": 13194,
+   "gzip9": 2645,
+   "brotli11": 1863
+  },
+  "fuel/t/EU-GR-petrol.html": {
+   "decoded": 13222,
+   "gzip9": 2645,
+   "brotli11": 1845
+  },
+  "fuel/t/EU-HR-diesel.html": {
+   "decoded": 13648,
+   "gzip9": 2744,
+   "brotli11": 1924
+  },
+  "fuel/t/EU-HR-petrol.html": {
+   "decoded": 13676,
+   "gzip9": 2710,
+   "brotli11": 1897
+  },
+  "fuel/t/EU-HU-diesel.html": {
+   "decoded": 13643,
+   "gzip9": 2764,
+   "brotli11": 1921
+  },
+  "fuel/t/EU-HU-petrol.html": {
+   "decoded": 13671,
+   "gzip9": 2730,
+   "brotli11": 1925
+  },
+  "fuel/t/EU-IE-diesel.html": {
+   "decoded": 13379,
+   "gzip9": 2669,
+   "brotli11": 1878
+  },
+  "fuel/t/EU-IE-petrol.html": {
+   "decoded": 13407,
+   "gzip9": 2605,
+   "brotli11": 1843
+  },
+  "fuel/t/EU-IT-diesel.html": {
+   "decoded": 13686,
+   "gzip9": 2773,
+   "brotli11": 1968
+  },
+  "fuel/t/EU-IT-petrol.html": {
+   "decoded": 13714,
+   "gzip9": 2742,
+   "brotli11": 1938
+  },
+  "fuel/t/EU-LT-diesel.html": {
+   "decoded": 13341,
+   "gzip9": 2687,
+   "brotli11": 1870
+  },
+  "fuel/t/EU-LT-petrol.html": {
+   "decoded": 13369,
+   "gzip9": 2679,
+   "brotli11": 1869
+  },
+  "fuel/t/EU-LU-diesel.html": {
+   "decoded": 13300,
+   "gzip9": 2619,
+   "brotli11": 1846
+  },
+  "fuel/t/EU-LU-petrol.html": {
+   "decoded": 13328,
+   "gzip9": 2577,
+   "brotli11": 1824
+  },
+  "fuel/t/EU-LV-diesel.html": {
+   "decoded": 13284,
+   "gzip9": 2676,
+   "brotli11": 1873
+  },
+  "fuel/t/EU-LV-petrol.html": {
+   "decoded": 13312,
+   "gzip9": 2652,
+   "brotli11": 1856
+  },
+  "fuel/t/EU-MT-diesel.html": {
+   "decoded": 13190,
+   "gzip9": 2008,
+   "brotli11": 1505
+  },
+  "fuel/t/EU-MT-petrol.html": {
+   "decoded": 13218,
+   "gzip9": 2013,
+   "brotli11": 1514
+  },
+  "fuel/t/EU-NL-diesel.html": {
+   "decoded": 13259,
+   "gzip9": 2682,
+   "brotli11": 1858
+  },
+  "fuel/t/EU-NL-petrol.html": {
+   "decoded": 13287,
+   "gzip9": 2671,
+   "brotli11": 1844
+  },
+  "fuel/t/EU-PL-diesel.html": {
+   "decoded": 13595,
+   "gzip9": 2810,
+   "brotli11": 1971
+  },
+  "fuel/t/EU-PL-petrol.html": {
+   "decoded": 13623,
+   "gzip9": 2785,
+   "brotli11": 1963
+  },
+  "fuel/t/EU-PT-diesel.html": {
+   "decoded": 14870,
+   "gzip9": 2933,
+   "brotli11": 2070
+  },
+  "fuel/t/EU-PT-petrol.html": {
+   "decoded": 14898,
+   "gzip9": 2887,
+   "brotli11": 1999
+  },
+  "fuel/t/EU-RO-diesel.html": {
+   "decoded": 13643,
+   "gzip9": 2810,
+   "brotli11": 1951
+  },
+  "fuel/t/EU-RO-petrol.html": {
+   "decoded": 13671,
+   "gzip9": 2765,
+   "brotli11": 1941
+  },
+  "fuel/t/EU-SE-diesel.html": {
+   "decoded": 13504,
+   "gzip9": 2804,
+   "brotli11": 1979
+  },
+  "fuel/t/EU-SE-petrol.html": {
+   "decoded": 13532,
+   "gzip9": 2781,
+   "brotli11": 1961
+  },
+  "fuel/t/EU-SI-diesel.html": {
+   "decoded": 13609,
+   "gzip9": 2770,
+   "brotli11": 1949
+  },
+  "fuel/t/EU-SI-petrol.html": {
+   "decoded": 13637,
+   "gzip9": 2737,
+   "brotli11": 1941
+  },
+  "fuel/t/EU-SK-diesel.html": {
+   "decoded": 13202,
+   "gzip9": 2637,
+   "brotli11": 1828
+  },
+  "fuel/t/EU-SK-petrol.html": {
+   "decoded": 13230,
+   "gzip9": 2557,
+   "brotli11": 1821
+  },
+  "fuel/t/JP-diesel.html": {
+   "decoded": 12158,
+   "gzip9": 2686,
+   "brotli11": 2037
+  },
+  "fuel/t/JP-regular.html": {
+   "decoded": 12191,
+   "gzip9": 2693,
+   "brotli11": 2044
+  },
+  "fuel/t/NZ-diesel.html": {
+   "decoded": 22123,
+   "gzip9": 3998,
+   "brotli11": 2807
+  },
+  "fuel/t/NZ-regular.html": {
+   "decoded": 22094,
+   "gzip9": 3938,
+   "brotli11": 2726
+  },
+  "fuel/t/UK-ULSD.html": {
+   "decoded": 16883,
+   "gzip9": 3306,
+   "brotli11": 2372
+  },
+  "fuel/t/UK-ULSP.html": {
+   "decoded": 16861,
+   "gzip9": 3295,
+   "brotli11": 2355
+  },
+  "fuel/t/US-diesel.html": {
+   "decoded": 12249,
+   "gzip9": 2720,
+   "brotli11": 1972
+  },
+  "fuel/t/US-regular.html": {
+   "decoded": 12267,
+   "gzip9": 2697,
+   "brotli11": 1979
+  },
+  "fuel/t/WB-brent.html": {
+   "decoded": 3407,
+   "gzip9": 1433,
+   "brotli11": 1104
+  },
+  "fuel/t/ZA-diesel0005.html": {
+   "decoded": 14416,
+   "gzip9": 2803,
+   "brotli11": 2108
+  },
+  "fuel/t/ZA-diesel005.html": {
+   "decoded": 14748,
+   "gzip9": 2897,
+   "brotli11": 2175
+  },
+  "fuel/t/ZA-petrol95.html": {
+   "decoded": 23203,
+   "gzip9": 3085,
+   "brotli11": 2276
+  }
+ },
+ "static_pages_max_decoded": 23203,
+ "script": {
+  "decoded": 28367,
+  "gzip9": 9260,
+  "brotli11": 8084
+ },
+ "data_files": {
+  "fuel/data/bridge.json": {
+   "decoded": 8323,
+   "gzip9": 2646,
+   "brotli11": 2088
+  },
+  "fuel/data/events.json": {
+   "decoded": 28718,
+   "gzip9": 4544,
+   "brotli11": 3479
+  },
+  "fuel/data/meta.json": {
+   "decoded": 16637,
+   "gzip9": 1717,
+   "brotli11": 1353
+  },
+  "fuel/data/prices-diesel.json": {
+   "decoded": 29547,
+   "gzip9": 9529,
+   "brotli11": 6541
+  },
+  "fuel/data/prices-petrol.json": {
+   "decoded": 32650,
+   "gzip9": 9974,
+   "brotli11": 6704
+  },
+  "fuel/data/sa-diesel.json": {
+   "decoded": 3819,
+   "gzip9": 332,
+   "brotli11": 286
+  },
+  "fuel/data/taxes.json": {
+   "decoded": 41620,
+   "gzip9": 12442,
+   "brotli11": 9362
+  },
+  "fuel/data/upstream.json": {
+   "decoded": 405,
+   "gzip9": 208,
+   "brotli11": 182
+  }
+ },
+ "csv_files": {
+  "count": 68,
+  "max_decoded": 40832
+ },
+ "first_activation_requests_observed": [
+  "/fuel/explorer.js?v=202612041930",
+  "/fuel/data/meta.json",
+  "/assets/brand/eot-mark-small.svg",
+  "/fuel/data/prices-petrol.json",
+  "/fuel/data/events.json"
+ ],
+ "first_activation_files": {
+  "fuel/data/events.json": {
+   "decoded": 28718,
+   "gzip9": 4544,
+   "brotli11": 3479
+  },
+  "fuel/data/meta.json": {
+   "decoded": 16637,
+   "gzip9": 1717,
+   "brotli11": 1353
+  },
+  "fuel/data/prices-petrol.json": {
+   "decoded": 32650,
+   "gzip9": 9974,
+   "brotli11": 6704
+  },
+  "fuel/explorer.js": {
+   "decoded": 28367,
+   "gzip9": 9260,
+   "brotli11": 8084
+  }
+ },
+ "first_activation_total": {
+  "decoded": 106372,
+  "gzip9": 25495,
+  "brotli11": 19620
+ },
+ "cold_first_use_total": {
+  "decoded": 153382,
+  "gzip9": 40684,
+  "brotli11": 32396
+ },
+ "fonts": "excluded from the non-font budgets; the module adds no fonts (it links the same house font CSS as the released pages). Not measurable here: this environment cannot reach Google Fonts.",
+ "verdict": {
+  "base_page_html": true,
+  "static_pages": true,
+  "script": true,
+  "data_files": true,
+  "first_activated_view": true
+ }
+}

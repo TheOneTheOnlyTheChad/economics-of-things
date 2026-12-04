@@ -1,0 +1,35 @@
+/* Fuel slice 1 (preview): additions to style.css, house tokens only. */
+body.module main{max-width:980px}
+.schematic .box{fill:var(--card);stroke:var(--line-strong)}
+.schematic a:focus-visible .box,.schematic a:hover .box{stroke:var(--accent)}
+.schematic .arrow path{stroke:var(--accent);stroke-width:2;fill:none}
+button,select,.ex input{font:14px var(--mono);color:var(--fg);background:var(--card);border:1px solid var(--line-strong);padding:8px 10px;min-height:44px}
+button{cursor:pointer}
+button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.6;cursor:default}
+.ex .bar{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.ex fieldset{border:1px solid var(--line);margin:10px 0;padding:8px 10px}
+.ex legend{font:600 13px/1.3 var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.ex label{display:inline-flex;align-items:center;gap:6px;min-height:32px;margin-right:12px;font-size:13px}
+.ex .places{max-height:220px;overflow:auto}
+.ex .minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.ex .mini{border:1px solid var(--line);padding:6px}
+.ex .mini h3{font:600 14px/1.3 var(--display);letter-spacing:.03em;margin:0 0 2px}
+.ex .readout{border-left:3px solid var(--accent);padding:6px 12px;background:var(--card);font-size:13px;min-height:2.6em}
+.ex .note{font-size:12px;color:var(--dim)}
+.chart .ln2{fill:none;stroke:var(--accent);stroke-width:2}
+.chart .seg{stroke:var(--accent);stroke-width:3}
+.chart .seg.prov{stroke-dasharray:3 2}
+.chart .ev{stroke:var(--fg);stroke-width:1;opacity:.55}
+.chart .ev.x{stroke:#bfe6ff;stroke-dasharray:3 3;opacity:.9}
+.chart .cur{stroke:var(--accent);stroke-width:1;opacity:.6}
+.chart .dot{fill:var(--accent)}
+.chart .dot.agg{fill:none;stroke:#bfe6ff;stroke-width:2}
+.chart .c0{fill:var(--accent)}.chart .c1{fill:#bfe6ff}.chart .c2{fill:#7fb5d5}.chart .c3{fill:#d6dde8}.chart .c4{fill:#a98a5a}.chart .c5{fill:#6f7f95}.chart .c6{fill:#e08a5a}
+.chart .unsplit{fill:url(#hatch)}
+.chart .hatch path{stroke:var(--dim);stroke-width:1}
+.chart .cell{fill:var(--accent)}.chart .cell.gap{fill:none;stroke:var(--line-strong)}
+.ex table td,.ex table th{font-size:12px}
+.swatch{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:middle}
+.src,.notes,.kicker{overflow-wrap:anywhere}
+.swatch.c0{background:var(--accent)}.swatch.c1{background:#bfe6ff}.swatch.c2{background:#7fb5d5}.swatch.c3{background:#d6dde8}.swatch.c4{background:#a98a5a}.swatch.c5{background:#6f7f95}.swatch.c6{background:#e08a5a}
