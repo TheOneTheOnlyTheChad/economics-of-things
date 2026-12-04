@@ -21,6 +21,10 @@ equities and more) linked to an events/news timeline for exploring connections.
   independently; GPT's verdicts and suggested wording are never Chad's approval.
 - **Release gate (Chad, 4 Dec 2026):** the bare starter page was published without a gate. Every
   publish after that needs Chad's own "Approve: <commit>" line naming the exact commit.
+- **Records-only commits (Chad, 4 Dec 2026):** changes to `STATUS.md`, `HANDOVER.md`, `START-HERE.md`,
+  `REGISTER.md` and `README.md` alone go to `main` without an Approve line, and every one is logged in STATUS.
+  Chad's words: "note the changes always so we dont ever lose track it doesnt need its own approve line".
+  Anything that touches served page files, code, data or assets still needs his Approve line.
 - **Feature cycle:** assess (docs only, ending in numbered decisions D1, D2 …) → GPT review →
   Chad decides → branch preview measured against agreed caps → release candidate with a
   served-files manifest and verifier → Chad's Approve line → merge `--no-ff`, no force-push,
