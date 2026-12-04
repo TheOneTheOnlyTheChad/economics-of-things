@@ -1,0 +1,58 @@
+PASS clean build equals committed files (--check)
+PASS FX-1 midweek SA change: week of 2 Nov 2026 uses the Oct interval and the Monday fixing [conversion]
+PASS FX-2 holiday Monday 6 Apr 2026: previous fixing Thu 2 Apr, 4 days [conversion]
+PASS FX-2 (SA statutory, same Monday) uses 2 Apr [conversion]
+PASS FX-3 NZ week 29 Dec 2025 – 4 Jan 2026: mean of 4 fixings, 1 Jan absent by design [conversion]
+PASS FX-4 stale: previous fixing 5 days back gives no conversion [conversion, synthetic calendar]
+PASS FX-5 date beyond the ECB vintage is refused [conversion]
+PASS FX-6 Japan Tuesday survey 13 Jan 2026 uses the 13 Jan fixing [conversion]
+PASS FX-7 Christmas week: 29 Dec 2025 fixing, not stale [conversion]
+PASS SA opening week: 1 Dec 2025 = 5 Nov interval, 2,112.00 c/l; 0.005% S absent
+PASS SA last week 30 Nov 2026 = 4 Nov interval (the 2 Dec interval is never matched)
+PASS SA annual CEF attribution = 531.000 c/l
+PASS R3 every data file is enveloped and matches meta.json (bytes, SHA-256, file, vintage, schema)
+PASS R1 explorer value strings equal the static tables (3437 weeks, local, EUR and components)
+PASS R1 golden: UK ULSP 19 Oct 2026 = 174.57 p/l
+PASS R1 golden: UK ULSD 9 Mar 2026 = 149.01 p/l
+PASS R1 golden: Japan regular 23 Mar 2026 = 0.966 EUR/l
+PASS R1 golden: US diesel 23 Mar 2026 = 1.224 EUR/l
+PASS R1 NZ bridge: browser differences equal Python Decimal half-up for all week pairs (27040 values, node)
+PASS R2 SA petrol chart data: every interval, opening 5 Nov 2025 and final 2 Dec 2026 = 2672.00
+PASS R2 SA diesel chart data: final steps 3037.48 and 3065.88 from 2 Dec 2026; 0.005% S starts after the opening gap
+PASS R2 interval table: every interval of the three series, each with source file and SHA-256
+PASS R2 last selected week still matched to the 4 Nov interval (all three SA series)
+PASS R4 every CSV (69) has one header row and rows of the header's width (no metadata rows)
+PASS R4 gap rows: empty value, state in the status column; HTML gap rows span the full header
+PASS R5 provenance page lists all 24 source identities; every row source link resolves
+PASS R5 FX pages: 257 fixings each; every fixing-date link in a weekly table resolves
+PASS R5 NZ row shows every fixing used and the mean (6 dp, our calculation)
+PASS R5 every event carries source id, SHA-256, locator and statement class
+PASS events: 149, four types only
+PASS UK week removed (gap not permitted) [pinned: rejected by identity]
+PASS UK week removed (gap not permitted) [repinned: rejected by content]
+PASS duplicated observation [pinned: rejected by identity]
+PASS duplicated observation [repinned: rejected by content]
+PASS non-finite value [pinned: rejected by identity]
+PASS non-finite value [repinned: rejected by content]
+PASS mixed units in one series [pinned: rejected by identity]
+PASS mixed units in one series [repinned: rejected by content]
+PASS EU ex-tax above with-tax price [pinned: rejected by identity]
+PASS EU ex-tax above with-tax price [repinned: rejected by content]
+PASS NZ component altered [pinned: rejected by identity]
+PASS NZ component altered [repinned: rejected by content]
+PASS UK VAT altered [pinned: rejected by identity]
+PASS UK VAT altered [repinned: rejected by content]
+PASS FX-8: one in-period NZD fixing removed (mean still computable) [pinned: rejected by identity] (FX-10 identity)
+PASS FX-8: one in-period NZD fixing removed (mean still computable) [repinned: rejected by content]
+PASS FX-9: Monday USD fixing removed (look-back would hide it) [pinned: rejected by identity]
+PASS FX-9: Monday USD fixing removed (look-back would hide it) [repinned: rejected by content]
+PASS value on a TARGET closing day [pinned: rejected by identity]
+PASS value on a TARGET closing day [repinned: rejected by content]
+PASS unknown event type [pinned: rejected by identity]
+PASS unknown event type [repinned: rejected by content]
+PASS SA attribution altered [pinned: rejected by identity]
+PASS SA attribution altered [repinned: rejected by content]
+PASS changed research script rejected
+PASS tampered output fails --check and is not rewritten
+
+ALL PASS: 56 lines

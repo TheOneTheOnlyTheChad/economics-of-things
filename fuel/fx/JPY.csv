@@ -1,0 +1,258 @@
+date,units_per_eur,used_by_series,source_file,source_sha256,vintage
+2025-11-27,181.11,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-11-28,180.57,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-01,180.28,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-02,181.26,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-03,181.28,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-04,180.55,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-05,180.76,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-08,181.29,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-09,181.96,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-10,182.32,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-11,182.25,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-12,182.99,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-15,182.32,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-16,182.07,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-17,182.38,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-18,182.55,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-19,184.15,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-22,184.77,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-23,183.89,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-24,183.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-29,183.97,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-30,183.48,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-31,184.09,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-02,183.94,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-05,182.93,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-06,183.14,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-07,182.91,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-08,182.97,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-09,183.52,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-12,184.42,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-13,185.12,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-14,184.82,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-15,184.31,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-16,183.67,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-19,183.69,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-20,185.18,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-21,185.23,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-22,185.88,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-23,185.71,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-26,182.52,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-27,182.92,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-28,182.76,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-29,183.48,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-30,183.59,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-02,183.59,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-03,183.92,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-04,185.15,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-05,185.11,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-06,185.27,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-09,185.65,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-10,184.51,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-11,182.79,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-12,182.52,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-13,181.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-16,181.79,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-17,181.06,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-18,181.99,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-19,182.05,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-20,182.63,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-23,182.44,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-24,183.53,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-25,184.7,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-26,184.37,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-27,184.13,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-02,184.19,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-03,182.98,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-04,183.02,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-05,183.03,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-06,182.57,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-09,183.15,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-10,183.67,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-11,183.63,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-12,183.43,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-13,182.85,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-16,182.66,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-17,183.29,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-18,183.49,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-19,182.46,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-20,183.46,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-23,183.86,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-24,183.91,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-25,184.27,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-26,184.19,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-27,184.16,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-30,183.12,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-31,183.39,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-01,183.73,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-02,183.94,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-07,184.73,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-08,185.13,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-09,185.7,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-10,186.43,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-13,186.75,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-14,187.33,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-15,187.41,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-16,187.31,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-17,187.72,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-20,186.88,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-21,187.14,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-22,186.81,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-23,186.5,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-24,186.71,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-27,187.06,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-28,186.58,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-29,187.05,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-30,183.21,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-04,183.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-05,184.42,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-06,183.74,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-07,184.07,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-08,184.37,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-11,184.87,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-12,184.98,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-13,184.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-14,184.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-15,184.36,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-18,184.93,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-19,184.89,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-20,184.48,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-21,184.59,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-22,184.53,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-25,185.04,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-26,185.22,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-27,185.52,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-28,185.24,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-29,185.45,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-01,185.74,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-02,186.09,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-03,185.66,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-04,186.01,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-05,186.08,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-08,184.6,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-09,185.35,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-10,185.19,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-11,185.21,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-12,185.3,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-15,185.93,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-16,185.94,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-17,185.82,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-18,184.44,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-19,184.88,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-22,185.33,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-23,184.02,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-24,183.35,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-25,183.57,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-26,184.3,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-29,184.62,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-30,185.08,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-01,185.21,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-02,184.19,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-03,184.48,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-06,185.31,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-07,185.09,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-08,185.3,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-09,185.72,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-10,185.02,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-13,185.23,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-14,185.01,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-15,185.22,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-16,185.99,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-17,185.65,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-20,185.54,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-21,185.82,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-22,186.03,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-23,186.23,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-24,186.38,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-27,186.37,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-28,186.32,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-29,186.27,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-30,186.99,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-31,184.03,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-03,180.73,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-04,181.26,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-05,182.08,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-06,182.17,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-07,182.64,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-10,183.31,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-11,183.72,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-12,183.67,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-13,183.77,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-14,183.93,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-17,184.59,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-18,184.87,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-19,184.62,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-20,185.45,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-21,185.66,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-24,185.6,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-25,185.7,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-26,185.62,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-27,185.61,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-28,185.92,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-31,185.22,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-01,185.63,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-02,184.78,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-03,181.21,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-04,181.59,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-07,179.85,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-08,179.2,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-09,178.59,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-10,179.09,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-11,178.56,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-14,178.52,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-15,178.86,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-16,178.88,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-17,178.75,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-18,180.94,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-21,180.7,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-22,180.17,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-23,180.2,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-24,180.57,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-25,179.7,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-28,178.5,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-29,178.41,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-30,178.27,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-01,178.49,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-02,176.99,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-05,177.28,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-06,178.15,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-07,176.85,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-08,177.05,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-09,177.34,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-12,177.33,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-13,176.91,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-14,177.39,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-15,177.06,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-16,177.82,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-19,177.63,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-20,177.34,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-21,177.36,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-22,175.97,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-23,175.51,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-26,176.15,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-27,175.97,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-28,175.86,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-29,175.92,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-30,175.68,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-02,177.1,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-03,176.95,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-04,178.3,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-05,177.85,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-06,176.77,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-09,176.79,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-10,177.38,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-11,177.18,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-12,176.96,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-13,176.83,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-16,175.78,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-17,175.05,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-18,174.85,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-19,175.84,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-20,174.35,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-23,174.01,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-24,174.39,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-25,174.22,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-26,174.79,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-27,174.81,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-30,173.91,JP-diesel JP-regular,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A

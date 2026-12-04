@@ -11,18 +11,19 @@ CLAUDE-FUEL-SLICE1-CORRECTIONS-01.2-2026-12-04.md and Chad's D-1..D-4
            read-only: rebuilds into a temporary directory and compares byte for
            byte with the committed copies; exits 1 on any difference.
 
-Writes under fuel/: index.html, events.html, t/<series>.html and .csv, data/*.json.
-fuel/explorer.js and fuel/fuel.css are hand-written and not generated.
+Writes under fuel/: index.html, provenance.html, events*.html, fx/<CUR>.html and .csv, t/<series>.html and .csv,
+t/ZA-intervals.html and .csv, data/*.json, and explorer.js (from tools/fuel_explorer.src.js). fuel/fuel.css is hand-written.
 Research inputs are not in this repository. Any failure exits non-zero and writes nothing.
 """
-import argparse, csv, hashlib, html, io, json, os, sys, tempfile
+import argparse, csv, hashlib, html, io, json, os, re, sys, tempfile
 from datetime import date, timedelta
 from decimal import Decimal as D, ROUND_HALF_UP, getcontext
 
 getcontext().prec = 34
 VINTAGE = "FUEL-2026-12-04-A"
 LAST_VERIFIED = "4 Dec 2026"          # changed deliberately, never from the clock
-CSS_V = "202612041930"
+CSS_V = "202612042130"
+SCHEMA = "eot-fuel/2"
 PINS = {
     "fuel-programme/data/slice1_observations.csv": (555121, "68c67a87c7f597640a4722fcb844728c623e0e7d7609e168d31bb545d390db6d"),
     "fuel-programme/data/slice1_components.csv": (1132685, "24f4c80cd04cc0a12fb29520a5e60d8e7f0b541cd5309c0a88b90d48309d454a"),
@@ -30,6 +31,7 @@ PINS = {
     "fuel-programme/data/slice1_fx.csv": (62444, "a805fae1e619e93b43301599c773320f2fabe661af0e161706115b96d1c6a5b4"),
     "fuel-programme/sources/MANIFEST.json": (18568, "d2b3c71482980a8c236ff2f29d4978b7576fa66b6d87b746cb6c395a79ac8b26"),
     "petrol-case/data/monthly_reconciliation_2026.csv": (5298, "c452f9034b5dcf1a17013f7679014f8e379ba003be969491aaa491fb051ede53"),
+    "fuel-programme/data/slice1_extract_report.json": (21166, "8493f36702896f70679c2762c362056f25ea03737d79df4515e1335f5d2fd5a8"),
 }
 CODE_PINS = {"fuel-programme/code/extract_slice1_v1.py": (28349, "5b1b9e42da79eaebffb34560d68544b1077ad567ddd96e095929103418dde5ef")}
 FIRST_MON, LAST_MON, EXT_END = date(2025, 12, 1), date(2026, 11, 30), date(2026, 12, 6)
@@ -79,7 +81,8 @@ def pday(s):
 
 
 def q(v, step):
-    return v.quantize(step, rounding=ROUND_HALF_UP)
+    x = v.quantize(step, rounding=ROUND_HALF_UP)
+    return abs(x) if x == 0 else x              # no signed zero in any display
 
 
 def fmt(v, step):
@@ -179,17 +182,64 @@ def label_for(s, place, fuel):
             "ZA-diesel0005": "South Africa (diesel 0.005% S wholesale, Gauteng)", "WB-brent": "Brent crude (World Bank monthly average)"}[s]
 
 
+
+LICENCE = {"eu-oil-bulletin": "European Commission reuse policy (CC BY 4.0); changes indicated", "uk-desnz": "Open Government Licence v3.0",
+           "us-eia": "U.S. government work, public domain", "nz-mbie": "CC BY 4.0 (Crown copyright)",
+           "jp-anre": "Public Data License 1.0 (ANRE terms; some third-party rights may be unmarked)",
+           "ecb": "ECB reuse policy: free reuse with the source quoted; rates shown unmodified",
+           "worldbank": "CC BY 4.0 (Data Catalog 0038238); third-party data may carry its own conditions",
+           "petrol-case": "CEF/DMPR official notice, as on the released petrol page"}
+CEF_SRC = {f"CEF-{y}-{m}": n for n, (y, m) in enumerate([("2025", "12")] + [("2026", f"{i:02d}") for i in range(1, 13)], 1)}
+
+
+def source_registry(manifest, ident):
+    """Every source identity used, with a short public id (anchor on fuel/provenance.html)."""
+    reg = {}
+    for i, k in enumerate(sorted(ident), 1):
+        r = {"id": f"S{i:02d}", "key": k, "sha256": ident[k]}
+        if k in manifest:
+            f = manifest[k]
+            r.update(name=k.split("/")[-1], url=f["source_url"].split(" ")[0], bytes=f["bytes"], retrieved=f["retrieved_utc"],
+                     licence=LICENCE[k.split("/")[0]], note="")
+        else:
+            base = k.split("/")[-1]
+            n = CEF_SRC[base[:11]]
+            r.update(name=base, url=f"../provenance.html#src-{n:03d}", bytes=None, retrieved="",
+                     licence=LICENCE["petrol-case"],
+                     note=f"Text extracted from the retained CEF PDF listed as SRC-{n:03d} on the released provenance page (same file identity as GPT's frozen research pins).")
+        reg[k] = r
+    return reg
+
+
+def src_link(m, key, up=""):
+    r = m["sources"][key]
+    return f'<a href="{up}provenance.html#{r["id"]}">{r["id"]}</a>'
+
+
+def src_key(path):
+    """normalise a source path to the extraction report's key"""
+    return path.replace("fuel-programme/sources/", "")
+
+
 def model(inp):
     obs = rows(inp["fuel-programme/data/slice1_observations.csv"])
     comp = rows(inp["fuel-programme/data/slice1_components.csv"])
     evs = rows(inp["fuel-programme/data/slice1_events.csv"])
     fx = FX(rows(inp["fuel-programme/data/slice1_fx.csv"]))
     manifest = {f["path"]: f for f in json.loads(inp["fuel-programme/sources/MANIFEST.json"])["files"]}
+    report = json.loads(inp["fuel-programme/data/slice1_extract_report.json"])
+    need(all(v["ok"] for v in report["controls"].values()) and len(report["controls"]) == 186, "extraction report: controls")
+    ident = {src_key(k): v for k, v in report["inputs"].items()}
+    need(len(ident) == 24, "extraction report: 24 source identities")
+    for k, v in ident.items():
+        if k in manifest:
+            need(manifest[k]["sha256"] == v, f"source identity differs from MANIFEST: {k}")
     rec = rows(inp["petrol-case/data/monthly_reconciliation_2026.csv"])
 
     by = {}
     for o in obs:
         need(set(o) >= {"series", "place", "fuel", "stage", "basis", "obs_date", "value", "unit", "source"}, "observation schema")
+        need(src_key(o["source"]) in ident, f"observation source without identity: {o['source']}")
         by.setdefault(o["series"], []).append(o)
     need(len(by) == 68, f"expected 68 series, found {len(by)}")
     comps = {}
@@ -202,18 +252,22 @@ def model(inp):
         need(len({o["unit"] for o in os_}) == 1, f"mixed units in {sid}")
         unit, place, fuel = f0["unit"], f0["place"], f0["fuel"]
         S = dict(id=sid, place=place, fuel=fuel, stage=f0["stage"], basis=f0["basis"], unit=unit, label=label_for(sid, place, fuel),
-                 source=f0["source"], url=manifest.get(f0["source"].replace("fuel-programme/sources/", ""), {}).get("source_url", ""),
-                 weeks=[])
+                 sources=sorted({src_key(o["source"]) for o in os_}), weeks=[])
         if sid == "WB-brent":
-            S["months"] = [dict(start=o["period_start"], end=o["period_end"], v=dec(o["value"], sid)) for o in os_]
+            S["months"] = [dict(start=o["period_start"], end=o["period_end"], v=dec(o["value"], sid), src=src_key(o["source"])) for o in os_]
             need(len(S["months"]) == 12, "WB Brent must have 12 months")
             series[sid] = S
             continue
         pts = [(pday(o["obs_date"]), o) for o in os_]
         need(len({p[0] for p in pts}) == len(pts), f"duplicate observation dates in {sid}")
+        if f0["basis"] == "statutory interval":
+            # every retained legal interval, for the continuous charts (corrections 01.2 R1; preview R2)
+            S["intervals"] = sorted([(pday(o["period_start"]), pday(o["period_end"]), dec(o["value"], sid), src_key(o["source"]), o["flags"])
+                                     for o in os_], key=lambda x: x[0])
+            for a, b in zip(S["intervals"], S["intervals"][1:]):
+                need(a[1] + timedelta(days=1) == b[0], f"{sid}: intervals not contiguous at {a[1]}")
         gaps = []
         for m in MONDAYS:
-            hit = None
             if f0["basis"] == "statutory interval":
                 hit = [o for d, o in pts if pday(o["period_start"]) <= m <= pday(o["period_end"])]
             elif f0["basis"] == "ISO-week average":
@@ -228,34 +282,32 @@ def model(inp):
             o = hit[0]
             v = dec(o["value"], f"{sid} {o['obs_date']}")
             d = pday(o["obs_date"])
-            w = dict(mon=m, d=d, v=v, status=o["status"], flags=o["flags"])
+            w = dict(mon=m, d=d, v=v, status=o["status"], flags=o["flags"], src=src_key(o["source"]))
             if f0["basis"] == "statutory interval":
                 w["ia"], w["ib"] = pday(o["period_start"]), pday(o["period_end"])
             if f0["basis"] == "ISO-week average":
                 w["pa"], w["pb"] = pday(o["period_start"]), pday(o["period_end"])
-            # components
             cs = comps.get((sid, o["obs_date"]), [])
             w["comp"] = [(c["component"], dec(c["value"], f"{sid} comp"), c["kind"]) for c in cs]
-            # EUR reference conversion
             if place in CURRENCY:
                 cur = CURRENCY[place]
                 if f0["basis"] == "ISO-week average":
                     fxr = fx.period_mean(w["pa"], w["pb"], cur)
                 elif f0["basis"] == "statutory interval":
-                    fxr = fx.point(m, cur)                        # selected Monday's fixing
+                    fxr = fx.point(m, cur)
                 else:
-                    fxr = fx.point(d, cur)                        # reference date in the file
+                    fxr = fx.point(d, cur)
                 w["fx"] = fxr
                 w["eur_l"] = per_litre_local(v, unit) / fxr["rate"] if fxr else None
             else:
                 w["fx"] = None
-                w["eur_l"] = per_litre_local(v, unit)             # EU: published EUR, no conversion
+                w["eur_l"] = per_litre_local(v, unit)
             S["weeks"].append(w)
         need(gaps == PERMITTED_GAPS.get(sid, []), f"{sid}: gaps {gaps} differ from the permitted list {PERMITTED_GAPS.get(sid, [])}")
         S["gaps"] = gaps
+        S["prov"] = [str(w["mon"]) for w in S["weeks"] if w and w["status"] == "Provisional"]
         series[sid] = S
 
-    # reconciliations at build time
     for sid, S in series.items():
         for w in S.get("weeks", []):
             if not w:
@@ -269,7 +321,6 @@ def model(inp):
                 need(abs(sum(cm.values()) - w["v"]) < D("1e-6"), f"NZ identity {sid} {w['d']}")
             if sid == "ZA-petrol95" and w["comp"]:
                 need(abs(sum(cm.values()) - w["v"]) < D("0.0005"), f"SA identity {w['d']}")
-    # UK golden test (full-precision workbook cells, corrections 01.2 R2)
     last = series["UK-ULSP"]["weeks"][-1]
     cm = {c[0]: c[1] for c in last["comp"]}
     need(abs(cm["price excluding duty and VAT"] - D("78.27145333333335")) < D("1e-6") and abs(cm["VAT"] - D("26.24429066666667")) < D("1e-6"), "UK golden test ULSP")
@@ -277,15 +328,18 @@ def model(inp):
     cm = {c[0]: c[1] for c in last["comp"]}
     need(abs(cm["price excluding duty and VAT"] - D("105.40318749999999")) < D("1e-6") and abs(cm["VAT"] - D("31.670637499999998")) < D("1e-6"), "UK golden test ULSD")
     need(fmt(series["UK-ULSP"]["weeks"][-1]["v"], D("0.01")) == "157.47" and fmt(series["UK-ULSD"]["weeks"][-1]["v"], D("0.01")) == "190.02", "UK display test")
+    # final statutory steps (preview R2): present, after the last selected Monday, never matched to a week
+    for sid, a, v in (("ZA-petrol95", date(2026, 12, 2), D("2672.0")), ("ZA-diesel005", date(2026, 12, 2), D("3037.48")), ("ZA-diesel0005", date(2026, 12, 2), D("3065.88"))):
+        need(series[sid]["intervals"][-1][0] == a and series[sid]["intervals"][-1][2] == v, f"{sid}: final interval")
+        need(series[sid]["weeks"][-1]["ia"] == date(2026, 11, 4), f"{sid}: last Monday must use the 4 Nov interval")
 
-    # SA bridge (released per-adjustment CEF attributions, petrol only)
     adj = []
     for r in rec:
         parts = {k: dec(r[k], k) for k in ("cef_product_prices", "cef_exchange_rate", "rounding_to_cent", "cef_pump_rounding",
                                            "delta_state_levies", "delta_slate_levy", "delta_margins", "delta_transport_zone")}
         need(abs(sum(parts.values()) - dec(r["published_change"], "chg")) < D("0.0005"), f"SA bridge identity {r['release']}")
         adj.append(dict(release=r["release"], frm=dec(r["from_retail"], "f"), to=dec(r["to_retail"], "t"), parts=parts,
-                        eff=r["effective_period"][:10]))
+                        eff="-".join(reversed(r["effective_period"][:10].split("/")))))
     need(len(adj) == 12, "SA bridge needs 12 adjustments")
     tot = sum(sum(a["parts"].values()) for a in adj)
     need(tot == D("531.000"), f"SA annual attribution total {tot}")
@@ -293,9 +347,10 @@ def model(inp):
     events = []
     for e in evs:
         need(e["type"] in ("policy", "publication", "methodology", "external_event"), f"event type {e['type']}")
+        need(src_key(e["source_file"]) in ident, f"event source without identity: {e['source_file']}")
         events.append(e)
     need(len(events) == 149, f"expected 149 events, found {len(events)}")
-    return dict(series=series, events=events, fx=fx, adj=adj, manifest=manifest)
+    return dict(series=series, events=events, fx=fx, adj=adj, manifest=manifest, ident=ident, sources=source_registry(manifest, ident))
 
 
 # ------------------------------------------------------------------ rendering helpers
@@ -312,16 +367,25 @@ def eur_disp(v):
     return fmt(v, D("0.001")) + " EUR/l" if v is not None else "—"
 
 
+
 def fx_text(w, cur):
+    """text for the FX cell: rates unmodified; any mean labelled as our calculation"""
     f = w.get("fx")
     if f is None:
         return "no conversion: FX stale"
     if len(f["dates"]) > 1:
-        return f"mean of {len(f['dates'])} ECB fixings {human(f['dates'][0])}–{human(f['dates'][-1])}"
+        return f"ECB {' · '.join(f['raw'])}; mean {fmt(f['rate'], D('0.000001'))} {cur}/EUR (our calculation)"
     t = f"ECB {human(f['dates'][0])}: {f['raw'][0]} {cur}/EUR"
     if f["age"]:
-        t += f" (previous fixing, −{f['age']} days)"
+        t += f" (previous fixing, −{f['age']} days; TARGET closing day)"
     return t
+
+
+def fx_links(w, cur, up):
+    f = w.get("fx")
+    if not f:
+        return ""
+    return " ".join(f'<a href="{up}fx/{cur}.html#d{d}">{d.day} {d.strftime("%b")}</a>' for d in f["dates"])
 
 
 def head(title, desc, depth, current="fuel"):
@@ -386,6 +450,12 @@ def credits_html():
 
 
 # ------------------------------------------------------------------ static table page
+
+CSV_HEAD = ["series", "week_monday", "observation_date", "period_start", "period_end", "value_source_unit", "source_unit",
+            "components_source_unit", "eur_per_litre_reference", "fx_rule_and_rates", "fx_fixing_dates", "status",
+            "event_ids", "source_file", "source_sha256", "vintage"]
+
+
 def table_page(m, S):
     sid, cur = S["id"], CURRENCY.get(S["place"])
     title = S["label"]
@@ -406,7 +476,7 @@ def table_page(m, S):
     if sid == "NZ-diesel":
         notes.append("Excludes road-user charges, which diesel vehicles pay outside the pump price.")
     if S["place"] == "NZ":
-        notes.append("Weekly averages. EUR figures use the mean of the ECB fixings inside that week, not MBIE's own exchange rate. Provisional weeks will change.")
+        notes.append("Weekly averages. EUR figures use the mean of the ECB fixings inside that week (rates listed, mean is our calculation), not MBIE's own exchange rate. Provisional weeks will change.")
     if S["place"] == "JP":
         notes.append("Consumption tax included. Whether diesel prices include the diesel transaction tax is not stated in the retained files, so no tax split is shown.")
     if S["place"] == "US":
@@ -414,29 +484,25 @@ def table_page(m, S):
     if S["place"] == "UK":
         notes.append("In bank-holiday weeks, DESNZ collects on the next working morning; the file dates those weeks Monday, and the EUR conversion uses the file's reference date.")
     if S["place"] == "ZA":
-        notes.append("Regulated prices drawn over their legal interval. Each week shows the price in force on its Monday. The 5 Nov 2025 interval comes from the CEF statistics table; no composition was retained for it.")
+        notes.append("Regulated prices hold over a legal interval. Each week shows the price in force on its Monday; every interval, including the one from 2 Dec 2026, is in the interval table.")
     if sid.startswith("ZA-diesel"):
         notes.append("Regulated wholesale list price, not a pump price. Diesel retail prices are not regulated in South Africa.")
     if sid == "ZA-diesel005":
         notes.append("For 5 Nov – 2 Dec 2025 the grade is identified by our match: the statistics table's diesel equals the 0.05% S wholesale price in all 13 intervals.")
+    if S["place"] in CURRENCY:
+        notes.append(f"ECB rates used are listed unmodified on the {cur} fixing page; follow the dates in each row.")
     if notes:
         out.append('<ul class="notes">' + "".join(f"<li>{esc(n)}</li>" for n in notes) + "</ul>")
+    if S["place"] == "ZA":
+        out.append('<p><a href="ZA-intervals.html">All SA regulated intervals (table)</a></p>')
     comp_names = []
     for w in S["weeks"]:
         if w:
             for c in w["comp"]:
-                if c[0] not in comp_names:
-                    comp_names.append(c[0])
-    if sid == "ZA-petrol95":
-        groups = []
-        for n in comp_names:
-            g = n.split(" | ")[0]
-            if g not in groups:
-                groups.append(g)
-        comp_cols = groups
-    else:
-        comp_cols = comp_names
-    hdr = ["Week (Mon)", "Date / period", "Value"] + comp_cols + (["EUR/l (reference)", "ECB fixing used"] if cur else ["EUR/l"]) + ["Status", "Events"]
+                k = c[0].split(" | ")[0] if sid == "ZA-petrol95" else c[0]
+                if k not in comp_names:
+                    comp_names.append(k)
+    hdr = ["Week (Mon)", "Date / period", "Value"] + [f"{c} ({unit_disp(S)[0]})" for c in comp_names] + (["EUR/l (reference)", "ECB fixing used", "Fixing dates"] if cur else ["EUR/l"]) + ["Status", "Source", "Events"]
     out.append(f'<div class="scroll" tabindex="0" role="region" aria-label="Weekly table"><table class="wide"><caption>{esc(title)}: one row per selected week. '
                f'Values at display precision; calculations use full source precision. <a href="{esc(sid)}.csv">CSV</a></caption><thead><tr>'
                + "".join(f'<th scope="col">{esc(h)}</th>' for h in hdr) + "</tr></thead><tbody>")
@@ -445,12 +511,12 @@ def table_page(m, S):
     for i, mon in enumerate(MONDAYS):
         w = S["weeks"][i]
         wev = [e for e in evs if mon <= pday(e["date_start"]) <= mon + timedelta(days=6)]
-        we = [e["id"] for e in wev]
+        we = " ".join(e["id"] for e in wev)
         weh = " ".join(f'<a href="{ev_href(e, "../")}">{e["id"]}</a>' for e in wev)
         if w is None:
             state = GAP_STATE[sid]
-            out.append(f'<tr><th scope="row">{human(mon)}</th><td colspan="{len(hdr) - 3}" class="dim">{esc(state)}</td><td>{weh}</td></tr>')
-            csvrows.append([str(mon), "", "", "", state, " ".join(we)])
+            out.append(f'<tr><th scope="row">{human(mon)}</th><td colspan="{len(hdr) - 2}" class="dim">{esc(state)}</td><td>{weh}</td></tr>')
+            csvrows.append([sid, str(mon), "", "", "", "", S["unit"], "", "", "", "", state, we, "", "", VINTAGE])
             continue
         if "ia" in w:
             dp = f"in force {human(w['ia'])} – {human(w['ib'])}"
@@ -462,48 +528,138 @@ def table_page(m, S):
         for c in w["comp"]:
             k = c[0].split(" | ")[0] if sid == "ZA-petrol95" else c[0]
             cm[k] = cm.get(k, D(0)) + c[1]
-        cells = [val_disp(S, cm[c]) if c in cm else "unsplit" for c in comp_cols]
+        u_, st_, dv_ = unit_disp(S)
+        cells = [fmt(cm[c] / dv_, st_) if c in cm else "unsplit" for c in comp_names]
         st = w["status"] or ""
         if w["flags"]:
             st = (st + "; " if st else "") + w["flags"]
         eur = eur_disp(w["eur_l"])
-        row = [human(mon), dp, val_disp(S, w["v"])] + cells + ([eur, fx_text(w, cur)] if cur else [eur]) + [st, " ".join(we)]
-        out.append(f'<tr><th scope="row">{esc(row[0])}</th>' + "".join(f'<td{" class=n" if 2 <= j < 3 + len(comp_cols) + 1 else ""}>{esc(x)}</td>'
-                                                                         for j, x in enumerate(row[1:-1], 1)) + f"<td>{weh}</td></tr>")
-        csvrows.append([str(mon), str(w["d"]), str(w["v"]), ";".join(f"{c[0]}={c[1]}" for c in w["comp"]),
-                        str(q(w["eur_l"], D("0.000001"))) if w["eur_l"] is not None else "", st + (" | " + fx_text(w, cur) if cur else ""), " ".join(we)])
+        src = m["sources"][w["src"]]
+        num_cells = [val_disp(S, w["v"])] + cells + [eur]
+        row = f'<tr><th scope="row">{human(mon)}</th><td>{esc(dp)}</td>' + "".join(f'<td class="n">{esc(x)}</td>' for x in num_cells)
+        if cur:
+            row += f"<td>{esc(fx_text(w, cur))}</td><td>{fx_links(w, cur, '../')}</td>"
+        row += f'<td>{esc(st)}</td><td>{src_link(m, w["src"], "../")}</td><td>{weh}</td></tr>'
+        out.append(row)
+        f = w.get("fx")
+        csvrows.append([sid, str(mon), str(w["d"]), str(w.get("ia", w.get("pa", ""))), str(w.get("ib", w.get("pb", ""))), str(w["v"]), S["unit"],
+                        ";".join(f"{c[0]}={c[1]}" for c in w["comp"]),
+                        str(q(w["eur_l"], D("0.000001"))) if w["eur_l"] is not None else "",
+                        fx_text(w, cur) if cur else "published in EUR (no conversion)",
+                        " ".join(str(d) for d in f["dates"]) if f else "", st, we, src["key"], src["sha256"], VINTAGE])
     out.append("</tbody></table></div>")
-    out.append(f'<p class="src">Source: <a href="{esc(S["url"] or "../index.html#credits")}">{esc(S["source"].split("/")[-1])}</a> · '
-               f'research file <code>{esc(S["source"])}</code> · credits and licences on the <a href="../index.html#credits">fuel page</a>. '
-               f'Event ids are listed in the <a href="../events.html">dated records</a>.</p>')
+    srcs = ", ".join(src_link(m, k, "../") for k in S["sources"])
+    out.append(f'<p class="src">Sources: {srcs} (identities and links on the <a href="../provenance.html">fuel provenance page</a>) · '
+               f'credits and licences on the <a href="../index.html#credits">fuel page</a> · event ids are listed in the <a href="../events.html">dated records</a>.</p>')
     out.append(FOOT)
     buf = io.StringIO()
     wr = csv.writer(buf, lineterminator="\n")
-    wr.writerow(["week_monday", "observation_date", "value_source_unit", "components_source_unit", "eur_per_litre_reference", "status_and_fx", "event_ids"])
-    wr.writerow(["# series", sid, S["unit"], S["source"], VINTAGE, "", ""])
+    wr.writerow(CSV_HEAD)
+    for r in csvrows:
+        need(len(r) == len(CSV_HEAD), f"CSV row width {sid}")
     wr.writerows(csvrows)
     return "".join(out), buf.getvalue()
 
 
+def intervals_page(m):
+    out = [head("South Africa: regulated intervals", "Every retained South African regulated price interval, Nov 2025 to Jan 2027.", 2), BADGE,
+           '<h2 class="pagetitle">South Africa: every regulated interval</h2>',
+           '<p>The continuous charts draw these legal intervals, clipped to the view (1 Dec 2025 – 6 Dec 2026). Weekly tables show the price in force on each Monday, '
+           'so the interval from 2 Dec 2026 appears here and in the charts but is never a week\'s matched value.</p>',
+           '<div class="scroll" tabindex="0" role="region" aria-label="Interval table"><table><caption>Regulated intervals, SA c/l (Gauteng). <a href="ZA-intervals.csv">CSV</a></caption><thead><tr><th scope="col">Series</th><th scope="col">From</th>'
+           '<th scope="col">To</th><th scope="col" class="n">c/l</th><th scope="col">Note</th><th scope="col">Source</th></tr></thead><tbody>']
+    buf = io.StringIO()
+    wr = csv.writer(buf, lineterminator="\n")
+    wr.writerow(["series", "interval_start", "interval_end", "value_zac_per_l", "note", "source_file", "source_sha256", "vintage"])
+    for sid in ("ZA-petrol95", "ZA-diesel005", "ZA-diesel0005"):
+        S = m["series"][sid]
+        if sid == "ZA-diesel0005":
+            out.append(f'<tr><th scope="row">{esc(S["label"])}</th><td>5 Nov 2025</td><td>2 Dec 2025</td><td class="n">—</td><td>absent in this vintage</td><td></td></tr>')
+        for a, b, v, src, flags in S["intervals"]:
+            step = unit_disp(S)[1]
+            note = flags or ""
+            out.append(f'<tr><th scope="row">{esc(S["label"])}</th><td>{human(a)}</td><td>{human(b)}</td><td class="n">{fmt(v, step)}</td>'
+                       f'<td>{esc(note)}</td><td>{src_link(m, src, "../")}</td></tr>')
+            wr.writerow([sid, a, b, v, note, m["sources"][src]["key"], m["sources"][src]["sha256"], VINTAGE])
+    out.append("</tbody></table></div>")
+    out.append(FOOT)
+    return "".join(out), buf.getvalue()
+
+
+def fx_pages(m):
+    pages = {}
+    fx = m["fx"]
+    used = {}
+    for S in m["series"].values():
+        for w in S.get("weeks", []):
+            if w and w.get("fx"):
+                for d in w["fx"]["dates"]:
+                    used.setdefault((CURRENCY[S["place"]], d), set()).add(S["id"])
+    for cur in sorted(set(CURRENCY.values())):
+        out = [head(f"ECB reference rates, {cur}", f"ECB euro reference rates for {cur} used in the fuel reference conversions.", 2), BADGE,
+               f'<h2 class="pagetitle">ECB reference rates: {cur} per EUR</h2>',
+               '<p>Every ECB fixing on the expected calendar from 27 Nov 2025 to 30 Nov 2026 (TARGET closing days excluded), shown unmodified. '
+               'Source: ECB. Rows marked "used" were used for at least one reference conversion; weekly means are our calculation and are stated on the weekly tables.</p>',
+               f'<table><caption>{cur} per EUR. <a href="{cur}.csv">CSV</a></caption><thead><tr><th scope="col">Date</th><th scope="col" class="n">{cur} per EUR</th><th scope="col">Used by</th></tr></thead><tbody>']
+        buf = io.StringIO()
+        wr = csv.writer(buf, lineterminator="\n")
+        wr.writerow(["date", "units_per_eur", "used_by_series", "source_file", "source_sha256", "vintage"])
+        key = "ecb/ECB-eurofxref-hist.zip"
+        for d in fx.expected:
+            raw = fx.r[d][cur][1]
+            u = sorted(used.get((cur, d), []))
+            out.append(f'<tr id="d{d}"><th scope="row">{d}</th><td class="n">{esc(raw)}</td><td>{esc(" ".join(u)) if u else ""}</td></tr>')
+            wr.writerow([d, raw, " ".join(u), key, m["sources"][key]["sha256"], VINTAGE])
+        out.append("</tbody></table>")
+        out.append(f'<p class="src">Source: {src_link(m, key, "../")} · TARGET closing days in the extent: ' + ", ".join(str(x) for x in sorted(TARGET_CLOSING)) + ".</p>")
+        out.append(FOOT)
+        pages[f"fx/{cur}.html"], pages[f"fx/{cur}.csv"] = "".join(out), buf.getvalue()
+    return pages
+
+
+def provenance_page(m, inp):
+    out = [head("Fuel slice 1: provenance", "Source, code and data identities behind the fuel pages.", 1), BADGE,
+           '<h2 class="pagetitle">Provenance</h2>',
+           '<p>Every source file behind a value or a dated record on these pages, with its fingerprint (SHA-256). The retained copies are private; '
+           'this page records identities, not the files. Source values are observations; conversions, splits and means are our calculations, labelled where shown.</p>']
+    for k, r in sorted(m["sources"].items(), key=lambda kv: kv[1]["id"]):
+        out.append(f'<div class="prov" id="{r["id"]}"><h3>{r["id"]} · {esc(r["name"])}</h3><dl>'
+                   f'<dt>Link</dt><dd><a href="{esc(r["url"])}">{esc(r["url"])}</a></dd>'
+                   f'<dt>Retained file</dt><dd><code>{esc(k if k.startswith("petrol-case") else "fuel-programme/sources/" + k)}</code>'
+                   + (f' ({r["bytes"]:,} B, retrieved {esc(r["retrieved"])})' if r["bytes"] else "") + '</dd>'
+                   f'<dt>SHA-256</dt><dd><code>{r["sha256"]}</code></dd><dt>Terms</dt><dd>{esc(r["licence"])}</dd>'
+                   + (f'<dt>Note</dt><dd>{esc(r["note"])}</dd>' if r["note"] else "") + "</dl></div>")
+    out.append('<h2>Processed data and code</h2><div class="prov"><dl>')
+    for rel, (size, digest) in sorted({**PINS, **CODE_PINS}.items()):
+        out.append(f'<dt><code>{esc(rel)}</code></dt><dd>{size:,} B · <code>{digest}</code></dd>')
+    out.append('</dl></div><p class="src">Built by <code>tools/build_fuel_slice1.py</code> in this repository (pinned inputs above; <code>--check</code> rebuilds read-only). '
+               'Extraction controls: 186, all passing, recorded in <code>slice1_extract_report.json</code>.</p>')
+    out.append(FOOT)
+    return "".join(out)
+
+
+
 def brent_page(m):
     S = m["series"]["WB-brent"]
+    key = S["months"][0]["src"]
     out = [head("Brent crude, monthly average", "World Bank monthly Brent averages, Dec 2025 to Nov 2026.", 2), BADGE,
            '<h2 class="pagetitle">Brent crude, monthly average (World Bank)</h2>',
            '<p><span class="tag">Basis</span>monthly average <span class="tag">Unit</span>USD per barrel (nominal)</p>',
            '<ul class="notes"><li>Crude oil, UK Brent 38° API. Sources named by the World Bank: Bloomberg Finance L.P.; Energy Intelligence Group (EIG); OPEC; World Bank.</li>'
            '<li>Monthly averages only. A daily Brent series is held: the retained EIA file does not name its data provider.</li></ul>',
-           '<table><caption>Brent monthly averages. <a href="WB-brent.csv">CSV</a></caption><thead><tr><th scope="col">Month</th><th scope="col" class="n">USD/bbl</th><th scope="col">Events in month</th></tr></thead><tbody>']
+           '<table><caption>Brent monthly averages. <a href="WB-brent.csv">CSV</a></caption><thead><tr><th scope="col">Month</th><th scope="col" class="n">USD/bbl</th><th scope="col">Source</th><th scope="col">Events in month</th></tr></thead><tbody>']
     buf = io.StringIO()
     wr = csv.writer(buf, lineterminator="\n")
-    wr.writerow(["month_start", "month_end", "usd_per_bbl", "event_ids"])
+    wr.writerow(["month_start", "month_end", "usd_per_bbl", "event_ids", "source_file", "source_sha256", "vintage"])
     for mo in S["months"]:
         a, b = pday(mo["start"]), pday(mo["end"])
-        we = [e["id"] for e in m["events"] if e["type"] == "external_event" and a <= pday(e["date_start"]) <= b]
-        out.append(f'<tr><th scope="row">{a.strftime("%b %Y")}</th><td class="n">{fmt(mo["v"], D("0.1"))}</td><td>{" ".join(we)}</td></tr>')
-        wr.writerow([a, b, mo["v"], " ".join(we)])
+        wev = [e for e in m["events"] if e["type"] == "external_event" and a <= pday(e["date_start"]) <= b]
+        out.append(f'<tr><th scope="row">{a.strftime("%b %Y")}</th><td class="n">{fmt(mo["v"], D("0.1"))}</td><td>{src_link(m, mo["src"], "../")}</td>'
+                   f'<td>{" ".join(f"""<a href="{ev_href(e, "../")}">{e["id"]}</a>""" for e in wev)}</td></tr>')
+        wr.writerow([a, b, mo["v"], " ".join(e["id"] for e in wev), m["sources"][mo["src"]]["key"], m["sources"][mo["src"]]["sha256"], VINTAGE])
     out.append("</tbody></table>")
-    out.append('<p class="src">Source: The World Bank: Commodity Prices – History and Projections: Bloomberg Finance L.P.; EIG; OPEC; World Bank (CC BY 4.0). '
-               'Research file <code>fuel-programme/sources/worldbank/WB-CMO-Historical-Data-Monthly.xlsx</code>.</p>')
+    out.append('<p class="src">Source: The World Bank: Commodity Prices – History and Projections: Bloomberg Finance L.P.; EIG; OPEC; World Bank (CC BY 4.0) · '
+               f'{src_link(m, key, "../")}.</p>')
     out.append(FOOT)
     return "".join(out), buf.getvalue()
 
@@ -517,13 +673,15 @@ def ev_href(e, up=""):
     return f"{up}events-{qkey(e)}.html#{e['id']}"
 
 
+
 def events_pages(m):
     """One page per calendar quarter (pagination rule, corrections 01.2), plus a short index page."""
     qs = {}
     for e in m["events"]:
         qs.setdefault(qkey(e), []).append(e)
     intro = ('<p>Every marker in the explorer is one of these records: a dated statement from a named source, never shown as the cause of a price move. '
-             'Where a source states its own reason, its wording is quoted and marked <span class="tag">Official attribution</span>.</p>')
+             'Where a source states its own reason, its wording is quoted and marked <span class="tag">Official attribution</span>. '
+             'Each record links to its source identity and gives the locator used to find it.</p>')
     nav = '<p>Quarters: ' + " · ".join(f'<a href="events-{k}.html">{k[:4]} Q{k[-1]}</a> ({len(v)})' for k, v in sorted(qs.items())) + "</p>"
     pages = {"events.html": "".join([head("Dated records (events)", "Typed, dated official records shown beside the fuel prices.", 1), BADGE,
                                      '<h2 class="pagetitle">Dated records</h2>', intro,
@@ -533,14 +691,15 @@ def events_pages(m):
         out = [head(f"Dated records, {k[:4]} Q{k[-1]}", "Typed, dated official records shown beside the fuel prices.", 1), BADGE,
                f'<h2 class="pagetitle">Dated records, {k[:4]} Q{k[-1]}</h2>', intro, nav,
                f'<div class="scroll" tabindex="0" role="region" aria-label="Event table"><table class="wide"><caption>{len(evs)} records starting in {k[:4]} Q{k[-1]}</caption>'
-               '<thead><tr><th scope="col">Id</th><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Place</th><th scope="col">Record</th><th scope="col">Source</th></tr></thead><tbody>']
+               '<thead><tr><th scope="col">Id</th><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Place</th><th scope="col">Record</th><th scope="col">Source and locator</th></tr></thead><tbody>']
         for e in evs:
             dt = e["date_start"] + (f" to {e['date_end']}" if e["date_end"] else "")
             lab = esc(e["label"])
             if e["attribution_text"]:
                 lab += f' <span class="tag">Official attribution</span> “{esc(e["attribution_text"])}”'
+            sk = src_key(e["source_file"])
             out.append(f'<tr id="{e["id"]}"><th scope="row">{e["id"]}</th><td>{dt}</td><td>{e["type"].replace("_", " ")}</td><td>{e["place"]}</td>'
-                       f'<td>{lab}</td><td class="src">{esc(e["source_file"].split("/")[-1])}</td></tr>')
+                       f'<td>{lab}</td><td class="src">{src_link(m, sk)} · {esc(e["locator"])}</td></tr>')
         out.append("</tbody></table></div>")
         out.append(FOOT)
         pages[f"events-{k}.html"] = "".join(out)
@@ -548,56 +707,65 @@ def events_pages(m):
 
 
 # ------------------------------------------------------------------ data files for the explorer
-def jnum(v, step):
-    return float(q(v, step)) if v is not None else None
+
+def ds(v, step):
+    """display string: rounded once, half away from zero, from full precision; no thousands separator"""
+    return None if v is None else str(q(v, step)).replace("-", "−")
+
+
+
+def envelope(name, data):
+    return json.dumps({"schema": SCHEMA, "vintage": VINTAGE, "file": name, "data": data}, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
 
 
 def explorer_data(m):
-    """Compact per-view files. Values are in display units, rounded to display precision + 2 decimals
-    (EUR/l to 5 decimals); the browser rounds again for display. Full precision stays in the CSVs."""
+    """Per-view files. Every number the explorer shows is a display string made here, rounded once from full
+    precision (preview R1); the browser does no rounding of rounded values. Each file is wrapped in an envelope
+    and listed in meta.json with its size and SHA-256 (preview R3)."""
     sers = m["series"]
-    meta = {"vintage": VINTAGE, "mondays": [str(x) for x in MONDAYS], "extent_end": str(EXT_END), "series": []}
-    prices = {"petrol": {}, "diesel": {}}
-    taxes = {}
+    meta = {"schema": SCHEMA, "vintage": VINTAGE, "mondays": [str(x) for x in MONDAYS], "extent_end": str(EXT_END), "series": []}
+    prices = {"petrol": {"w": {}, "i": {}}, "diesel": {"w": {}, "i": {}}}
+    taxes = {"petrol": {}, "diesel": {}}
     for sid, S in sers.items():
         if sid == "WB-brent":
             continue
         u, step, div = unit_disp(S)
-        dp = -step.as_tuple().exponent
-        st2 = D(1).scaleb(-(dp + 2))
         meta["series"].append({"id": sid, "place": S["place"], "fuel": S["fuel"], "label": S["label"], "stage": S["stage"], "basis": S["basis"],
-                               "unit": u, "dp": dp, "gaps": S["gaps"], "gap_state": GAP_STATE.get(sid, ""), "cur": CURRENCY.get(S["place"], "EUR"),
+                               "unit": u, "gaps": S["gaps"], "prov": S["prov"], "gap_state": GAP_STATE.get(sid, ""), "cur": CURRENCY.get(S["place"], "EUR"),
                                "aggregate": S["place"] == "EU27", "wholesale": sid.startswith("ZA-diesel")})
         if sid.startswith("ZA-diesel"):
             continue
+        if "intervals" in S:
+            prices[S["fuel"]]["i"][sid] = [[str(a), str(b), ds(v / div, step)] for a, b, v, _, _ in S["intervals"]]
         ws = []
         for i, w in enumerate(S["weeks"]):
             if w is None:
                 ws.append(0)
                 continue
-            r = [jnum(w["v"] / div, st2), jnum(w["eur_l"], D("0.00001"))]
+            r = [ds(w["v"] / div, step), ds(w["eur_l"], D("0.001"))]
             ex = {}
             off = (w["d"] - MONDAYS[i]).days
             if off:
-                ex["o"] = off                                     # observation date = Monday + o days
+                ex["o"] = off
             if "ia" in w:
                 ex["i"] = [str(w["ia"]), str(w["ib"])]
             if w["status"] == "Provisional":
                 ex["s"] = 1
             if w["flags"] and not w["flags"].startswith("from CEF"):
-                ex["f"] = 1 if "Tuesday" in w["flags"] else 2     # 1 Tuesday survey, 2 UK bank-holiday collection
+                ex["f"] = 1 if "Tuesday" in w["flags"] else 2
             if S["place"] in CURRENCY:
                 f = w.get("fx")
                 if f is None:
                     ex["x"] = 0
                 elif len(f["dates"]) > 1:
-                    ex["n"] = len(f["dates"])
-                elif f["age"]:
-                    ex["a"] = f["age"]
-            if ex:
-                r.append(ex)
+                    ex["n"], ex["m"] = len(f["dates"]), ds(f["rate"], D("0.000001"))
+                else:
+                    ex["r"] = f["raw"][0]
+                    if f["age"]:
+                        ex["a"] = f["age"]
+            r.append(ex)
             ws.append(r)
-        prices[S["fuel"]][sid] = ws
+        prices[S["fuel"]]["w"][sid] = ws
         names = []
         for w in S["weeks"]:
             if w:
@@ -605,8 +773,6 @@ def explorer_data(m):
                     k = c[0].split(" | ")[0] if sid == "ZA-petrol95" else c[0]
                     if k not in names:
                         names.append(k)
-        if sid.startswith("EU-"):
-            names = ["price excluding taxes"]                     # taxes = price - ex-tax (calculation, done in the browser)
         tw = []
         for w in S["weeks"]:
             if w is None or not w["comp"]:
@@ -616,26 +782,91 @@ def explorer_data(m):
             for c in w["comp"]:
                 k = c[0].split(" | ")[0] if sid == "ZA-petrol95" else c[0]
                 cm[k] = cm.get(k, D(0)) + c[1]
-            tw.append([jnum(cm[k] / div, st2) for k in names])
-        taxes[sid] = {"n": names, "w": tw}
-    sad = {}
-    for sid in ("ZA-diesel005", "ZA-diesel0005"):
-        sad[sid] = [0 if w is None else [jnum(w["v"], D("0.001")), str(w["ia"]), str(w["ib"])] for w in sers[sid]["weeks"]]
-    bridge = {"sa": [{"release": a["release"], "effective": a["eff"], "from": float(a["frm"]), "to": float(a["to"]),
-                      "parts": {k: float(v) for k, v in a["parts"].items()}} for a in m["adj"]],
-              "nz": {sid: [0 if w is None else [w["status"][0]] + [float(q(c[1], D("0.0001"))) for c in w["comp"]]
-                           for w in sers[sid]["weeks"]] for sid in ("NZ-regular", "NZ-diesel")},
+            tw.append(" ".join([ds(cm[k] / div, step) for k in names] + [ds(cm[k] / w["v"] * 100, D("0.1")) for k in names]))
+        taxes[S["fuel"]][sid] = {"n": names, "w": tw}
+    sad = {sid: [[str(a), str(b), ds(v, unit_disp(sers[sid])[1])] for a, b, v, _, _ in sers[sid]["intervals"]] for sid in ("ZA-diesel005", "ZA-diesel0005")}
+    za = sers["ZA-petrol95"]["intervals"]
+    first = [x for x in za if x[1] + timedelta(days=1) == pday(m["adj"][0]["eff"])]
+    need(len(first) == 1 and first[0][2] == m["adj"][0]["frm"], "SA bridge: opening interval")
+
+    def milli(v):
+        x = v * 1000
+        need(x == x.to_integral_value(), f"SA bridge value not exact to 0.001: {v}")
+        return int(x)
+    for a, b in zip(m["adj"], m["adj"][1:]):
+        need(a["to"] == b["frm"], "SA bridge chain")
+    bridge = {"sa_dates": [str(first[0][0])] + [a["eff"] for a in m["adj"]],
+              "sa_price": [milli(m["adj"][0]["frm"])] + [milli(a["to"]) for a in m["adj"]],
+              "sa_parts": [[milli(a["parts"][k]) for k in ("cef_product_prices", "cef_exchange_rate", "rounding_to_cent", "cef_pump_rounding",
+                                                           "delta_state_levies", "delta_slate_levy", "delta_margins", "delta_transport_zone")] for a in m["adj"]],
+              "nz": {sid: [0 if w is None else [w["status"][0]] + [str(c[1]) for c in w["comp"]] for w in sers[sid]["weeks"]] for sid in ("NZ-regular", "NZ-diesel")},
               "nz_names": [c[0] for c in sers["NZ-regular"]["weeks"][0]["comp"]]}
-    ev = [{"id": e["id"], "t": e["type"], "p": e["place"], "a": e["date_start"], "b": e["date_end"], "l": e["label"],
-           **({"q": e["attribution_text"]} if e["attribution_text"] else {})} for e in m["events"]]
-    upstream = {"brent": [{"m": mo["start"][:7], "v": float(mo["v"])} for mo in sers["WB-brent"]["months"]],
+    for sid in ("NZ-regular", "NZ-diesel"):
+        need(all(w is None or [c[0] for c in w["comp"]] == bridge["nz_names"] for w in sers[sid]["weeks"]), f"{sid}: component order")
+    ev = []
+    for e in m["events"]:
+        r = m["sources"][src_key(e["source_file"])]
+        x = {"id": e["id"], "t": e["type"], "p": e["place"], "a": e["date_start"], "b": e["date_end"], "l": e["label"], "c": e["statement_class"],
+             "s": r["id"], "h": r["sha256"], "k": e["locator"]}
+        if e["attribution_text"]:
+            x["q"] = e["attribution_text"]
+        ev.append(x)
+    upstream = {"brent": [{"m": mo["start"][:7], "v": ds(mo["v"], D("0.1")), "s": m["sources"][mo["src"]]["id"]} for mo in sers["WB-brent"]["months"]],
                 "held": "Daily Brent (EIA) held: the retained EIA file does not name its data provider."}
-    files = {"meta.json": meta, "prices-petrol.json": prices["petrol"], "prices-diesel.json": prices["diesel"], "taxes.json": taxes,
-             "bridge.json": bridge, "events.json": ev, "upstream.json": upstream, "sa-diesel.json": sad}
-    enc = {k: json.dumps(v, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n" for k, v in files.items() if k != "meta.json"}
-    meta["files"] = {k: len(v.encode("utf-8")) for k, v in sorted(enc.items())}
+    files = {"prices-petrol.json": prices["petrol"], "prices-diesel.json": prices["diesel"], "taxes-petrol.json": taxes["petrol"],
+             "taxes-diesel.json": taxes["diesel"], "bridge.json": bridge, "events.json": ev, "upstream.json": upstream, "sa-diesel.json": sad}
+    enc = {k: envelope(k, v) for k, v in files.items()}
+    meta["files"] = {k: {"bytes": len(v.encode("utf-8")), "sha256": hashlib.sha256(v.encode("utf-8")).hexdigest()} for k, v in sorted(enc.items())}
     enc["meta.json"] = json.dumps(meta, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
     return {f"data/{k}": v for k, v in enc.items()}
+
+IDC = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_$")
+
+
+def squeeze(ln):
+    """drop spaces outside string and regex literals unless both neighbours are identifier characters"""
+    out, i, n = [], 0, len(ln)
+    while i < n:
+        c = ln[i]
+        prev = next((x for x in reversed(out) if x != " "), "")
+        if c in "'\"":
+            j = i + 1
+            while ln[j] != c:
+                j += 2 if ln[j] == "\\" else 1
+            out.append(ln[i:j + 1]); i = j + 1; continue
+        if c == "/" and (prev == "" or prev[-1] in "(,=:[!&|?{};"):
+            j, cls = i + 1, False
+            while cls or ln[j] != "/":
+                if ln[j] == "\\":
+                    j += 1
+                elif ln[j] == "[":
+                    cls = True
+                elif ln[j] == "]":
+                    cls = False
+                j += 1
+            j += 1
+            while j < n and ln[j].isalpha():
+                j += 1
+            out.append(ln[i:j]); i = j; continue
+        if c == " ":
+            a = prev[-1:] if prev else ""
+            b = ln[i + 1] if i + 1 < n else ""
+            if a in IDC and b in IDC and a and b:
+                out.append(" ")
+            i += 1; continue
+        out.append(c); i += 1
+    return "".join(out)
+
+
+def explorer_js():
+    """fuel/explorer.js = tools/fuel_explorer.src.js with comments and indentation removed (deterministic)."""
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fuel_explorer.src.js"), encoding="utf-8").read()
+    need("@VINTAGE@" in src and "@SCHEMA@" in src, "explorer source placeholders")
+    src = src.replace("@VINTAGE@", VINTAGE).replace("@SCHEMA@", SCHEMA)
+    src = re.sub(r"/\*.*?\*/", "", src, flags=re.S)
+    out = "\n".join(squeeze(ln.strip()) for ln in src.split("\n") if ln.strip()) + "\n"
+    need(len(out.encode("utf-8")) <= 30000, f"explorer.js over 30,000 B: {len(out.encode())}")
+    return "/* Crude to pump, 2026 explorer. Generated from tools/fuel_explorer.src.js by tools/build_fuel_slice1.py; edit the source. */\n" + out
 
 
 # ------------------------------------------------------------------ base page
@@ -673,8 +904,13 @@ def base_page(m):
                'Every value is also in the static tables below, which need no script.</p>'
                '<p><button type="button" id="ex-open" hidden>Open the explorer</button></p><noscript><p class="dim">Scripts are off: use the tables below.</p></noscript>'
                '<div id="ex" aria-live="polite"></div></section>')
-    out.append('<script>(function(){var b=document.getElementById("ex-open");b.hidden=false;function go(){b.disabled=true;var s=document.createElement("script");s.src="explorer.js?v='
-               + CSS_V + '";document.body.appendChild(s)}b.addEventListener("click",go);if(/[?&]v=/.test(location.search))go()})();</script>')
+    out.append('<script>(function(){var b=document.getElementById("ex-open"),ex=document.getElementById("ex"),tm;b.hidden=false;'
+               'function fail(m){clearTimeout(tm);b.disabled=false;b.textContent="Retry loading the explorer";ex.textContent=m+" The tables below are complete."}'
+               'function go(){if(window.EOT_FUEL_LOADED)return;b.disabled=true;ex.textContent="Loading explorer.js…";var s=document.createElement("script");'
+               's.src="explorer.js?v=' + CSS_V + '";s.onerror=function(){s.remove();fail("The explorer script failed to load.")};'
+               'tm=setTimeout(function(){if(!window.EOT_FUEL_LOADED){s.remove();fail("The explorer script did not load within 20 s.")}},20000);'
+               's.onload=function(){clearTimeout(tm)};document.body.appendChild(s)}'
+               'b.addEventListener("click",go);if(/[?&]v=/.test(location.search))go()})();</script>')
     # default summary: latest week, all eligible places, both fuels
     out.append(f'<section id="summary" aria-labelledby="h-sum"><h2 id="h-sum">Week of {human(last)}: all places</h2>'
                '<p>The default view without a script: the latest selected week for every eligible retail series, in its own unit and as a EUR reference conversion. '
@@ -750,22 +986,28 @@ def base_page(m):
                ", ".join(f"{k} {v}" for k, v in sorted(cnt.items())) + '. Each is listed on the <a href="events.html">full table</a>.</p></section>')
     out.append('<section id="credits" aria-labelledby="h-cr"><h2 id="h-cr">Sources, licences and changes</h2>' + credits_html() +
                '<p class="src">Built by <code>tools/build_fuel_slice1.py</code> from pinned research files; extraction by <code>fuel-programme/code/extract_slice1_v1.py</code>. '
-               'Specification 01.1 with corrections 01.2. Manual screen-reader check: not done (deferred).</p></section>')
+               'Specification 01.1 with corrections 01.2. Manual screen-reader check: not done (deferred).</p>'
+               '<p>Identities of every source, data and code file: <a href="provenance.html">fuel provenance</a>. ECB rates used, unmodified: '
+               + ", ".join(f'<a href="fx/{c}.html">{c}</a>' for c in sorted(set(CURRENCY.values()))) +
+               '. South African regulated intervals: <a href="t/ZA-intervals.html">all intervals</a>.</p></section>')
     out.append(FOOT)
     return "".join(out)
 
 
 # ------------------------------------------------------------------ render
+
 def render(root):
     inp = read_inputs(root)
     m = model(inp)
-    files = {"index.html": base_page(m), **events_pages(m)}
+    files = {"index.html": base_page(m), "provenance.html": provenance_page(m, inp), **events_pages(m), **{k: v for k, v in fx_pages(m).items()}}
+    files["t/ZA-intervals.html"], files["t/ZA-intervals.csv"] = intervals_page(m)
     for sid, S in m["series"].items():
         if sid == "WB-brent":
             files["t/WB-brent.html"], files["t/WB-brent.csv"] = brent_page(m)
             continue
         files[f"t/{sid}.html"], files[f"t/{sid}.csv"] = table_page(m, S)
     files.update(explorer_data(m))
+    files["explorer.js"] = explorer_js()
     return {f"{OUT_DIR}/{k}": v.encode("utf-8") for k, v in files.items()}
 
 
@@ -784,7 +1026,7 @@ def main():
         bad = [p for p, b in files.items() if not os.path.isfile(os.path.join(a.out, p)) or open(os.path.join(a.out, p), "rb").read() != b]
         gen = {p for p in files}
         extra = [os.path.relpath(os.path.join(dp, f), a.out) for dp, _, fs in os.walk(os.path.join(a.out, OUT_DIR)) for f in fs]
-        stray = [p for p in extra if p not in gen and p not in (f"{OUT_DIR}/explorer.js", f"{OUT_DIR}/fuel.css")]
+        stray = [p for p in extra if p not in gen and p != f"{OUT_DIR}/fuel.css"]
         if bad or stray:
             print(f"CHECK FAILED: differing {bad[:5]} ({len(bad)}); stray {stray[:5]}", file=sys.stderr)
             return 1

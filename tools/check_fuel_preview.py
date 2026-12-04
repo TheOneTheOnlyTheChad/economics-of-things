@@ -15,7 +15,8 @@ from playwright.sync_api import sync_playwright
 BASE, AXE, OUT = sys.argv[1].rstrip("/"), sys.argv[2], sys.argv[3]
 SHOTS = sys.argv[4] if len(sys.argv) > 4 else None
 PAGES = ["fuel/index.html", "fuel/events.html", "fuel/events-2026q2.html", "fuel/t/ZA-petrol95.html", "fuel/t/NZ-diesel.html",
-         "fuel/t/UK-ULSP.html", "fuel/t/EU-HU-petrol.html", "fuel/t/JP-diesel.html", "fuel/t/WB-brent.html", "fuel/t/ZA-diesel0005.html"]
+         "fuel/t/UK-ULSP.html", "fuel/t/EU-HU-petrol.html", "fuel/t/JP-diesel.html", "fuel/t/WB-brent.html", "fuel/t/ZA-diesel0005.html",
+         "fuel/provenance.html", "fuel/fx/NZD.html", "fuel/t/ZA-intervals.html"]
 axe_src = open(AXE).read()
 res = {"pages": {}, "explorer": {}}
 
@@ -85,18 +86,103 @@ with sync_playwright() as p:
     pg2.goto(f"{BASE}/fuel/index.html?v=V2&f=diesel&w=2026-04-06&p=DE,JP,UK&vin=FUEL-2026-12-04-A#explorer", wait_until="networkidle")
     pg2.wait_for_function("document.getElementById('ro') && document.getElementById('ro').textContent.indexOf('Week of') === 0", timeout=15000)
     res["explorer"]["url_state_readout"] = pg2.inner_text("#ro")[:1200]
-    # failure: missing data file
-    pg3 = ctx.new_page()
-    pg3.route("**/data/prices-petrol.json", lambda r: r.fulfill(status=404, body="no"))
-    pg3.goto(f"{BASE}/fuel/index.html?v=V2", wait_until="networkidle")
-    pg3.wait_for_timeout(1500)
-    res["explorer"]["missing_file_readout"] = pg3.inner_text("#ro")[:400]
-    # failure: incompatible vintage
-    pg4 = ctx.new_page()
-    pg4.route("**/data/meta.json", lambda r: r.fulfill(status=200, content_type="application/json", body='{"vintage":"OTHER"}'))
-    pg4.goto(f"{BASE}/fuel/index.html?v=V2", wait_until="networkidle")
-    pg4.wait_for_timeout(1500)
-    res["explorer"]["incompatible_version_readout"] = pg4.inner_text("#ro")[:400]
+    # ---- R1 in the browser: readouts equal the static tables (golden cases)
+    READY = "document.getElementById('ro') && /^(Week of|SA |Brent|\\d+ (series|places))/.test(document.getElementById('ro').textContent)"
+    def fresh(url, routes=()):
+        q = ctx.new_page()
+        for pat, fn in routes:
+            q.route(pat, fn)
+        q.goto(f"{BASE}/fuel/index.html{url}", wait_until="domcontentloaded")
+        return q
+    gold = {}
+    q = fresh("?v=V2&f=petrol&w=2026-10-19&p=UK")
+    q.wait_for_function(READY, timeout=15000); q.wait_for_timeout(300)
+    gold["UK ULSP 19 Oct 2026 174.57"] = "174.57 p/l" in q.inner_text("#ro")
+    q = fresh("?v=V2&f=diesel&w=2026-03-09&p=UK")
+    q.wait_for_function(READY, timeout=15000); q.wait_for_timeout(300)
+    gold["UK ULSD 9 Mar 2026 149.01"] = "149.01 p/l" in q.inner_text("#ro")
+    q = fresh("?v=V5&f=petrol&w=2026-03-23")
+    q.wait_for_function(READY, timeout=15000); q.wait_for_timeout(300)
+    row = q.locator("#ex .body tr", has_text="Japan").first.text_content()
+    gold["JP regular 23 Mar 2026 0.966 EUR/l"] = "0.966" in row
+    q = fresh("?v=V5&f=diesel&w=2026-03-23")
+    q.wait_for_function(READY, timeout=15000); q.wait_for_timeout(300)
+    row = q.locator("#ex .body tr", has_text="United States").first.text_content()
+    gold["US diesel 23 Mar 2026 1.224 EUR/l"] = "1.224" in row
+    res["explorer"]["R1_golden_readouts"] = gold
+    # ---- R3 scenarios
+    R3 = {}
+    import time
+    held = []
+    def slow(ms):
+        def h(route):
+            held.append(route)                    # answered later, after the state has moved on
+        return h
+    def release():
+        while held:
+            held.pop(0).continue_()
+    # crossed slow view: V3 slow, then V6 at once; the late V3 answer must not replace V6
+    q = fresh("?v=V1", [("**/data/taxes-petrol.json", slow(2500))])
+    q.wait_for_function(READY, timeout=15000)
+    q.click("button[data-v=V3]"); q.wait_for_timeout(300); q.click("button[data-v=V6]")
+    q.wait_for_timeout(1000); late = len(held); release(); q.wait_for_timeout(1500)
+    R3["crossed_slow_view"] = {"url_view": "v=V6" in q.url, "readout_is_V6": "series (petrol)" in q.inner_text("#ro"),
+                               "no_V3_content": "taxes and charges included" not in q.locator("#ex .body").inner_text(), "late_answers_released": late}
+    # rapid fuel change: diesel (slow) then petrol; the petrol state must win
+    q = fresh("?v=V2&p=UK", [("**/data/prices-diesel.json", slow(2500))])
+    q.wait_for_function(READY, timeout=15000)
+    q.select_option("#c-f", "diesel"); q.wait_for_timeout(100); q.select_option("#c-f", "petrol"); q.wait_for_timeout(100)
+    q.select_option("#c-w", "10"); q.wait_for_timeout(1000); late = len(held); release(); q.wait_for_timeout(1500)
+    R3["rapid_fuel_week_change"] = {"url_petrol": "f=petrol" in q.url and "w=2026-02-09" in q.url, "readout_petrol": "Petrol" in q.inner_text("#ro") or "(petrol)" in q.inner_text("#ro"),
+                                    "readout_week": "Week of 9 Feb 2026" in q.inner_text("#ro"), "no_diesel": "Diesel" not in q.inner_text("#ro"), "late_answers_released": late}
+    # loading state is visible while a view is pending
+    q = fresh("?v=V1", [("**/data/bridge.json", slow(2000))])
+    q.wait_for_function(READY, timeout=15000)
+    q.click("button[data-v=V4]"); q.wait_for_timeout(300)
+    R3["pending_state_marked"] = {"aria_busy": q.get_attribute("#ex .body", "aria-busy") == "true", "old_content_cleared": "Brent" not in q.locator("#ex .body").inner_text(),
+                                  "readout": q.inner_text("#ro")[:120]}
+    release(); q.wait_for_function(READY, timeout=15000)
+    # mismatched vintage in the URL: explicit message, nothing drawn, deliberate button to the current vintage
+    q = fresh("?v=V2&f=diesel&vin=FUEL-2026-11-01-A")
+    q.wait_for_timeout(2500)
+    msg = q.inner_text("#ro"); svgs = q.locator("#ex svg.chart").count(); url_kept = "vin=FUEL-2026-11-01-A" in q.url
+    q.click("#ex-cur"); q.wait_for_function(READY, timeout=15000)
+    R3["mismatched_vin"] = {"message": msg[:200], "nothing_drawn": svgs == 0, "url_not_rewritten_before_click": url_kept,
+                            "after_button_url_current": "vin=FUEL-2026-12-04-A" in q.url and "f=diesel" in q.url}
+    # altered non-meta payload (same length): refused by fingerprint
+    def alter(route):
+        r = route.fetch(); b = r.body(); i = b.index(b'"E001"'); b = b[:i + 2] + b"9" + b[i + 3:]
+        route.fulfill(response=r, body=b)
+    q = fresh("?v=V6", [("**/data/events.json", alter)])
+    q.wait_for_timeout(2500)
+    R3["altered_payload"] = {"readout": q.inner_text("#ro")[:200], "refused": "fingerprint" in q.inner_text("#ro"), "nothing_drawn": q.locator("#ex svg.chart").count() == 0}
+    # wrong vintage inside an otherwise valid file (repinned by an attacker cannot happen; test envelope check via meta + file both altered)
+    # missing script, then retry
+    q = ctx.new_page(); q.route("**/fuel/explorer.js*", lambda r: r.fulfill(status=404, body="no"))
+    q.goto(f"{BASE}/fuel/index.html", wait_until="networkidle"); q.click("#ex-open"); q.wait_for_timeout(1500)
+    m1 = q.inner_text("#ex"); bt = q.inner_text("#ex-open"); en = q.is_enabled("#ex-open")
+    q.unroute("**/fuel/explorer.js*"); q.click("#ex-open"); q.wait_for_function(READY, timeout=15000)
+    R3["missing_script_then_retry"] = {"message": m1[:160], "button": bt, "enabled": en, "recovered": True}
+    # missing meta, then retry
+    q = fresh("?v=V2", [("**/data/meta.json", lambda r: r.fulfill(status=404, body="no"))])
+    q.wait_for_timeout(2000)
+    m1 = q.inner_text("#ro")
+    q.unroute("**/data/meta.json"); q.click("#ex-retry"); q.wait_for_function(READY, timeout=15000)
+    R3["missing_meta_then_retry"] = {"message": m1[:200], "recovered": True}
+    # missing view file, then retry
+    q = fresh("?v=V2", [("**/data/prices-petrol.json", lambda r: r.fulfill(status=404, body="no"))])
+    q.wait_for_timeout(2000)
+    m1 = q.inner_text("#ro")
+    q.unroute("**/data/prices-petrol.json"); q.click("#ex-retry"); q.wait_for_function(READY, timeout=15000)
+    R3["missing_view_file_then_retry"] = {"message": m1[:200], "recovered": True}
+    # a request that never answers ends in a bounded failure with retry
+    hang = []
+    q = fresh("?v=V1", [("**/data/upstream.json", lambda r: hang.append(r))])
+    t0 = time.time(); q.wait_for_function("document.getElementById('ex-retry')", timeout=30000)
+    R3["hung_request_bounded"] = {"seconds_to_failure": round(time.time() - t0, 1), "message": q.inner_text("#ro")[:200]}
+    for r in hang:
+        r.abort()
+    res["explorer"]["R3"] = R3
     res["explorer"]["console_errors"] = [e for e in errs]
     # keyboard: tab stops on the base page with JS off
     ctx2 = br.new_context(java_script_enabled=False)
@@ -131,5 +217,6 @@ summ = {"axe_violations": sum(len(v["js"]["axe"]) for v in res["pages"].values()
         "overflow": [k for k, v in res["pages"].items() for m in ("js", "nojs") for w in (1280, 640, 390) if v[m][f"overflow_{w}"]],
         "console_errors_excluding_blocked_fonts": [e for e in [e for v in res["pages"].values() for m in ("js", "nojs") for e in v[m]["console_errors"]] + res["explorer"]["console_errors"] if "fonts.googleapis" not in e and "ERR_FAILED" not in e],
         "static_overflow": res.get("all_static_pages_overflow"), "static_pages_checked": res.get("all_static_pages_checked"), "tab_stops": res.get("keyboard_tab_stops_base_page_nojs"), "focus_without_outline": res.get("focus_without_outline"),
-        "views": {k: v["svg_count"] for k, v in res["explorer"]["views"].items()}}
+        "views": {k: v["svg_count"] for k, v in res["explorer"]["views"].items()},
+        "R1_golden": res["explorer"]["R1_golden_readouts"], "R3": res["explorer"]["R3"]}
 print(json.dumps(summ, indent=1))

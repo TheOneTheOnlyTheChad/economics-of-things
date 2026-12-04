@@ -33,3 +33,5 @@ button:disabled{opacity:.6;cursor:default}
 .swatch{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:middle}
 .src,.notes,.kicker{overflow-wrap:anywhere}
 .swatch.c0{background:var(--accent)}.swatch.c1{background:#bfe6ff}.swatch.c2{background:#7fb5d5}.swatch.c3{background:#d6dde8}.swatch.c4{background:#a98a5a}.swatch.c5{background:#6f7f95}.swatch.c6{background:#e08a5a}
+.prov{overflow-wrap:anywhere}.prov code{word-break:break-all}
+.chart .cell.prov{opacity:.45}

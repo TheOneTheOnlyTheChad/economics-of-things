@@ -1,0 +1,258 @@
+date,units_per_eur,used_by_series,source_file,source_sha256,vintage
+2025-11-27,0.8754,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-11-28,0.8752,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-01,0.8778,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-02,0.8796,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-03,0.8766,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-04,0.8745,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-05,0.8727,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-08,0.8746,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-09,0.8735,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-10,0.8741,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-11,0.8751,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-12,0.8767,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-15,0.8779,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-16,0.8764,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-17,0.8785,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-18,0.8746,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-19,0.876,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-22,0.8742,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-23,0.8729,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-24,0.8729,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-29,0.8726,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-30,0.8712,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2025-12-31,0.8726,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-02,0.8719,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-05,0.8676,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-06,0.8663,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-07,0.8664,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-08,0.8687,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-09,0.8677,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-12,0.8674,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-13,0.866,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-14,0.8668,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-15,0.8674,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-16,0.867,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-19,0.8671,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-20,0.8722,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-21,0.8744,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-22,0.8722,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-23,0.8681,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-26,0.8675,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-27,0.8683,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-28,0.8685,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-29,0.8662,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-01-30,0.8662,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-02,0.8658,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-03,0.8623,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-04,0.8616,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-05,0.8691,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-06,0.8679,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-09,0.8701,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-10,0.8695,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-11,0.8699,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-12,0.8711,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-13,0.8716,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-16,0.869,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-17,0.8733,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-18,0.8724,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-19,0.8738,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-20,0.8728,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-23,0.8734,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-24,0.8731,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-25,0.8714,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-26,0.8719,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-02-27,0.8763,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-02,0.8739,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-03,0.8717,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-04,0.8705,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-05,0.8695,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-06,0.86693,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-09,0.8653,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-10,0.86545,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-11,0.86363,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-12,0.86243,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-13,0.86503,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-16,0.86408,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-17,0.8643,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-18,0.86393,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-19,0.86388,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-20,0.86438,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-23,0.8642,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-24,0.86541,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-25,0.86558,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-26,0.86515,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-27,0.8672,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-30,0.86803,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-03-31,0.86833,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-01,0.87113,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-02,0.87253,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-07,0.87258,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-08,0.86893,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-09,0.87053,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-10,0.87105,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-13,0.87058,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-14,0.86913,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-15,0.86935,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-16,0.86993,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-17,0.87168,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-20,0.87045,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-21,0.87035,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-22,0.86903,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-23,0.86575,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-24,0.86803,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-27,0.8658,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-28,0.86715,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-29,0.86643,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-04-30,0.86625,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-04,0.86358,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-05,0.86343,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-06,0.8637,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-07,0.8641,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-08,0.8641,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-11,0.86488,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-12,0.86803,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-13,0.86713,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-14,0.86618,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-15,0.8705,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-18,0.8702,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-19,0.86671,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-20,0.86555,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-21,0.86433,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-22,0.86418,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-25,0.86255,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-26,0.86375,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-27,0.86618,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-28,0.86665,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-05-29,0.86723,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-01,0.86493,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-02,0.86465,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-03,0.8637,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-04,0.8649,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-05,0.86433,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-08,0.8636,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-09,0.8634,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-10,0.86228,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-11,0.8633,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-12,0.86305,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-15,0.86483,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-16,0.86471,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-17,0.86463,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-18,0.86638,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-19,0.86653,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-22,0.86468,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-23,0.862,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-24,0.86165,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-25,0.86183,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-26,0.86253,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-29,0.86215,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-06-30,0.86178,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-01,0.85973,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-02,0.85665,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-03,0.8572,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-06,0.85538,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-07,0.85411,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-08,0.85435,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-09,0.85363,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-10,0.85155,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-13,0.8533,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-14,0.85215,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-15,0.85093,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-16,0.84873,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-17,0.85098,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-20,0.84888,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-21,0.85205,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-22,0.8534,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-23,0.85318,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-24,0.85388,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-27,0.85524,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-28,0.8555,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-29,0.85635,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-30,0.85715,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-07-31,0.85573,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-03,0.85633,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-04,0.85639,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-05,0.8572,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-06,0.85705,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-07,0.85765,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-10,0.85565,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-11,0.85483,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-12,0.85358,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-13,0.8549,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-14,0.8545,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-17,0.855,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-18,0.85585,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-19,0.85608,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-20,0.85725,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-21,0.8567,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-24,0.8555,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-25,0.8555,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-26,0.85613,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-27,0.8574,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-28,0.8572,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-08-31,0.85648,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-01,0.85655,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-02,0.8587,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-03,0.86055,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-04,0.85898,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-07,0.85894,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-08,0.8574,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-09,0.85898,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-10,0.85915,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-11,0.85815,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-14,0.85598,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-15,0.8558,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-16,0.8574,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-17,0.8583,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-18,0.8588,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-21,0.8578,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-22,0.8578,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-23,0.8595,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-24,0.85986,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-25,0.86045,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-28,0.85785,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-29,0.85718,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-09-30,0.85463,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-01,0.85373,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-02,0.85033,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-05,0.8472,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-06,0.8488,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-07,0.84645,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-08,0.84698,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-09,0.84763,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-12,0.84478,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-13,0.8446,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-14,0.84385,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-15,0.8461,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-16,0.84385,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-19,0.84205,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-20,0.84028,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-21,0.83825,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-22,0.8377,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-23,0.83728,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-26,0.8382,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-27,0.83658,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-28,0.83785,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-29,0.83578,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-10-30,0.8338,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-02,0.8358,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-03,0.83358,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-04,0.8346,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-05,0.83393,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-06,0.83415,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-09,0.8343,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-10,0.83545,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-11,0.83618,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-12,0.83595,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-13,0.83559,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-16,0.8345,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-17,0.83305,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-18,0.8329,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-19,0.83581,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-20,0.83735,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-23,0.83673,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-24,0.837,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-25,0.8373,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-26,0.83755,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-27,0.83504,,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
+2026-11-30,0.8349,UK-ULSD UK-ULSP,ecb/ECB-eurofxref-hist.zip,f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd,FUEL-2026-12-04-A
