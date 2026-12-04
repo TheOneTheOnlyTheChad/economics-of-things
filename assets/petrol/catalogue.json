@@ -1,0 +1,145 @@
+{
+ "schema": "eot-petrol-module/1",
+ "module": "petrol",
+ "last_verified": "4 Dec 2026",
+ "inputs": [
+  {
+   "path": "petrol-case/data/composition_petrol95_gauteng.csv",
+   "bytes": 937,
+   "sha256": "1779ed3dcd236f117a891c4ac6806cb934bda8f78638f1c4a37f1181e0ac7045"
+  },
+  {
+   "path": "petrol-case/data/monthly_reconciliation_2026.csv",
+   "bytes": 5298,
+   "sha256": "c452f9034b5dcf1a17013f7679014f8e379ba003be969491aaa491fb051ede53"
+  },
+  {
+   "path": "petrol-case/data/monthly_summary_2026.json",
+   "bytes": 3448,
+   "sha256": "3892230be1b910bf2d008e873bbf18dab924178d470124bc2826ee5894132e6f"
+  },
+  {
+   "path": "petrol-case/data/cpi_fuel_series_2026-v1.1.csv",
+   "bytes": 3229,
+   "sha256": "8219a92ea5c3dcf199f64bf0551d316ea27cde35fd77f2f1f2688d9d736be690"
+  },
+  {
+   "path": "petrol-case/data/cpi_deciles_2026.csv",
+   "bytes": 2204,
+   "sha256": "01445d6a7dce1f0ee23ec1619faae7a2002cda00af8b04d868e1367fee86e704"
+  },
+  {
+   "path": "GPT-CURRENT-SOURCE-REGISTER-2026-12-04.csv",
+   "bytes": 23681,
+   "sha256": "3849557cfd44804107aaf7b5180b9b334ab83352344bc4d2a9d5d3b912f05f7d"
+  }
+ ],
+ "reviews": [
+  {
+   "topic": "pump price",
+   "note": "petrol-case/CLAUDE-PETROL-CASE-STEP1-PUMP-PRICE-v1.1-2026-12-04.md",
+   "review": "petrol-case/GPT-PETROL-STEP1-REVIEW-2026-12-04.md"
+  },
+  {
+   "topic": "2026 adjustments",
+   "note": "petrol-case/CLAUDE-PETROL-CASE-STEP2-MONTHLY-v1.1-2026-12-04.md",
+   "review": "petrol-case/GPT-PETROL-STEP2-V11-AND-STEP3-INTERIM-REVIEW-2026-12-04.md"
+  },
+  {
+   "topic": "fuel in CPI",
+   "note": "petrol-case/CLAUDE-PETROL-CASE-STEP3-CPI-v1.1-2026-12-04.md",
+   "review": "petrol-case/GPT-PETROL-STEP3-V11-RECHECK-2026-12-04.md"
+  },
+  {
+   "topic": "deciles",
+   "note": "petrol-case/CLAUDE-PETROL-CASE-STEP3B-DECILES-v1.1-2026-12-04.md",
+   "review": "petrol-case/GPT-PETROL-STEP3B-V11-AND-SYNTHESIS-RECHECK-2026-12-04.md"
+  },
+  {
+   "topic": "wording",
+   "note": "petrol-case/CLAUDE-PETROL-CASE-SYNTHESIS-v1.1-2026-12-04.md",
+   "review": "petrol-case/GPT-PETROL-SYNTHESIS-V11-RECHECK-2026-12-04.md"
+  },
+  {
+   "topic": "page specification",
+   "note": "website/CLAUDE-SITE-ASSESSMENT-01-PETROL-MODULE-v1.1-2026-12-04.md",
+   "review": "website/GPT-SITE-ASSESSMENT-01-V11-RECHECK-2026-12-04.md"
+  }
+ ],
+ "sources": {
+  "cef": "Central Energy Fund monthly price-adjustment releases (links per row in the page and in petrol-module.json); reuse licence not found, recorded as unknown",
+  "statssa": "Stats SA P0141 monthly CPI releases and P0141.5 2023 weights; policy https://www.statssa.gov.za/?page_id=425"
+ },
+ "units": {
+  "price": "c/l",
+  "rates": "annual % change",
+  "contributions": "pp"
+ },
+ "grade_geography": "Petrol 95, Gauteng (inland zone); CPI national all urban",
+ "dates": {
+  "pump": "3 Dec 2025 to 2 Dec 2026 (effective dates)",
+  "cpi": "Dec 2025 to Oct 2026",
+  "index_base": "Dec 2024=100",
+  "weights": "2023"
+ },
+ "rounding": {
+  "rounding_range": "input-rounding bounds, not confidence intervals",
+  "shares": "rounded to 0.1%, except pump rounding shown to 0.001% (its share is about -0.0075%)",
+  "cef_rounding_line": "0.680 over/under-recovery rounding + 0.22 adjustment-table pump rounding"
+ },
+ "method": {
+  "source": "SRC-022",
+  "title": "Stats SA, Consumer Price Index: Sources and Methods 2026 (Report 01-41-01)",
+  "sections": "sections 8.1.1 and 8.2.3 (index formula and additive contributions); section 4.3 and Annexure 1 (fuel and lubricants hierarchy)",
+  "url": "https://www.statssa.gov.za/publications/Report-01-41-01/Report-01-41-012026.pdf"
+ },
+ "research_code": [
+  {
+   "path": "petrol-case/code/reconcile.py",
+   "bytes": 4243,
+   "sha256": "7ffdad8db8d4d8ac97845e599048018acdf96523dce2e98e9c8e3b7086698b3d"
+  },
+  {
+   "path": "petrol-case/code/parse_releases.py",
+   "bytes": 5893,
+   "sha256": "3e82de37648a329b9274dd86b8647fbb2e92cfdef42271e0f92d015e599d9a5a"
+  },
+  {
+   "path": "petrol-case/code/reconcile_monthly.py",
+   "bytes": 14180,
+   "sha256": "177b376f0dc1ecca29e6ba5a95c3a5ea2ea39faad58f8387ce26fd752b25902f"
+  },
+  {
+   "path": "petrol-case/code/cpi_fuel_series_v1_1.py",
+   "bytes": 14971,
+   "sha256": "cb7bbe3955ee229b3476fa331750cf08906decbf53a501d03c8de2e4092cbf0e"
+  },
+  {
+   "path": "petrol-case/code/cpi_deciles.py",
+   "bytes": 8832,
+   "sha256": "80a7eadba84ae82a6151382fbd484841cf4833e941a9bcd226dc6370dfbc829a"
+  }
+ ],
+ "builder": {
+  "path": "tools/build_petrol_module.py",
+  "sha256": "c86528537360082cb8de563b70b2435bb2163142e5d8ef2c30dc1678e5897e2a"
+ },
+ "provenance": "provenance.html (public extract of the source register for the sources used)",
+ "outputs": [
+  {
+   "path": "petrol.html",
+   "bytes": 39656,
+   "sha256": "e0f7423cea9ce8eaa8900d183efcf4b9dfe5a44af4c93c0adddc2f272cda37a4"
+  },
+  {
+   "path": "provenance.html",
+   "bytes": 27875,
+   "sha256": "7091a212fc7c59a38ef556ff9245bdfc26d180de764edd0575161a37d42ef30f"
+  },
+  {
+   "path": "assets/petrol/petrol-module.json",
+   "bytes": 10250,
+   "sha256": "8a8233778f5731fee659e44aa2a75b79265e51c072bcd2a6a52660d9f13acf40"
+  }
+ ]
+}

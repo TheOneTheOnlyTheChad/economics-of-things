@@ -1,0 +1,34 @@
+PASS   clean output matches committed: petrol.html
+PASS   clean output matches committed: provenance.html
+PASS   clean output matches committed: assets/petrol/petrol-module.json
+PASS   clean output matches committed: assets/petrol/catalogue.json
+PASS   ties 202512: highest [10] lowest [1, 2]
+PASS   ties 202602: highest [8] lowest [1]
+PASS   ties 202604: highest [10] lowest [1, 2]
+PASS   missing CPI period (Jun 2026 removed) [pinned]: input does not match its pin: petrol-case/data/cpi_fuel_series_2026-v1.1.csv
+PASS   missing CPI period (Jun 2026 removed) [repinned]: CPI: months missing, duplicated or out of order
+PASS   duplicated decile period [pinned]: input does not match its pin: petrol-case/data/cpi_deciles_2026.csv
+PASS   duplicated decile period [repinned]: deciles: months missing, duplicated or out of order
+PASS   changed CPI period label [pinned]: input does not match its pin: petrol-case/data/cpi_fuel_series_2026-v1.1.csv
+PASS   changed CPI period label [repinned]: CPI: months missing, duplicated or out of order
+PASS   non-finite fuel contribution [pinned]: input does not match its pin: petrol-case/data/cpi_fuel_series_2026-v1.1.csv
+PASS   non-finite fuel contribution [repinned]: non-finite number: fuel contrib
+PASS   contribution outside its rounding range [pinned]: input does not match its pin: petrol-case/data/cpi_fuel_series_2026-v1.1.csv
+PASS   contribution outside its rounding range [repinned]: CPI: contribution outside its envelope 202610
+PASS   decile export disagrees with ties (Feb highest set to D10) [pinned]: input does not match its pin: petrol-case/data/cpi_deciles_2026.csv
+PASS   decile export disagrees with ties (Feb highest set to D10) [repinned]: deciles: export disagrees with recomputed ties 202602
+PASS   adjustment chain broken [pinned]: input does not match its pin: petrol-case/data/monthly_reconciliation_2026.csv
+PASS   adjustment chain broken [repinned]: adjustments: chain breaks at CEF-2026-03-Change-04-Mar-2026
+PASS   release missing [pinned]: input does not match its pin: petrol-case/data/monthly_reconciliation_2026.csv
+PASS   release missing [repinned]: adjustments: releases missing, duplicated or out of order
+PASS   split no longer sums to 531 [pinned]: input does not match its pin: petrol-case/data/monthly_summary_2026.json
+PASS   split no longer sums to 531 [repinned]: split does not sum exactly to the net change
+PASS   April diagnostics leak (extra bridge month) [pinned]: input does not match its pin: petrol-case/data/monthly_summary_2026.json
+PASS   April diagnostics leak (extra bridge month) [repinned]: diagnostics: unexpected bridge-residual months
+PASS   composition no longer sums to the price [pinned]: input does not match its pin: petrol-case/data/composition_petrol95_gauteng.csv
+PASS   composition no longer sums to the price [repinned]: composition does not sum to the 2 Dec 2026 price
+PASS   wrong unit/scope: fuel levy changed [pinned]: input does not match its pin: petrol-case/data/composition_petrol95_gauteng.csv
+PASS   wrong unit/scope: fuel levy changed [repinned]: composition does not sum to the 2 Dec 2026 price
+PASS   changed research script rejected: research code does not match its recorded identity: petrol-case/code/cpi_deciles.py
+PASS   tampered output rejected by --check, nothing rewritten: FAIL: committed files differ from a fresh build: petrol.html
+ALL PASS

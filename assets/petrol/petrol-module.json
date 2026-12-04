@@ -1,0 +1,539 @@
+{
+ "schema": "eot-petrol-module/1",
+ "units": {
+  "price": "SA cents per litre (c/l)",
+  "rates": "annual % change",
+  "contributions": "percentage points (pp)"
+ },
+ "scope": {
+  "pump": "Petrol 95, Gauteng (inland zone); 3 Dec 2025 baseline plus twelve 2026 adjustments",
+  "cpi": "Stats SA all-urban CPI, Dec 2024=100, 2023 weights; Dec 2025 to Oct 2026"
+ },
+ "labels": {
+  "litre": "official price structure (CEF); shares our calculation",
+  "path": "regulated price schedule (official)",
+  "split": "CEF accounting attribution, not causes",
+  "cpi": "published Stats SA indices; contributions our calculation",
+  "deciles": "published Stats SA rates; ties recomputed"
+ },
+ "litre_2026_12_02": [
+  {
+   "component": "Basic Fuel Price (BFP)",
+   "cl": "1437.29"
+  },
+  {
+   "component": "State levies",
+   "cl": "558.33"
+  },
+  {
+   "component": "Industry margins",
+   "cl": "436.50"
+  },
+  {
+   "component": "Slate levy",
+   "cl": "148.98"
+  },
+  {
+   "component": "Transport to the inland zone",
+   "cl": "91.10"
+  },
+  {
+   "component": "Pump rounding",
+   "cl": "-0.20"
+  }
+ ],
+ "path": [
+  {
+   "effective": "2025-12-03",
+   "price_cl": "2141",
+   "change_cl": null,
+   "source": "https://cefgroup.co.za/wp-content/uploads/2025/12/Press-Release-28-November-2025-Change-03-December-25-1.pdf"
+  },
+  {
+   "effective": "2026-01-07",
+   "price_cl": "2075",
+   "change_cl": "-66",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/01/Press-Release-02-January-2026-Change-07-January-26.pdf"
+  },
+  {
+   "effective": "2026-02-04",
+   "price_cl": "2010",
+   "change_cl": "-65",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/02/Press-Release-30-January-2026-Change-04-Febuary-26-1.pdf"
+  },
+  {
+   "effective": "2026-03-04",
+   "price_cl": "2030",
+   "change_cl": "20",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/03/Press-Release-27-February-2026-Change-04-March-26.pdf"
+  },
+  {
+   "effective": "2026-04-01",
+   "price_cl": "2336",
+   "change_cl": "306",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/03/Press-Release-27-March-26-Change-01-April-2026.pdf"
+  },
+  {
+   "effective": "2026-05-06",
+   "price_cl": "2663",
+   "change_cl": "327",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/05/Press-release-30-Ap-26-Change-06-May-2026-3.pdf"
+  },
+  {
+   "effective": "2026-06-03",
+   "price_cl": "2806",
+   "change_cl": "143",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/06/Press-Release-29-May-26-Change-03-June-26.pdf"
+  },
+  {
+   "effective": "2026-07-01",
+   "price_cl": "2610",
+   "change_cl": "-196",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/07/Press-release-26-June-26-Change-01-July-26.pdf"
+  },
+  {
+   "effective": "2026-08-05",
+   "price_cl": "2558",
+   "change_cl": "-52",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/08/Press-Release-31-July-2026-Change-05-August-2026.pdf"
+  },
+  {
+   "effective": "2026-09-02",
+   "price_cl": "2692",
+   "change_cl": "134",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/08/Press-Release-28-August-2026-Change-02-September-2026.pdf"
+  },
+  {
+   "effective": "2026-10-07",
+   "price_cl": "3025",
+   "change_cl": "333",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/10/Press-Release-02-October-2026-Change-07-October-2026.pdf"
+  },
+  {
+   "effective": "2026-11-04",
+   "price_cl": "3024",
+   "change_cl": "-1",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/11/Press-Release-30-October-2026-Change-04-November-2026.pdf"
+  },
+  {
+   "effective": "2026-12-02",
+   "price_cl": "2672",
+   "change_cl": "-352",
+   "source": "https://cefgroup.co.za/wp-content/uploads/2026/12/Press-Release-27-November-2026-Change-02-December-2026.pdf"
+  }
+ ],
+ "cef_split_2026": {
+  "lines": [
+   {
+    "line": "International product prices",
+    "cl": "441.259"
+   },
+   {
+    "line": "Exchange rate",
+    "cl": "18.061"
+   },
+   {
+    "line": "State levies",
+    "cl": "-79.00"
+   },
+   {
+    "line": "Slate levy",
+    "cl": "148.98"
+   },
+   {
+    "line": "Industry margins",
+    "cl": "-3.2"
+   },
+   {
+    "line": "Transport to the inland zone",
+    "cl": "4.0"
+   },
+   {
+    "line": "Rounding (grouped)",
+    "cl": "0.900"
+   }
+  ],
+  "total_cl": "531.000",
+  "note": "additive list only; April bridge diagnostics are separate and not included"
+ },
+ "cpi_fuel": [
+  {
+   "month": "202512",
+   "cpi_annual_pct": "3.6",
+   "fuel_index_annual_pct": "0.6",
+   "fuel_contrib_pp": "0.02",
+   "rounding_range_pp": [
+    "0.018",
+    "0.027"
+   ],
+   "petrol_pp": "0.00",
+   "diesel_pp": "0.02",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141December2025.pdf"
+  },
+  {
+   "month": "202601",
+   "cpi_annual_pct": "3.5",
+   "fuel_index_annual_pct": "-3.7",
+   "fuel_contrib_pp": "-0.14",
+   "rounding_range_pp": [
+    "-0.144",
+    "-0.136"
+   ],
+   "petrol_pp": "-0.12",
+   "diesel_pp": "-0.02",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141January2026.pdf"
+  },
+  {
+   "month": "202602",
+   "cpi_annual_pct": "3.0",
+   "fuel_index_annual_pct": "-10.1",
+   "fuel_contrib_pp": "-0.40",
+   "rounding_range_pp": [
+    "-0.402",
+    "-0.393"
+   ],
+   "petrol_pp": "-0.35",
+   "diesel_pp": "-0.05",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141February2026.pdf"
+  },
+  {
+   "month": "202603",
+   "cpi_annual_pct": "3.1",
+   "fuel_index_annual_pct": "-8.7",
+   "fuel_contrib_pp": "-0.34",
+   "rounding_range_pp": [
+    "-0.345",
+    "-0.336"
+   ],
+   "petrol_pp": "-0.30",
+   "diesel_pp": "-0.04",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141March2026.pdf"
+  },
+  {
+   "month": "202604",
+   "cpi_annual_pct": "4.0",
+   "fuel_index_annual_pct": "11.4",
+   "fuel_contrib_pp": "0.43",
+   "rounding_range_pp": [
+    "0.424",
+    "0.433"
+   ],
+   "petrol_pp": "0.26",
+   "diesel_pp": "0.16",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141April2026.pdf"
+  },
+  {
+   "month": "202605",
+   "cpi_annual_pct": "4.5",
+   "fuel_index_annual_pct": "28.7",
+   "fuel_contrib_pp": "1.07",
+   "rounding_range_pp": [
+    "1.063",
+    "1.072"
+   ],
+   "petrol_pp": "0.80",
+   "diesel_pp": "0.27",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141May2026.pdf"
+  },
+  {
+   "month": "202606",
+   "cpi_annual_pct": "5.0",
+   "fuel_index_annual_pct": "34.3",
+   "fuel_contrib_pp": "1.27",
+   "rounding_range_pp": [
+    "1.264",
+    "1.273"
+   ],
+   "petrol_pp": "1.01",
+   "diesel_pp": "0.25",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141June2026.pdf"
+  },
+  {
+   "month": "202607",
+   "cpi_annual_pct": "4.3",
+   "fuel_index_annual_pct": "20.6",
+   "fuel_contrib_pp": "0.78",
+   "rounding_range_pp": [
+    "0.771",
+    "0.780"
+   ],
+   "petrol_pp": "0.63",
+   "diesel_pp": "0.15",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141July2026.pdf"
+  },
+  {
+   "month": "202608",
+   "cpi_annual_pct": "4.4",
+   "fuel_index_annual_pct": "20.0",
+   "fuel_contrib_pp": "0.75",
+   "rounding_range_pp": [
+    "0.743",
+    "0.752"
+   ],
+   "petrol_pp": "0.59",
+   "diesel_pp": "0.16",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141August2026.pdf"
+  },
+  {
+   "month": "202609",
+   "cpi_annual_pct": "4.5",
+   "fuel_index_annual_pct": "27.9",
+   "fuel_contrib_pp": "1.04",
+   "rounding_range_pp": [
+    "1.031",
+    "1.040"
+   ],
+   "petrol_pp": "0.80",
+   "diesel_pp": "0.24",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141September2026.pdf"
+  },
+  {
+   "month": "202610",
+   "cpi_annual_pct": "5.2",
+   "fuel_index_annual_pct": "42.9",
+   "fuel_contrib_pp": "1.59",
+   "rounding_range_pp": [
+    "1.588",
+    "1.598"
+   ],
+   "petrol_pp": "1.28",
+   "diesel_pp": "0.32",
+   "source": "https://www.statssa.gov.za/publications/P0141/P0141October2026.pdf"
+  }
+ ],
+ "deciles_annual_pct": [
+  {
+   "month": "202512",
+   "d1_to_d10": [
+    "2.9",
+    "2.9",
+    "3.1",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.3",
+    "3.6",
+    "3.6",
+    "3.8"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1,
+    2
+   ]
+  },
+  {
+   "month": "202601",
+   "d1_to_d10": [
+    "2.6",
+    "2.7",
+    "2.9",
+    "3.0",
+    "3.0",
+    "3.2",
+    "3.3",
+    "3.5",
+    "3.6",
+    "3.7"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202602",
+   "d1_to_d10": [
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.8",
+    "2.8",
+    "3.0",
+    "3.0",
+    "3.1",
+    "3.0",
+    "3.0"
+   ],
+   "highest": [
+    8
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202603",
+   "d1_to_d10": [
+    "2.2",
+    "2.3",
+    "2.6",
+    "2.6",
+    "2.7",
+    "2.9",
+    "3.0",
+    "3.1",
+    "3.1",
+    "3.3"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202604",
+   "d1_to_d10": [
+    "2.6",
+    "2.6",
+    "2.8",
+    "2.9",
+    "3.0",
+    "3.3",
+    "3.5",
+    "3.7",
+    "4.0",
+    "4.4"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1,
+    2
+   ]
+  },
+  {
+   "month": "202605",
+   "d1_to_d10": [
+    "2.3",
+    "2.5",
+    "2.7",
+    "2.8",
+    "2.9",
+    "3.3",
+    "3.4",
+    "4.0",
+    "4.7",
+    "5.3"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202606",
+   "d1_to_d10": [
+    "2.9",
+    "3.1",
+    "3.3",
+    "3.3",
+    "3.6",
+    "3.9",
+    "4.1",
+    "4.6",
+    "5.3",
+    "5.5"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202607",
+   "d1_to_d10": [
+    "2.9",
+    "2.8",
+    "3.0",
+    "3.2",
+    "3.3",
+    "3.5",
+    "3.6",
+    "4.1",
+    "4.5",
+    "4.6"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    2
+   ]
+  },
+  {
+   "month": "202608",
+   "d1_to_d10": [
+    "2.9",
+    "3.0",
+    "3.0",
+    "3.2",
+    "3.3",
+    "3.5",
+    "3.6",
+    "4.0",
+    "4.5",
+    "4.6"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    1
+   ]
+  },
+  {
+   "month": "202609",
+   "d1_to_d10": [
+    "3.3",
+    "3.1",
+    "3.2",
+    "3.5",
+    "3.6",
+    "3.8",
+    "3.9",
+    "4.3",
+    "4.7",
+    "4.8"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    2
+   ]
+  },
+  {
+   "month": "202610",
+   "d1_to_d10": [
+    "3.5",
+    "3.4",
+    "3.6",
+    "3.7",
+    "3.8",
+    "4.1",
+    "4.2",
+    "4.8",
+    "5.5",
+    "5.7"
+   ],
+   "highest": [
+    10
+   ],
+   "lowest": [
+    2
+   ]
+  }
+ ]
+}
