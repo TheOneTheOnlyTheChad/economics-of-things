@@ -1,0 +1,60 @@
+{
+ "description": "Files a visitor's browser loads from this site, with size and SHA-256. Check with tools/verify_served.py.",
+ "files": [
+  {
+   "path": "assets/brand/apple-touch-icon.png",
+   "bytes": 5725,
+   "sha256": "85127105acaf24a1d8cb4f3e011a3347fe6d01e28ae5d8c2d99044a50bcbf6a6"
+  },
+  {
+   "path": "assets/brand/eot-mark-small.svg",
+   "bytes": 364,
+   "sha256": "677610c14498471cf9fc2c5639530b76457624391cc5559a94c0936a3793ccf0"
+  },
+  {
+   "path": "assets/brand/eot-mark.svg",
+   "bytes": 372,
+   "sha256": "27b56ad3c241a5d8c91837e6963463de3a52c3d4c54d6f114ea87f4b04462be5"
+  },
+  {
+   "path": "assets/brand/favicon.ico",
+   "bytes": 3847,
+   "sha256": "577f3a2907018b12b6d3a2da6604dca15a52e1b04ef23274f9ebb736e2945e84"
+  },
+  {
+   "path": "assets/petrol/catalogue.json",
+   "bytes": 5027,
+   "sha256": "dcc0c510187e8de2e3d5f23d8f3d8ea8b2c26bd3398a5491ddee4b39f2ce5c01"
+  },
+  {
+   "path": "assets/petrol/petrol-module.json",
+   "bytes": 10250,
+   "sha256": "8a8233778f5731fee659e44aa2a75b79265e51c072bcd2a6a52660d9f13acf40"
+  },
+  {
+   "path": "index.html",
+   "bytes": 2722,
+   "sha256": "67d41759ede31fdd0298228eb7a5e35389d29261fb2ffee453aa34f2244b29ac"
+  },
+  {
+   "path": "petrol.html",
+   "bytes": 39656,
+   "sha256": "e0f7423cea9ce8eaa8900d183efcf4b9dfe5a44af4c93c0adddc2f272cda37a4"
+  },
+  {
+   "path": "provenance.html",
+   "bytes": 27875,
+   "sha256": "7091a212fc7c59a38ef556ff9245bdfc26d180de764edd0575161a37d42ef30f"
+  },
+  {
+   "path": "sources.html",
+   "bytes": 7988,
+   "sha256": "15896738498a2bc6c244a9fc5bf5638aac3adf6c50e364802a1cff821411fbff"
+  },
+  {
+   "path": "style.css",
+   "bytes": 5083,
+   "sha256": "4dc4844f9972c0e979d511073fdcbae7c57d2b3e51c919d96a97a6c20fcaf384"
+  }
+ ]
+}

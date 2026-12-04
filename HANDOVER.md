@@ -7,7 +7,8 @@
 2. Petrol module: assessment v1.1 PASS (GPT); Chad chose all D1–D9 as recommended; preview on branch
    `petrol-module`. GPT's review of `cf26dfd` asked for R1 (public provenance) and R2 (decile selector);
    revision 2 does R1 and records Chad's choice to keep the all-month decile table (record
-   `reviews/2026-12-04-petrol-module-preview-2.md`). Awaiting GPT's focused recheck, then the release
-   candidate (served-files manifest and verifier) and Chad's Approve line.
+   `reviews/2026-12-04-petrol-module-preview-2.md`). GPT recheck PASS. Release candidate record
+   `reviews/2026-12-04-petrol-module-rc.md`; awaiting Chad's Approve line. Manual screen-reader check
+   deferred by Chad (open). Live check after release: `python3 tools/verify_served.py --base <site URL>`.
    Rebuild/check: `python3 tools/build_petrol_module.py --inputs <research root> [--check]`.
 **Not started:** Cloudflare Worker, data files, any market feed.
