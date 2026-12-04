@@ -4,11 +4,10 @@
 **Gate:** page, code, data or asset changes need Chad's own "Approve: <commit>" line. Records-only commits don't, but are always logged in STATUS.
 **Next:**
 1. Logo: done (direction C, "Traced"), released 12:17.
-2. Petrol module: assessment v1.1 PASS (GPT); Chad chose all D1–D9 as recommended; preview on branch
-   `petrol-module`. GPT's review of `cf26dfd` asked for R1 (public provenance) and R2 (decile selector);
-   revision 2 does R1 and records Chad's choice to keep the all-month decile table (record
-   `reviews/2026-12-04-petrol-module-preview-2.md`). GPT recheck PASS. Release candidate record
-   `reviews/2026-12-04-petrol-module-rc.md`; awaiting Chad's Approve line. Manual screen-reader check
-   deferred by Chad (open). Live check after release: `python3 tools/verify_served.py --base <site URL>`.
+2. Petrol module: **live** since 4 Dec 15:18 (approved `c0cff90`, merge `25ee6eb`; 11/11 served files
+   verified live). Pages: `petrol.html`, `provenance.html`. Records: `reviews/2026-12-04-petrol-module-*.md`.
+   Open: manual screen-reader check (deferred by Chad). Live check any time:
+   `python3 tools/verify_served.py --base https://theonetheonlythechad.github.io/economics-of-things/`
+   (from a machine that can reach github.io; otherwise compare in a browser).
    Rebuild/check: `python3 tools/build_petrol_module.py --inputs <research root> [--check]`.
 **Not started:** Cloudflare Worker, data files, any market feed.
