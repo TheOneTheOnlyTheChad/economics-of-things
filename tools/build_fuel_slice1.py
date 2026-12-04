@@ -22,7 +22,7 @@ from decimal import Decimal as D, ROUND_HALF_UP, getcontext
 getcontext().prec = 34
 VINTAGE = "FUEL-2026-12-04-A"
 LAST_VERIFIED = "4 Dec 2026"          # changed deliberately, never from the clock
-CSS_V = "202612042130"
+CSS_V = "202612042058"
 SCHEMA = "eot-fuel/2"
 PINS = {
     "fuel-programme/data/slice1_observations.csv": (555121, "68c67a87c7f597640a4722fcb844728c623e0e7d7609e168d31bb545d390db6d"),
@@ -51,7 +51,7 @@ PERMITTED_GAPS = {"ZA-diesel0005": ["2025-12-01"], "JP-regular": ["2025-12-29", 
                   "JP-diesel": ["2025-12-29", "2026-05-04", "2026-09-21"], "NZ-regular": ["2026-11-30"], "NZ-diesel": ["2026-11-30"]}
 GAP_STATE = {"ZA-diesel0005": "absent in this vintage", "JP-regular": "no survey this week", "JP-diesel": "no survey this week",
              "NZ-regular": "not yet published", "NZ-diesel": "not yet published"}
-# display precision (corrections 01.2, R2)
+# display precision (corrections 01.2, R2); SA diesel is 3 dp, set in unit_disp
 DISP = {"EUR/1000 l": ("EUR/l", D("0.001"), D("1000")), "GBp/l": ("p/l", D("0.01"), D(1)), "USD/US gal": ("$/gal", D("0.001"), D(1)),
         "NZc/l": ("c/l", D("0.1"), D(1)), "JPY/l": ("¥/l", D("0.1"), D(1)), "ZAc/l": ("c/l", D("0.01"), D(1)), "USD/bbl": ("$/bbl", D("0.1"), D(1))}
 OUT_DIR = "fuel"
@@ -355,7 +355,10 @@ def model(inp):
 
 # ------------------------------------------------------------------ rendering helpers
 def unit_disp(S):
-    return DISP[S["unit"]]
+    u, step, div = DISP[S["unit"]]
+    if S["id"].startswith("ZA-diesel"):
+        step = D("0.001")                       # SA diesel: c/l, 3 dp as printed (corrections 01.2 display table)
+    return u, step, div
 
 
 def val_disp(S, v):

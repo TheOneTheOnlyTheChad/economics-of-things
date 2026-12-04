@@ -150,12 +150,18 @@ def preview_r_tests(root, m):
     ok("R2 SA petrol chart data: every interval, opening 5 Nov 2025 and final 2 Dec 2026 = 2672.00",
        len(I) == len(S["ZA-petrol95"]["intervals"]) and I[0][0] == "2025-11-05" and I[-1] == ["2026-12-02", I[-1][1], "2672.00"])
     ok("R2 SA diesel chart data: final steps 3037.48 and 3065.88 from 2 Dec 2026; 0.005% S starts after the opening gap",
-       sd["ZA-diesel005"][-1][0] == "2026-12-02" and sd["ZA-diesel005"][-1][2] == "3037.48" and sd["ZA-diesel0005"][-1][2] == "3065.88"
+       sd["ZA-diesel005"][-1][0] == "2026-12-02" and sd["ZA-diesel005"][-1][2] == "3037.480" and sd["ZA-diesel0005"][-1][2] == "3065.880"
        and sd["ZA-diesel005"][0][0] == "2025-11-05" and sd["ZA-diesel0005"][0][0] > "2025-12-02")
     rows_ = list(_csv.reader(io_(rd("t/ZA-intervals.csv"))))
     ok("R2 interval table: every interval of the three series, each with source file and SHA-256",
        len(rows_) - 1 == sum(len(S[s]["intervals"]) for s in ("ZA-petrol95", "ZA-diesel005", "ZA-diesel0005")) and all(r[5] and len(r[6]) == 64 for r in rows_[1:])
        and "absent in this vintage" in rd("t/ZA-intervals.html"))
+    dp3 = re.compile(r"^[0-9,]+\.[0-9]{3}$")
+    vals = [x[2] for s in sd.values() for x in s]
+    cells = [c.split(" ")[0] for s in ("ZA-diesel005", "ZA-diesel0005") for c in re.findall(r'<td class="n">([^<]*c/l)</td>', rd(f"t/{s}.html"))]
+    ok("SA diesel shown to 3 dp (corrections 01.2 display table) in chart data, weekly tables and interval table",
+       vals and all(dp3.match(v) for v in vals) and cells and all(dp3.match(c) for c in cells)
+       and all(dp3.match(v) for v in re.findall(r'<td class="n">([0-9,.]+)</td>', rd("t/ZA-intervals.html").split("0.005% S")[0].split("0.05% S", 1)[1])), str(cells[:3]))
     ok("R2 last selected week still matched to the 4 Nov interval (all three SA series)", all(S[s]["weeks"][-1]["ia"] == date(2026, 11, 4) for s in ("ZA-petrol95", "ZA-diesel005", "ZA-diesel0005")))
     # R4: CSV width and typed gap rows; HTML gap rows span the full header
     badw, gapok, n = [], True, 0

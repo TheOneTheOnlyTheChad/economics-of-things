@@ -182,6 +182,30 @@ with sync_playwright() as p:
     R3["hung_request_bounded"] = {"seconds_to_failure": round(time.time() - t0, 1), "message": q.inner_text("#ro")[:200]}
     for r in hang:
         r.abort()
+    # headers arrive, then the body stalls part-way: the same deadline must still end the request (recheck of 337f729)
+    import http.server, socketserver, threading
+    class Stall(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(200); self.send_header("Content-Type", "application/json"); self.send_header("Content-Length", "5000"); self.end_headers()
+            self.wfile.write(b'{"schema":"eot-fuel/2","vintage"'); self.wfile.flush()
+            time.sleep(40)
+        def log_message(self, *a):
+            pass
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 8766), Stall); srv.daemon_threads = True
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    stalled = {}
+    for name, url in (("view_file", "?v=V1"), ("meta", "?v=V1")):
+        pat = "**/data/upstream.json" if name == "view_file" else "**/data/meta.json"
+        q = fresh(url, [(pat, lambda r: r.continue_(url="http://127.0.0.1:8766/stall"))])
+        t0 = time.time()
+        q.wait_for_function("document.getElementById('ex-retry')", timeout=35000)
+        secs = round(time.time() - t0, 1)
+        msg = q.inner_text("#ro")[:200]
+        q.unroute(pat); q.click("#ex-retry"); q.wait_for_function(READY, timeout=15000)
+        stalled[name] = {"seconds_to_failure": secs, "message": msg, "retry_recovered": True}
+        q.close()
+    srv.shutdown()
+    R3["headers_then_body_stalls"] = stalled
     res["explorer"]["R3"] = R3
     res["explorer"]["console_errors"] = [e for e in errs]
     # keyboard: tab stops on the base page with JS off

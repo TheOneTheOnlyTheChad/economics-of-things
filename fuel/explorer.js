@@ -35,9 +35,11 @@ function say(msg){RO.innerHTML=msg;}
 function kb(n){return' ('+(Math.round(n/100)/10)+' KB)';}
 function hex(buf){return[].map.call(new Uint8Array(buf),function(b){return('0'+b.toString(16)).slice(-2);}).join('');}
 function timed(url){
-var c=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(c)c.abort();},TIMEOUT);
-return fetch(url,{cache:'no-cache',signal:c?c.signal:undefined}).then(function(r){clearTimeout(tm);if(!r.ok)throw new Error(url+': HTTP '+r.status);return r.arrayBuffer();},
-function(e){clearTimeout(tm);throw new Error(url+': '+(e.name==='AbortError'?'no response within '+TIMEOUT/1000+' s':e.message));});
+var c=window.AbortController?new AbortController():null,tm;
+var late=new Promise(function(_,no){tm=setTimeout(function(){if(c)c.abort();no(new Error(url+': no response within '+TIMEOUT/1000+' s'));},TIMEOUT);});
+var load=fetch(url,{cache:'no-cache',signal:c?c.signal:undefined}).then(function(r){if(!r.ok)throw new Error(url+': HTTP '+r.status);return r.arrayBuffer();});
+return Promise.race([load,late]).then(function(b){clearTimeout(tm);return b;},
+function(e){clearTimeout(tm);throw e.name==='AbortError'?new Error(url+': no response within '+TIMEOUT/1000+' s'):e;});
 }
 function get(name){
 if(cache[name])return cache[name];
