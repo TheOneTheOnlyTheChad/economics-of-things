@@ -1,6 +1,6 @@
 # The Economics of Things — handover (live state)
 
-**Live:** `main` at merge `5fb6a37`: starter page, Sources stub and the Traced brand mark/favicons. No data, no findings.
+**Live:** `main` (release merge `25ee6eb`, approved `c0cff90`): starter page, Sources, the petrol and inflation module (`petrol.html`) and its source provenance page (`provenance.html`), Traced brand. Records-only commits may follow on `main`.
 **Gate:** page, code, data or asset changes need Chad's own "Approve: <commit>" line. Records-only commits don't, but are always logged in STATUS.
 **Next:**
 1. Logo: done (direction C, "Traced"), released 12:17.
