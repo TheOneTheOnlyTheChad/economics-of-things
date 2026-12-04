@@ -1,5 +1,6 @@
 # The Economics of Things — status log (newest first, SAST)
 
+- 4 Dec 2026 13:05 SAST: Petrol module preview on branch `petrol-module` (Chad: "all as recommended" on D1–D9). Build + read-only check, 27 corruption checks pass, axe 0 violations, page 39,473 bytes (cap 40,000). Record: `reviews/2026-12-04-petrol-module-preview.md`. Awaiting GPT's preview review, then Chad's Approve line.
 - 4 Dec 2026 12:24 SAST: Records-only commit (rule set by Chad today, see START-HERE §2): this entry, the release
   entry below, the HANDOVER update and the records-only rule.
 - 4 Dec 2026 12:17 SAST: Brand released. Chad's line "Approve: ee5bf163703141975e8c3fc9ecc08db64783940f"; merged

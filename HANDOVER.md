@@ -4,6 +4,7 @@
 **Gate:** page, code, data or asset changes need Chad's own "Approve: <commit>" line. Records-only commits don't, but are always logged in STATUS.
 **Next:**
 1. Logo: done (direction C, "Traced"), released 12:17.
-2. First assessment (docs only, D-items with recommendations) for what the site shows first:
-   candidate is the reviewed petrol/CPI case (research backlog ECON-015), then GPT review.
+2. Petrol module: assessment v1.1 PASS (GPT); Chad chose all D1–D9 as recommended; preview on branch
+   `petrol-module` (record `reviews/2026-12-04-petrol-module-preview.md`), awaiting GPT's preview review.
+   Rebuild/check: `python3 tools/build_petrol_module.py --inputs <research root> [--check]`.
 **Not started:** Cloudflare Worker, data files, any market feed.
