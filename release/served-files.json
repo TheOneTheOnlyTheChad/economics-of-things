@@ -78,33 +78,33 @@
   },
   {
    "path": "fuel/events-2025q4.html",
-   "bytes": 3282,
-   "sha256": "14e1ded35e617983d9897ba18689ec54e247ed4217592b733139c7011560999f"
+   "bytes": 3271,
+   "sha256": "44a82a63cba8406f25d35c669f2c2d793c5c4c17c776360d6c02ee8e49f02cb4"
   },
   {
    "path": "fuel/events-2026q1.html",
-   "bytes": 14655,
-   "sha256": "438ff087ec726cd39d2bd1259cde3c18eedf5114445f6cd00011fe42ec056d3f"
+   "bytes": 14644,
+   "sha256": "6d13d3080fe2d8f7c8b934113810ed8b9789881c8c76c2b01995c4c64c7f3c20"
   },
   {
    "path": "fuel/events-2026q2.html",
-   "bytes": 15219,
-   "sha256": "1aaa3b19d4057c8483750130ef3c40d96996987c38563c139e8790a47a09201c"
+   "bytes": 15208,
+   "sha256": "107ba971b1728f69c2cc6d089ec48ce46eee79a1b1f50385093a7613e7f530a5"
   },
   {
    "path": "fuel/events-2026q3.html",
-   "bytes": 15637,
-   "sha256": "dd6c36d84d38976ffaed15a74d19ea2802c2d797924a426b7c4147fe8bd806cc"
+   "bytes": 15626,
+   "sha256": "15f2e9e1b352ad6f0058dd57bf853480fe34854439a7f5ca5e9600ed5fd5cdcb"
   },
   {
    "path": "fuel/events-2026q4.html",
-   "bytes": 13311,
-   "sha256": "76d47fe936b2fa42a3c0c1c194f03617313ad3ee82518fc609c3ec02b299ff09"
+   "bytes": 13300,
+   "sha256": "94d055e53a21c2f5c0e2a6cb41e1f50e3ea906073696fef119a63767a1a74f5d"
   },
   {
    "path": "fuel/events.html",
-   "bytes": 2361,
-   "sha256": "26c910c753f0dd6f9055fb7a48359ede8319465a8f4cae43be929c838b477c03"
+   "bytes": 2350,
+   "sha256": "4fddf32c6e438da373f23f9a8abb60df80e4e57b724824a9fbd0ad401b41a061"
   },
   {
    "path": "fuel/explorer.js",
@@ -123,8 +123,8 @@
   },
   {
    "path": "fuel/fx/GBP.html",
-   "bytes": 26674,
-   "sha256": "1140d8d2942d5730014b93f084b98807d632a7196ac2c5b21981b02090d3fae3"
+   "bytes": 26663,
+   "sha256": "10944c0ce36ca439ada130b09d9187a4e1592e927ffc6753e82262f030c6d2b0"
   },
   {
    "path": "fuel/fx/JPY.csv",
@@ -133,8 +133,8 @@
   },
   {
    "path": "fuel/fx/JPY.html",
-   "bytes": 26734,
-   "sha256": "69bbdf865a5011331290bfefa5e8253510f7dee1f23ee23b4d4aa1bada732abd"
+   "bytes": 26723,
+   "sha256": "58d201681186936cf9d5fe7b65a6f963d091bf1252ab551d22a3d8580e7058b8"
   },
   {
    "path": "fuel/fx/NZD.csv",
@@ -143,8 +143,8 @@
   },
   {
    "path": "fuel/fx/NZD.html",
-   "bytes": 30803,
-   "sha256": "83a80df4888f6202a08f6fc39b6bf571ffac3458adcd4b689c2c7fc2e2ecf5de"
+   "bytes": 30792,
+   "sha256": "19d45185a51a3f616c9e8409e654a4b90beed3467183555f907ae1991efd9d2a"
   },
   {
    "path": "fuel/fx/USD.csv",
@@ -153,8 +153,8 @@
   },
   {
    "path": "fuel/fx/USD.html",
-   "bytes": 26781,
-   "sha256": "173433903e7c71dbb82fc3e6c5254fad27969944709c0a6daba6a02b2f27b5e6"
+   "bytes": 26770,
+   "sha256": "1a9820c37c483754172ecd6342f4174a50f93d1388b15aab1a738e8edb4ad9cf"
   },
   {
    "path": "fuel/fx/ZAR.csv",
@@ -163,18 +163,18 @@
   },
   {
    "path": "fuel/fx/ZAR.html",
-   "bytes": 27976,
-   "sha256": "c9c3bb16d5291acb346bf86c8fc77783b01ce1a2dd2132e11a03ba9e732611f3"
+   "bytes": 27965,
+   "sha256": "fd2eabbeeb87395c16e799041ad0606c7a22ba7be8f17694d64855ccac210d82"
   },
   {
    "path": "fuel/index.html",
-   "bytes": 35657,
-   "sha256": "bf7b0d9ea33b07defac2ba464399a1c6f9b7479f7afc0b002cd075a0f6631f0f"
+   "bytes": 35636,
+   "sha256": "a7d310008203c9d5435d7851a715a07ba296d6e3b17ad528abf9c193b2d735c8"
   },
   {
    "path": "fuel/provenance.html",
-   "bytes": 19380,
-   "sha256": "df167a9382cfd0583f6b78bb68400380e5494d2251775903b5680f51c9f795cd"
+   "bytes": 19369,
+   "sha256": "7d01d4cc1b9c03f59d668d38fef2393211bb87d2d54e289ce03533845766ef98"
   },
   {
    "path": "fuel/t/EU-AT-diesel.csv",
@@ -183,8 +183,8 @@
   },
   {
    "path": "fuel/t/EU-AT-diesel.html",
-   "bytes": 15659,
-   "sha256": "ea054b206b7b5cdd428b32d23d83c5d9bcdb241c2080f420b43669d743be885c"
+   "bytes": 15648,
+   "sha256": "7a594dbb00058b31c315c1bd093e4fd8a208cef3b9e11a1aa0b1eaaa54046761"
   },
   {
    "path": "fuel/t/EU-AT-petrol.csv",
@@ -193,8 +193,8 @@
   },
   {
    "path": "fuel/t/EU-AT-petrol.html",
-   "bytes": 15687,
-   "sha256": "7a8cc788adcb0aaa534c590c8039252763e9762365b94f92f5205a8971975ec3"
+   "bytes": 15676,
+   "sha256": "b144c45ee982e76ad94ea8b4f717eedae9593f4c7adcde1f57c5b2182b428c90"
   },
   {
    "path": "fuel/t/EU-BE-diesel.csv",
@@ -203,8 +203,8 @@
   },
   {
    "path": "fuel/t/EU-BE-diesel.html",
-   "bytes": 15479,
-   "sha256": "27d58aa939108728c5e4ce21e313acf0c93523edecaacf794ef979bc8924a04b"
+   "bytes": 15468,
+   "sha256": "9772212eed3a8d53a4432669f1497b0475aa24778f43d6ca7ace9215fe788f47"
   },
   {
    "path": "fuel/t/EU-BE-petrol.csv",
@@ -213,8 +213,8 @@
   },
   {
    "path": "fuel/t/EU-BE-petrol.html",
-   "bytes": 15507,
-   "sha256": "099056ec854d6e9ee4e525cb3dc1ce45cb1fe1c5a003cbfd4a5fcb00c1d00afc"
+   "bytes": 15496,
+   "sha256": "cd0ddff288f14c12e45da6a17dbe9da0137b75f7394531d97d280c5bae3fd6e4"
   },
   {
    "path": "fuel/t/EU-BG-diesel.csv",
@@ -223,8 +223,8 @@
   },
   {
    "path": "fuel/t/EU-BG-diesel.html",
-   "bytes": 15672,
-   "sha256": "79c8710b1f5f29050f3b6dac4a7f4cb137552c2c123364ff1b2e79dabe36bfb8"
+   "bytes": 15661,
+   "sha256": "e28bfe3e816e00446de94f07ee5a55cb8447e3fa819e1e5af49b5421561a8675"
   },
   {
    "path": "fuel/t/EU-BG-petrol.csv",
@@ -233,8 +233,8 @@
   },
   {
    "path": "fuel/t/EU-BG-petrol.html",
-   "bytes": 15700,
-   "sha256": "2631e8da0a8cdd433ed80e8133b45cf09589030ea088ea84666b9f9d05b200d4"
+   "bytes": 15689,
+   "sha256": "80e164fce60a992f5b7ed959363a836f29a074097e69259def23b336b58a19e2"
   },
   {
    "path": "fuel/t/EU-CY-diesel.csv",
@@ -243,8 +243,8 @@
   },
   {
    "path": "fuel/t/EU-CY-diesel.html",
-   "bytes": 15475,
-   "sha256": "f5063e04fe2750f7e34180bc3b5432dcc4d4b8a960f6bf9fe7cf6d2cc105edc4"
+   "bytes": 15464,
+   "sha256": "85bb63e2741b779acfe06e2ff07c5ec3415b252e2a774fb47ae31c706a77fa93"
   },
   {
    "path": "fuel/t/EU-CY-petrol.csv",
@@ -253,8 +253,8 @@
   },
   {
    "path": "fuel/t/EU-CY-petrol.html",
-   "bytes": 15503,
-   "sha256": "ceeb7f187be31c32a626ce03766a89138d4bac848d13d83a86b920979eadf2c7"
+   "bytes": 15492,
+   "sha256": "ac7ce026b4d9fb248f465506a6d5fb730c0cbbc1ab7f638d89d23adc4b712426"
   },
   {
    "path": "fuel/t/EU-CZ-diesel.csv",
@@ -263,8 +263,8 @@
   },
   {
    "path": "fuel/t/EU-CZ-diesel.html",
-   "bytes": 15699,
-   "sha256": "fed1d9a629dc53486184a906ac99ebc89dfe53f07f7e8c2207ae21664f62dd72"
+   "bytes": 15688,
+   "sha256": "d80756d6deccef33462a129c527d8830dd8cdf930ec51695bf8394c4a9c0fd5e"
   },
   {
    "path": "fuel/t/EU-CZ-petrol.csv",
@@ -273,8 +273,8 @@
   },
   {
    "path": "fuel/t/EU-CZ-petrol.html",
-   "bytes": 15727,
-   "sha256": "4788277b29c95746b738635bd79d024590178bb7ec3df1af3ab8787b1289b98e"
+   "bytes": 15716,
+   "sha256": "0bdf30ff62225fd1b4476c48edfe2543216c7284a87667a21e4d502e4dae253e"
   },
   {
    "path": "fuel/t/EU-DE-diesel.csv",
@@ -283,8 +283,8 @@
   },
   {
    "path": "fuel/t/EU-DE-diesel.html",
-   "bytes": 15614,
-   "sha256": "add1d331d657163b5b42f0026176ab9d5ec90abbecb93bc6af35cc1bd9dd3963"
+   "bytes": 15603,
+   "sha256": "098443f55673eb4d5fa66668aa3274a3fa0a776686afb9a3b4342dc0261b2af8"
   },
   {
    "path": "fuel/t/EU-DE-petrol.csv",
@@ -293,8 +293,8 @@
   },
   {
    "path": "fuel/t/EU-DE-petrol.html",
-   "bytes": 15642,
-   "sha256": "7962545567be8936fcc880edc81b183bec8d326d011d317f24c12be274767464"
+   "bytes": 15631,
+   "sha256": "24c3fdd00d7ad9af34558e2fbb885336d4401c15e4e88d3ed1399482044a8500"
   },
   {
    "path": "fuel/t/EU-DK-diesel.csv",
@@ -303,8 +303,8 @@
   },
   {
    "path": "fuel/t/EU-DK-diesel.html",
-   "bytes": 15609,
-   "sha256": "2fe275b724ba242f6b83fb4e8798de3fb465ad9932c0070999bd9a53186ba6a9"
+   "bytes": 15598,
+   "sha256": "25d43dc722cc9fc28e8c55a6ae3f4869db226712fd3e9ce763b84c5d1f133301"
   },
   {
    "path": "fuel/t/EU-DK-petrol.csv",
@@ -313,8 +313,8 @@
   },
   {
    "path": "fuel/t/EU-DK-petrol.html",
-   "bytes": 15637,
-   "sha256": "d2790768ab2d0524a7e19b905e822686bab7eb870c2aebdea8004da4279df222"
+   "bytes": 15626,
+   "sha256": "eddff52459e867be6b5ad951bb351fb0a5c85dcd2612727f7d4f1f1403e06b0a"
   },
   {
    "path": "fuel/t/EU-EE-diesel.csv",
@@ -323,8 +323,8 @@
   },
   {
    "path": "fuel/t/EU-EE-diesel.html",
-   "bytes": 15479,
-   "sha256": "a84214c49f1a55762aff9b6f4201824fdc3d564f7adb7c98e6e4796064bce170"
+   "bytes": 15468,
+   "sha256": "5c0abbc1ff0e5fc21d011d46ed8b476e27857a8648a5f186a498fcf38fbf548c"
   },
   {
    "path": "fuel/t/EU-EE-petrol.csv",
@@ -333,8 +333,8 @@
   },
   {
    "path": "fuel/t/EU-EE-petrol.html",
-   "bytes": 15507,
-   "sha256": "a538eb75a75c6385b92e12c19278a523a2bc24caf2c45b1ad16ea73b74640df0"
+   "bytes": 15496,
+   "sha256": "81653ea8c2e48afe75a8d8bf31bedfb6ee5e501ed6061b2d7192b978aa8e80e6"
   },
   {
    "path": "fuel/t/EU-ES-diesel.csv",
@@ -343,8 +343,8 @@
   },
   {
    "path": "fuel/t/EU-ES-diesel.html",
-   "bytes": 15742,
-   "sha256": "5cd6b9e81ad64730dcfa5bbce0fb053f668aca41fd25dee5925386d74e32001b"
+   "bytes": 15731,
+   "sha256": "ce81ef5218d95230d9961726d43361158b21618187c353269de7a254a266c089"
   },
   {
    "path": "fuel/t/EU-ES-petrol.csv",
@@ -353,8 +353,8 @@
   },
   {
    "path": "fuel/t/EU-ES-petrol.html",
-   "bytes": 15770,
-   "sha256": "3ac077358b69067a640e0b7696aebb38ff52a274c97f0aec4417d3914ac80806"
+   "bytes": 15759,
+   "sha256": "0f898b7a7ca208421edbac97431d8fe6e55c7b926cbdeaea30ea663a622cb156"
   },
   {
    "path": "fuel/t/EU-EU27-diesel.csv",
@@ -363,8 +363,8 @@
   },
   {
    "path": "fuel/t/EU-EU27-diesel.html",
-   "bytes": 16630,
-   "sha256": "ba51110fa7dba825771357ffd7097b22de351c3af4c13eda0708f2cd170c9b55"
+   "bytes": 16619,
+   "sha256": "ca1e0c5c002f64e1cbe3845c62089b60e52c5842cb8377f6f81bd0fed64326d6"
   },
   {
    "path": "fuel/t/EU-EU27-petrol.csv",
@@ -373,8 +373,8 @@
   },
   {
    "path": "fuel/t/EU-EU27-petrol.html",
-   "bytes": 16658,
-   "sha256": "1e049f334dcb0d26fdef0005b165887584a1da570b937889a39edbeb46af669a"
+   "bytes": 16647,
+   "sha256": "aee979625ca93813c99e8f6e54d407ce9e3362f276a0bd616529349db9b73d53"
   },
   {
    "path": "fuel/t/EU-FI-diesel.csv",
@@ -383,8 +383,8 @@
   },
   {
    "path": "fuel/t/EU-FI-diesel.html",
-   "bytes": 15479,
-   "sha256": "b56b22b2fe87c573c053a327e40a3cd3142ef869ce148c3abbe0e3bda49bd3ba"
+   "bytes": 15468,
+   "sha256": "069e1a0d2f2a31d1f622ae4c68d43301c497444d02adab41c4da6155d783d04b"
   },
   {
    "path": "fuel/t/EU-FI-petrol.csv",
@@ -393,8 +393,8 @@
   },
   {
    "path": "fuel/t/EU-FI-petrol.html",
-   "bytes": 15507,
-   "sha256": "1b1ec3c758a31b4ab02cad6e03c317a26495ec4ca543b70aaab09dc578945c8e"
+   "bytes": 15496,
+   "sha256": "9df4e8d7b4bc6ece8eab81ab7ae7691462df4504dcbaa77651da241fb8af435e"
   },
   {
    "path": "fuel/t/EU-FR-diesel.csv",
@@ -403,8 +403,8 @@
   },
   {
    "path": "fuel/t/EU-FR-diesel.html",
-   "bytes": 15565,
-   "sha256": "da53463afcec55f1b8ca46f2e45e3a6920bf9f6efe12a98bb679d8d0c63b9e8d"
+   "bytes": 15554,
+   "sha256": "59cf04bc75822758929de5156b719658680246e5b5447d6217edb523052eab18"
   },
   {
    "path": "fuel/t/EU-FR-petrol.csv",
@@ -413,8 +413,8 @@
   },
   {
    "path": "fuel/t/EU-FR-petrol.html",
-   "bytes": 15593,
-   "sha256": "88c529d94791b1be3874e0dcab3bd651aa5dce72373cba6b8f7b20ae76d6d157"
+   "bytes": 15582,
+   "sha256": "fc11e8974b4b9218a3261bda17ada204c5b9b3b91f0134ea83a1462ef944f7a6"
   },
   {
    "path": "fuel/t/EU-GR-diesel.csv",
@@ -423,8 +423,8 @@
   },
   {
    "path": "fuel/t/EU-GR-diesel.html",
-   "bytes": 15430,
-   "sha256": "5b07763b870c6745ce68b454173dd50128dd4e609009dc29ef1566b5854c6b05"
+   "bytes": 15419,
+   "sha256": "ef846317addf934fc404214fc92b162d983fca48b622c1928fe4b3a5a2d1334b"
   },
   {
    "path": "fuel/t/EU-GR-petrol.csv",
@@ -433,8 +433,8 @@
   },
   {
    "path": "fuel/t/EU-GR-petrol.html",
-   "bytes": 15458,
-   "sha256": "96ce06aec8b0ec61d2fd5604a95c825c425c1a7c710d6072315dd0c33bb56503"
+   "bytes": 15447,
+   "sha256": "ed427430725542dd7d763a69e2eb62a4e7d45943bb3508680dee3653d33bc867"
   },
   {
    "path": "fuel/t/EU-HR-diesel.csv",
@@ -443,8 +443,8 @@
   },
   {
    "path": "fuel/t/EU-HR-diesel.html",
-   "bytes": 15884,
-   "sha256": "37f0ac1d3d18ea10050d3911d6597e9081bdc5ac8babfcdf9b9a51e9b0b6f329"
+   "bytes": 15873,
+   "sha256": "c54d8e73d114c7e8e34009c4256279f83e00fb3066ef979c0a56c87b9306b122"
   },
   {
    "path": "fuel/t/EU-HR-petrol.csv",
@@ -453,8 +453,8 @@
   },
   {
    "path": "fuel/t/EU-HR-petrol.html",
-   "bytes": 15912,
-   "sha256": "4beceec6fda28146e751dbbb09fe134b27851d1b52573bad78ac9c972f29a107"
+   "bytes": 15901,
+   "sha256": "1736e83580ab8ebd5da19a22f6eae0666c0607e0af96cf450753b0f9ab2aa2ba"
   },
   {
    "path": "fuel/t/EU-HU-diesel.csv",
@@ -463,8 +463,8 @@
   },
   {
    "path": "fuel/t/EU-HU-diesel.html",
-   "bytes": 15879,
-   "sha256": "bae229d9cf68dd2102b5488be128104e65af4f7fe38607dbc2457639f67c5a3a"
+   "bytes": 15868,
+   "sha256": "8d754d376856514c6068be953caeb0614001676eee4bdaaa25bb36dbda1f853a"
   },
   {
    "path": "fuel/t/EU-HU-petrol.csv",
@@ -473,8 +473,8 @@
   },
   {
    "path": "fuel/t/EU-HU-petrol.html",
-   "bytes": 15907,
-   "sha256": "a5ce2e3925bf48f5c10b0e9c080777e43873665e60c41eeb85f98cfe75c76614"
+   "bytes": 15896,
+   "sha256": "20ab6f6aa483de8e9eed7985f451b35d8a892e4de84964ab47e89c36f48e54bf"
   },
   {
    "path": "fuel/t/EU-IE-diesel.csv",
@@ -483,8 +483,8 @@
   },
   {
    "path": "fuel/t/EU-IE-diesel.html",
-   "bytes": 15615,
-   "sha256": "0dc31fdbf383ba3e4336bfc97fbee9819c9884e6ee95530a4ec8d5e51c46b5ca"
+   "bytes": 15604,
+   "sha256": "6c5bb52ddf80368892b4f753cf987c3ab41dcc1baf7dc5f9936a6d6011313f2c"
   },
   {
    "path": "fuel/t/EU-IE-petrol.csv",
@@ -493,8 +493,8 @@
   },
   {
    "path": "fuel/t/EU-IE-petrol.html",
-   "bytes": 15643,
-   "sha256": "60d6091616a799389505c602bc3603d3e9c764885708ec047bae486407871322"
+   "bytes": 15632,
+   "sha256": "ab0dd0295536ef2dbf879ff4afb66c59f6e445f25c1d2d3886747dfcf48af2fa"
   },
   {
    "path": "fuel/t/EU-IT-diesel.csv",
@@ -503,8 +503,8 @@
   },
   {
    "path": "fuel/t/EU-IT-diesel.html",
-   "bytes": 15922,
-   "sha256": "f97372d4e9624354252267334ea9983309cebf22a0adeac668785609815c27a4"
+   "bytes": 15911,
+   "sha256": "dfe488a7289ccf0d018ebbc56f8805cb49e61ce42e4a93e6fe80f2cc9d59abd1"
   },
   {
    "path": "fuel/t/EU-IT-petrol.csv",
@@ -513,8 +513,8 @@
   },
   {
    "path": "fuel/t/EU-IT-petrol.html",
-   "bytes": 15950,
-   "sha256": "ce3eaa06a9e0cbadcd3f1f3f34903fcf0b7a4c9b0642367ad93c51429ba23078"
+   "bytes": 15939,
+   "sha256": "6ca29c3f0ed6a0f56cccf2b2827d1b3b2ea77a8c9ea879f680fd08b86dbbcaab"
   },
   {
    "path": "fuel/t/EU-LT-diesel.csv",
@@ -523,8 +523,8 @@
   },
   {
    "path": "fuel/t/EU-LT-diesel.html",
-   "bytes": 15577,
-   "sha256": "7dc7e7aa2b5285fbc84335be1a6d62a292f085fe8056d1aaf5a43e1ee16b05c9"
+   "bytes": 15566,
+   "sha256": "1ba89e118ceb911d9569999f0d51049120e6067ccfbab730c080e660938cb7c6"
   },
   {
    "path": "fuel/t/EU-LT-petrol.csv",
@@ -533,8 +533,8 @@
   },
   {
    "path": "fuel/t/EU-LT-petrol.html",
-   "bytes": 15605,
-   "sha256": "c55b7cedabc539e9fa6ff3c2573356ebe829ebf8fdb5fd91b33f0c5da432cd7d"
+   "bytes": 15594,
+   "sha256": "499080449f0dc5c6f39c2dba0e0f190b18de0488cf84eba1b11e738be426a730"
   },
   {
    "path": "fuel/t/EU-LU-diesel.csv",
@@ -543,8 +543,8 @@
   },
   {
    "path": "fuel/t/EU-LU-diesel.html",
-   "bytes": 15536,
-   "sha256": "402cca91966ff1abdf327e7737097119b53f13315ed1f41eebc551e1728f4ded"
+   "bytes": 15525,
+   "sha256": "f3c60ffa13fdbe93b5a898981c3bfdd004c125e5f5351c787d782f30520f23a3"
   },
   {
    "path": "fuel/t/EU-LU-petrol.csv",
@@ -553,8 +553,8 @@
   },
   {
    "path": "fuel/t/EU-LU-petrol.html",
-   "bytes": 15564,
-   "sha256": "3bd452ee55fcf9b283bfdee081d4c441573903a028063a4efbc43588607bf74d"
+   "bytes": 15553,
+   "sha256": "4537167361dabe53d6419f36c44960a2f3c0bbd88227a681ac9d1da2fbcc933b"
   },
   {
    "path": "fuel/t/EU-LV-diesel.csv",
@@ -563,8 +563,8 @@
   },
   {
    "path": "fuel/t/EU-LV-diesel.html",
-   "bytes": 15520,
-   "sha256": "70cb47cafe5efc7432a56139df736b75a926b97af9a2b6c24e4c57e0ef56e1bc"
+   "bytes": 15509,
+   "sha256": "cd9690600815e4f306201d7fc0f006297c7d09f813b02378989cdaa695597280"
   },
   {
    "path": "fuel/t/EU-LV-petrol.csv",
@@ -573,8 +573,8 @@
   },
   {
    "path": "fuel/t/EU-LV-petrol.html",
-   "bytes": 15548,
-   "sha256": "ed3e4b2f3e88dcc0f5ab8e39d7cff225cf3a3ffb58cfff305a1b28f23a8cc0f9"
+   "bytes": 15537,
+   "sha256": "7d3f4a6f233fdb94adc964247115d1416dc9e422507d83bbe89ce2549a572a11"
   },
   {
    "path": "fuel/t/EU-MT-diesel.csv",
@@ -583,8 +583,8 @@
   },
   {
    "path": "fuel/t/EU-MT-diesel.html",
-   "bytes": 15426,
-   "sha256": "71cd57a2fd4338ee93138ccac09cc554814f3761a7b0773e5ccb13083ed28a0a"
+   "bytes": 15415,
+   "sha256": "1711d4582063904a3fa781f48b567ce7a5aed2d922802c93f47256e59fa89844"
   },
   {
    "path": "fuel/t/EU-MT-petrol.csv",
@@ -593,8 +593,8 @@
   },
   {
    "path": "fuel/t/EU-MT-petrol.html",
-   "bytes": 15454,
-   "sha256": "12179f727d0dc5246570302437e1c7056c39394667160502ffb1ef207140d946"
+   "bytes": 15443,
+   "sha256": "986e40870a2ed99b071f9e678aecf3bfbe0cb28a19231e29c9c6d19e2f56f829"
   },
   {
    "path": "fuel/t/EU-NL-diesel.csv",
@@ -603,8 +603,8 @@
   },
   {
    "path": "fuel/t/EU-NL-diesel.html",
-   "bytes": 15495,
-   "sha256": "8c11c16d0f8637030a8cab0385ec4708eac9688f85254ace2d5f1dda083ac500"
+   "bytes": 15484,
+   "sha256": "48932dbf92e4e64999af206f0007c58223724d40e5c5bacbbab17b65f6ac71f4"
   },
   {
    "path": "fuel/t/EU-NL-petrol.csv",
@@ -613,8 +613,8 @@
   },
   {
    "path": "fuel/t/EU-NL-petrol.html",
-   "bytes": 15523,
-   "sha256": "a0f4e502729418b0b6813dcbe8f6a5d021e958a5148d9099bf10479531963f9a"
+   "bytes": 15512,
+   "sha256": "3750058b4c458d05180580d572ac2b8da187519f15d2fc8fbec00ba2377d4f59"
   },
   {
    "path": "fuel/t/EU-PL-diesel.csv",
@@ -623,8 +623,8 @@
   },
   {
    "path": "fuel/t/EU-PL-diesel.html",
-   "bytes": 15831,
-   "sha256": "462302dc3aeabdfece8e0dbe817e4b9f9e770813e80ce565087ac52fb44cc332"
+   "bytes": 15820,
+   "sha256": "53364e58ed23916a765571c3ef4cd042e2694c7306a92683453378727fbbb43f"
   },
   {
    "path": "fuel/t/EU-PL-petrol.csv",
@@ -633,8 +633,8 @@
   },
   {
    "path": "fuel/t/EU-PL-petrol.html",
-   "bytes": 15859,
-   "sha256": "5d8cf4233b75ec2038f7e484b1d85b26811cf3fb0820ec14e86297cb9f3de455"
+   "bytes": 15848,
+   "sha256": "69756dcc55273816e334dd82b27d04e9a22d0f1914b6d755fe6a4fff1f7f7d51"
   },
   {
    "path": "fuel/t/EU-PT-diesel.csv",
@@ -643,8 +643,8 @@
   },
   {
    "path": "fuel/t/EU-PT-diesel.html",
-   "bytes": 17106,
-   "sha256": "629bfe3d674c1ac6fe0975e2738911b8d23f2a5d7f6df9cdda24e6e1c41015da"
+   "bytes": 17095,
+   "sha256": "1386e3d83b753434bec6e7d31626faaa4657c541dd7880192494b78730ac371c"
   },
   {
    "path": "fuel/t/EU-PT-petrol.csv",
@@ -653,8 +653,8 @@
   },
   {
    "path": "fuel/t/EU-PT-petrol.html",
-   "bytes": 17134,
-   "sha256": "fdf2b20a658423e6204339420ef360b7fce6b1a04880490e6aa370bbad7a7f42"
+   "bytes": 17123,
+   "sha256": "f00b3200b783bfed6033a89079c3b8bd674542ec78ea361226beade084d483cb"
   },
   {
    "path": "fuel/t/EU-RO-diesel.csv",
@@ -663,8 +663,8 @@
   },
   {
    "path": "fuel/t/EU-RO-diesel.html",
-   "bytes": 15879,
-   "sha256": "ead05f2b82e7f4032ebf0a82acab83b376956800f8326476ffe6c00682774b90"
+   "bytes": 15868,
+   "sha256": "203fedd0a638a3da2ab59f9ba007eb85bc232e598467b4d903574f4e52da24fd"
   },
   {
    "path": "fuel/t/EU-RO-petrol.csv",
@@ -673,8 +673,8 @@
   },
   {
    "path": "fuel/t/EU-RO-petrol.html",
-   "bytes": 15907,
-   "sha256": "1bc820cc8ce8914445066167ffc221463770143787b946d564f4783ddb062938"
+   "bytes": 15896,
+   "sha256": "cddd6b61f4d714501593972cf10cc4912c0b4b06cf8586740b78164d9d94c2e7"
   },
   {
    "path": "fuel/t/EU-SE-diesel.csv",
@@ -683,8 +683,8 @@
   },
   {
    "path": "fuel/t/EU-SE-diesel.html",
-   "bytes": 15740,
-   "sha256": "b6b7a8d978861a697f1724243ef205c0e9d8d7ca9f1b0e991901bdff27c6a05f"
+   "bytes": 15729,
+   "sha256": "316b2de07075951f62c38cf65f2ad5dfe0b92b200b1fc7f6cf3591699feeed1c"
   },
   {
    "path": "fuel/t/EU-SE-petrol.csv",
@@ -693,8 +693,8 @@
   },
   {
    "path": "fuel/t/EU-SE-petrol.html",
-   "bytes": 15768,
-   "sha256": "65732c744158fa7930296e781406e445a7f51bfb348f31f3c812a36f69073b46"
+   "bytes": 15757,
+   "sha256": "ec4829e65d3917219b4166c901be380c77b16bdf00db3ac401125989dfceac33"
   },
   {
    "path": "fuel/t/EU-SI-diesel.csv",
@@ -703,8 +703,8 @@
   },
   {
    "path": "fuel/t/EU-SI-diesel.html",
-   "bytes": 15845,
-   "sha256": "62b4de135a4781491b93fc8ca88585bfc78dfb65819790c01ca8a44ce7e60e38"
+   "bytes": 15834,
+   "sha256": "951f2d1392ffe274fdabd7687978f7b1228e46712efde8bf924a272fd2ce6558"
   },
   {
    "path": "fuel/t/EU-SI-petrol.csv",
@@ -713,8 +713,8 @@
   },
   {
    "path": "fuel/t/EU-SI-petrol.html",
-   "bytes": 15873,
-   "sha256": "9c1b62e9bfd1962c20e8c36d818991bcb29c890c4e0d7a2e8444c7957fbce603"
+   "bytes": 15862,
+   "sha256": "9e4b26f918cbd6864b59210f5ae8717ad232c3aaf7591418627fb26ade96c2a6"
   },
   {
    "path": "fuel/t/EU-SK-diesel.csv",
@@ -723,8 +723,8 @@
   },
   {
    "path": "fuel/t/EU-SK-diesel.html",
-   "bytes": 15438,
-   "sha256": "1af9abd9d5a4a3a9c085681585393323ab324e9b5d12f1230c729e18a0d379b3"
+   "bytes": 15427,
+   "sha256": "748c23c6b0c93719e1f9d86a972076da52334bef6753e3e717f7a50f19e679ac"
   },
   {
    "path": "fuel/t/EU-SK-petrol.csv",
@@ -733,8 +733,8 @@
   },
   {
    "path": "fuel/t/EU-SK-petrol.html",
-   "bytes": 15466,
-   "sha256": "64e8e581901145f341bde040f91404d9e52980100c4e6d877d7e51dc6ef2d361"
+   "bytes": 15455,
+   "sha256": "aebfce57048ae2c2afdd433edaacb64af22fff7805ec592ef5d56651ff777cae"
   },
   {
    "path": "fuel/t/JP-diesel.csv",
@@ -743,8 +743,8 @@
   },
   {
    "path": "fuel/t/JP-diesel.html",
-   "bytes": 17683,
-   "sha256": "2336167e28ffdd42fe9f6f35109c03697ad5c6aa67e816968fd3a1cd85eef5c2"
+   "bytes": 17672,
+   "sha256": "50915b5458843de8154dbef76c801b2ccb9ad94e122f04d71ac75c838bbb053f"
   },
   {
    "path": "fuel/t/JP-regular.csv",
@@ -753,8 +753,8 @@
   },
   {
    "path": "fuel/t/JP-regular.html",
-   "bytes": 17716,
-   "sha256": "0b6b74066b34842552f5a24ca423dac5c04dec236dfac69e74d0d4b2293b4b3c"
+   "bytes": 17705,
+   "sha256": "1825e6b5d5abad11002eec4f8abedb543b8a30e3bad65839f89beac4716ea337"
   },
   {
    "path": "fuel/t/NZ-diesel.csv",
@@ -763,8 +763,8 @@
   },
   {
    "path": "fuel/t/NZ-diesel.html",
-   "bytes": 39262,
-   "sha256": "60eaa51bef4702b6fbef22f9811c0570784ea68384fd05ed92f8d57dd1d5646b"
+   "bytes": 39251,
+   "sha256": "1631b8886d3ee1855c8ff6620c09f1b84c09bf89c5585fed0cf9b5a584243655"
   },
   {
    "path": "fuel/t/NZ-regular.csv",
@@ -773,8 +773,8 @@
   },
   {
    "path": "fuel/t/NZ-regular.html",
-   "bytes": 39233,
-   "sha256": "950a4dc3a53b8649442650abf42303783a336b52ca4383bcfbc51db390e6964e"
+   "bytes": 39222,
+   "sha256": "5f0fb34167b8102a1a671d18d08dcae6151e70a303b85f1e2e983811714d0d07"
   },
   {
    "path": "fuel/t/UK-ULSD.csv",
@@ -783,8 +783,8 @@
   },
   {
    "path": "fuel/t/UK-ULSD.html",
-   "bytes": 22420,
-   "sha256": "1796d98ffdeb5b5d59f8fd81e259b1a0a0ab5ff3878ab1ee280cdde08d339d3f"
+   "bytes": 22409,
+   "sha256": "e13f0be2ba1d56c1b8070e09d1f97c93466c7d87998fc4c11211d43460a64575"
   },
   {
    "path": "fuel/t/UK-ULSP.csv",
@@ -793,8 +793,8 @@
   },
   {
    "path": "fuel/t/UK-ULSP.html",
-   "bytes": 22398,
-   "sha256": "84218c1dd1f79c67119657e87d0fcda6e5bf84b6daebac85ba9c6b4351b81d73"
+   "bytes": 22387,
+   "sha256": "197e0b954432af9b74a7f965aa93475b0eab251fa3486508c2e0b2c43ee4068f"
   },
   {
    "path": "fuel/t/US-diesel.csv",
@@ -803,8 +803,8 @@
   },
   {
    "path": "fuel/t/US-diesel.html",
-   "bytes": 18132,
-   "sha256": "4e51b27f3298493d2cf35427e26d1baa3315bdb6099c7220195d3bce99856473"
+   "bytes": 18121,
+   "sha256": "af57852078e308279016508c7dca572528aafd2c7e6a570925b1e9a36e4cc037"
   },
   {
    "path": "fuel/t/US-regular.csv",
@@ -813,8 +813,8 @@
   },
   {
    "path": "fuel/t/US-regular.html",
-   "bytes": 18153,
-   "sha256": "ebf46e07d95f97a96bda2ffb0f74ce5e6922f5757e9134e3d8ffc44ab6d019d1"
+   "bytes": 18142,
+   "sha256": "6437aa9691f9411681262978907c2a3918e9617b9c7600a4ad088d075b2bc495"
   },
   {
    "path": "fuel/t/WB-brent.csv",
@@ -823,8 +823,8 @@
   },
   {
    "path": "fuel/t/WB-brent.html",
-   "bytes": 4010,
-   "sha256": "a35061b6db991ef872c7af6ed80cd9af5a9c8a6dfe83a3ee39f6725c1d32bd9b"
+   "bytes": 3999,
+   "sha256": "fac478b7db8f77d6aacffae7dabf5b92df6accced0ed1c0a53d972eda01d0c94"
   },
   {
    "path": "fuel/t/ZA-diesel0005.csv",
@@ -833,8 +833,8 @@
   },
   {
    "path": "fuel/t/ZA-diesel0005.html",
-   "bytes": 20818,
-   "sha256": "40580727ec5dea167f41c898c864c67f3e3d0a8c2e8dcd9ba07d8dbcf71b0cc7"
+   "bytes": 20807,
+   "sha256": "18c7e42ced79c35d69e37231bb6992af7ee7941346d1cfc3ff4e51fa9f3afdc5"
   },
   {
    "path": "fuel/t/ZA-diesel005.csv",
@@ -843,8 +843,8 @@
   },
   {
    "path": "fuel/t/ZA-diesel005.html",
-   "bytes": 21259,
-   "sha256": "71a9134b6b6d0b727a90deaaf6e3efa5a01328e24fc68151c61d1959eb84b347"
+   "bytes": 21248,
+   "sha256": "9bc55f9d3623321372808c4b4c98b3e04266294f24eb206948b072a90d3a1c1e"
   },
   {
    "path": "fuel/t/ZA-intervals.csv",
@@ -853,8 +853,8 @@
   },
   {
    "path": "fuel/t/ZA-intervals.html",
-   "bytes": 10752,
-   "sha256": "82349d04092140394f6c527a7115b7bf0eb453c51c6ee8c4955450713f9928f6"
+   "bytes": 10741,
+   "sha256": "16c6ab3f6be7cd9a0295cf11b8f34b90b3d674bff75d463c726f750fe6d46570"
   },
   {
    "path": "fuel/t/ZA-petrol95.csv",
@@ -863,8 +863,8 @@
   },
   {
    "path": "fuel/t/ZA-petrol95.html",
-   "bytes": 29085,
-   "sha256": "0c6849dcb18a5c81f94b34ee3aa260a448a157d35e508c94fd4790098f96c9a6"
+   "bytes": 29074,
+   "sha256": "f842914249552415060bb918db97850512d2c57303d863413e4b7832dc06923d"
   },
   {
    "path": "index.html",

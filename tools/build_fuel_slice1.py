@@ -425,7 +425,7 @@ FOOT = """</main>
 </html>
 """
 
-BADGE = (f'<p class="kicker">Preview · historical snapshot · vintage <code>{VINTAGE}</code> · data as retrieved on 4 Dec 2026; '
+BADGE = (f'<p class="kicker">Historical snapshot · vintage <code>{VINTAGE}</code> · data as retrieved on 4 Dec 2026; '
          f'latest week starting 30 Nov 2026 · last verified {LAST_VERIFIED}</p>')
 
 CREDITS = [
@@ -889,7 +889,7 @@ SCHEMATIC = """<figure><svg viewBox="0 0 640 150" role="group" aria-labelledby="
 def base_page(m):
     S = m["series"]
     last = MONDAYS[-1]
-    out = [head("Crude to pump, 2026 (preview)", "Observed crude and fuel prices across the EU, UK, US, New Zealand, Japan and South Africa, Dec 2025 to Nov 2026, beside dated official records. It does not measure pass-through or attribute causes.", 1),
+    out = [head("Crude to pump, 2026", "Observed crude and fuel prices across the EU, UK, US, New Zealand, Japan and South Africa, Dec 2025 to Nov 2026, beside dated official records. It does not measure pass-through or attribute causes.", 1),
            BADGE, '<h2 class="pagetitle">Crude to pump, 2026</h2>',
            '<p>What petrol and diesel prices did, week by week from 1 Dec 2025 to 30 Nov 2026, in 32 places, beside the crude price and dated official records. '
            'It shows <b>what moved, when, and how much of each price is tax or charge</b> where the source publishes or permits that split. '
