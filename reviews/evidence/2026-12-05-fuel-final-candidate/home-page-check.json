@@ -1,0 +1,19 @@
+{
+ "1280": {
+  "axe_violations": [],
+  "horizontal_overflow": false
+ },
+ "640": {
+  "axe_violations": [],
+  "horizontal_overflow": false
+ },
+ "390": {
+  "axe_violations": [],
+  "horizontal_overflow": false
+ },
+ "nav_link": {
+  "lands_on": "/fuel/index.html",
+  "title": "The Economics of Things \u2014 Crude to pump, 2026",
+  "current": "../fuel/index.html"
+ }
+}

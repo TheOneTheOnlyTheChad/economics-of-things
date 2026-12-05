@@ -1,0 +1,375 @@
+{
+ "pages": {
+  "fuel/index.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/events.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/events-2026q2.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/ZA-petrol95.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/NZ-diesel.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/UK-ULSP.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/EU-HU-petrol.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/JP-diesel.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/WB-brent.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/ZA-diesel0005.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/provenance.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/fx/NZD.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "fuel/t/ZA-intervals.html": {
+   "nojs": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "scripts_executed": "disabled",
+    "console_errors": []
+   },
+   "js": {
+    "overflow_1280": false,
+    "overflow_640": false,
+    "overflow_390": false,
+    "axe": [],
+    "console_errors": [
+     "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  }
+ },
+ "explorer": {
+  "first_activation_requests": [
+   "/fuel/explorer.js?v=202612042058",
+   "/fuel/data/meta.json",
+   "/assets/brand/eot-mark-small.svg",
+   "/fuel/data/events.json",
+   "/fuel/data/prices-petrol.json"
+  ],
+  "default_readout": "Week of 30 Nov 2026 \u2014 South Africa: 3024.00 c/l, regulated price in force on Mon 30 Nov 2026 (effective 4 Nov 2026 \u2013 1 Dec 2026); 1.591 EUR/l reference conversion (ECB fixing 19.0111 ZAR/EUR on the reference date); United Kingdom: 157.47 p/l, observed 30 Nov 2026; 1.886 EUR/l reference conversion (ECB fixing 0.8349 GBP/EUR on the reference date); United States: 3.505 $/gal, observed 30 Nov 2026; 0.850 EUR/l reference conversion (ECB fixing 1.0894 USD/EUR on the reference date); New Zealand: not yet published 31 places, week of 30 Nov 2026 (petrol): range 0.850 to 2.324 EUR/l; not like-for-like (see labels).",
+  "default_url": "/fuel/index.html?v=V2&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer",
+  "views": {
+   "V5": {
+    "readout": "31 places, week of 30 Nov 2026 (petrol): range 0.850 to 2.324 EUR/l; not like-for-like (see labels).",
+    "svg_count": 1,
+    "url": "/fuel/index.html?v=V5&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   },
+   "V3": {
+    "readout": "Week of 30 Nov 2026 \u2014 South Africa: 3024.00 c/l, of which Basic Fuel Price contribution 61.0%, margins, storage and distribution 14.7%, zone (transport) differential 3.0%, state levies and duties 16.8%, slate levy 4.5%, pump rounding 0.0%; United Kingdom: 157.47 p/l, of which duty 33.6%, VAT 16.7%, price excluding duty and VAT 49.7%; United States: 3.505 $/gal, unsplit; New Zealand: not yet published",
+    "svg_count": 3,
+    "url": "/fuel/index.html?v=V3&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   },
+   "V4": {
+    "readout": "SA Petrol 95 from 3 Dec 2025 to 2 Dec 2026: 2,141.000 to 2,672.000 c/l (531.000), CEF attribution: International product prices (CEF) 441.259; Exchange rate (CEF) 18.061; Rounding of over/under-recoveries 0.680; Pump rounding (adjustment table) 0.220; State levies \u221279.000; Slate levy 148.980; Margins \u22123.200; Transport (zone) 4.000. NZ regular, 1 Dec 2025 to 23 Nov 2026: Importer cost 20.2, Importer margin 18.9, Taxes \u22120.1, ETS 1.7, GST 6.1 c/l (provisional).",
+    "svg_count": 0,
+    "url": "/fuel/index.html?v=V4&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A&a=0&b=12&nf=regular#explorer"
+   },
+   "V1": {
+    "readout": "Brent monthly average: lowest 2025-12 62.7, highest 2026-10 125.0 USD/bbl.",
+    "svg_count": 1,
+    "url": "/fuel/index.html?v=V1&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   },
+   "V6": {
+    "readout": "33 series (petrol); with gaps or provisional weeks: Japan 3 gap(s), 0 provisional; New Zealand 1 gap(s), 9 provisional. 149 dated records.",
+    "svg_count": 1,
+    "url": "/fuel/index.html?v=V6&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   },
+   "SD": {
+    "readout": "SA diesel wholesale, latest interval: 0.005% S 3065.880 c/l in force from 2 Dec 2026 (shown to 6 Dec 2026); 0.05% S 3037.480 c/l in force from 2 Dec 2026 (shown to 6 Dec 2026).",
+    "svg_count": 1,
+    "url": "/fuel/index.html?v=SD&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   },
+   "V2": {
+    "readout": "Week of 30 Nov 2026 \u2014 South Africa: 3024.00 c/l, regulated price in force on Mon 30 Nov 2026 (effective 4 Nov 2026 \u2013 1 Dec 2026); 1.591 EUR/l reference conversion (ECB fixing 19.0111 ZAR/EUR on the reference date); United Kingdom: 157.47 p/l, observed 30 Nov 2026; 1.886 EUR/l reference conversion (ECB fixing 0.8349 GBP/EUR on the reference date); United States: 3.505 $/gal, observed 30 Nov 2026; 0.850 EUR/l reference conversion (ECB fixing 1.0894 USD/EUR on the reference date); New Zealand: not yet published 31 places, week of 30 Nov 2026 (petrol): range 0.850 to 2.324 EUR/l; not like-for-like",
+    "svg_count": 5,
+    "url": "/fuel/index.html?v=V2&f=petrol&w=2026-11-30&p=ZA%2CUK%2CUS%2CNZ&vin=FUEL-2026-12-04-A#explorer"
+   }
+  },
+  "axe_with_explorer_open": [],
+  "url_state_readout": "Week of 6 Apr 2026 \u2014 Germany: 2.434 EUR/l, observed 6 Apr 2026; 2.434 EUR/l (published in EUR); Japan: 156.6 \u00a5/l, observed 6 Apr 2026; 0.851 EUR/l reference conversion (ECB previous fixing 183.94 JPY/EUR, 4 days before the reference date (TARGET closing day)); United Kingdom: 186.75 p/l, observed 6 Apr 2026; bank holiday: DESNZ collects the next working morning, the file dates it Monday (conversion at that reference date); 2.140 EUR/l reference conversion (ECB previous fixing 0.87253 GBP/EUR, 4 days before the reference date (TARGET closing day)) 31 places, week of 6 Apr 2026 (diesel): range 0.851 to 2.585 EUR/l; not like-for-like (see labels).",
+  "R1_golden_readouts": {
+   "UK ULSP 19 Oct 2026 174.57": true,
+   "UK ULSD 9 Mar 2026 149.01": true,
+   "JP regular 23 Mar 2026 0.966 EUR/l": true,
+   "US diesel 23 Mar 2026 1.224 EUR/l": true
+  },
+  "R3": {
+   "crossed_slow_view": {
+    "url_view": true,
+    "readout_is_V6": true,
+    "no_V3_content": true,
+    "late_answers_released": 1
+   },
+   "rapid_fuel_week_change": {
+    "url_petrol": true,
+    "readout_petrol": true,
+    "readout_week": true,
+    "no_diesel": true,
+    "late_answers_released": 1
+   },
+   "pending_state_marked": {
+    "aria_busy": true,
+    "old_content_cleared": true,
+    "readout": "Loading bridge.json (9.4 KB)\u2026"
+   },
+   "mismatched_vin": {
+    "message": "This link asks for vintage FUEL-2026-11-01-A, which this page does not hold (it holds FUEL-2026-12-04-A). Nothing is shown for that vintage. Open the same view in FUEL-2026-12-04-A",
+    "nothing_drawn": true,
+    "url_not_rewritten_before_click": true,
+    "after_button_url_current": true
+   },
+   "altered_payload": {
+    "readout": "Data file failed to load: events.json: fingerprint does not match this vintage. The static tables remain complete. Retry",
+    "refused": true,
+    "nothing_drawn": true
+   },
+   "missing_script_then_retry": {
+    "message": "The explorer script failed to load. The tables below are complete.",
+    "button": "Retry loading the explorer",
+    "enabled": true,
+    "recovered": true
+   },
+   "missing_meta_then_retry": {
+    "message": "The explorer could not start: data/meta.json: HTTP 404. The static tables remain complete. Retry",
+    "recovered": true
+   },
+   "missing_view_file_then_retry": {
+    "message": "Data file failed to load: data/prices-petrol.json: HTTP 404. The static tables remain complete. Retry",
+    "recovered": true
+   },
+   "hung_request_bounded": {
+    "seconds_to_failure": 20.1,
+    "message": "Data file failed to load: data/upstream.json: no response within 20 s. The static tables remain complete. Retry"
+   },
+   "headers_then_body_stalls": {
+    "view_file": {
+     "seconds_to_failure": 20.1,
+     "message": "Data file failed to load: data/upstream.json: no response within 20 s. The static tables remain complete. Retry",
+     "retry_recovered": true
+    },
+    "meta": {
+     "seconds_to_failure": 20.0,
+     "message": "The explorer could not start: data/meta.json: no response within 20 s. The static tables remain complete. Retry",
+     "retry_recovered": true
+    }
+   }
+  },
+  "console_errors": [
+   "Access to XMLHttpRequest at 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap' from origin 'http://127.0.0.1:8765' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ "keyboard_tab_stops_base_page_nojs": 188,
+ "all_static_pages_overflow": [],
+ "all_static_pages_checked": 82
+}

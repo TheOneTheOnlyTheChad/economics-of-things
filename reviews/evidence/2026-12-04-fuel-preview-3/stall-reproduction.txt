@@ -1,0 +1,4 @@
+Headers arrive, body stalls: same probe against both scripts (Chromium, local server sends 200 + Content-Length 5000, 9 bytes, then sleeps 45 s; upstream.json routed to it; view V1).
+337f729 script: still pending after 32 s: "Loading upstream.json (0.6 KB), events.json (51 KB)…"
+revised script: failed with Retry after 20.1 s: "Data file failed to load: data/upstream.json: no response within 20 s. The static tables remain complete. Retry"
+Probe run 4 Dec 2026 (SAST), before the asset-version bump; the full browser check (browser-checks.json, R3.headers_then_body_stalls) was re-run on the frozen bytes.

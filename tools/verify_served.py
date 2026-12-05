@@ -13,7 +13,7 @@ import argparse, hashlib, json, os, sys, urllib.request
 
 MANIFEST = "release/served-files.json"
 SERVED_ROOT_FILES = ["index.html", "sources.html", "petrol.html", "provenance.html", "style.css"]
-SERVED_DIRS = ["assets"]
+SERVED_DIRS = ["assets", "fuel"]
 
 
 def served_paths(root):

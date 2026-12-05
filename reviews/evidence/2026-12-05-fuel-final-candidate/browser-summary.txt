@@ -1,0 +1,85 @@
+{
+ "axe_violations": 0,
+ "overflow": [],
+ "console_errors_excluding_blocked_fonts": [],
+ "static_overflow": [],
+ "static_pages_checked": 82,
+ "tab_stops": 188,
+ "focus_without_outline": null,
+ "views": {
+  "V5": 1,
+  "V3": 3,
+  "V4": 0,
+  "V1": 1,
+  "V6": 1,
+  "SD": 1,
+  "V2": 5
+ },
+ "R1_golden": {
+  "UK ULSP 19 Oct 2026 174.57": true,
+  "UK ULSD 9 Mar 2026 149.01": true,
+  "JP regular 23 Mar 2026 0.966 EUR/l": true,
+  "US diesel 23 Mar 2026 1.224 EUR/l": true
+ },
+ "R3": {
+  "crossed_slow_view": {
+   "url_view": true,
+   "readout_is_V6": true,
+   "no_V3_content": true,
+   "late_answers_released": 1
+  },
+  "rapid_fuel_week_change": {
+   "url_petrol": true,
+   "readout_petrol": true,
+   "readout_week": true,
+   "no_diesel": true,
+   "late_answers_released": 1
+  },
+  "pending_state_marked": {
+   "aria_busy": true,
+   "old_content_cleared": true,
+   "readout": "Loading bridge.json (9.4 KB)\u2026"
+  },
+  "mismatched_vin": {
+   "message": "This link asks for vintage FUEL-2026-11-01-A, which this page does not hold (it holds FUEL-2026-12-04-A). Nothing is shown for that vintage. Open the same view in FUEL-2026-12-04-A",
+   "nothing_drawn": true,
+   "url_not_rewritten_before_click": true,
+   "after_button_url_current": true
+  },
+  "altered_payload": {
+   "readout": "Data file failed to load: events.json: fingerprint does not match this vintage. The static tables remain complete. Retry",
+   "refused": true,
+   "nothing_drawn": true
+  },
+  "missing_script_then_retry": {
+   "message": "The explorer script failed to load. The tables below are complete.",
+   "button": "Retry loading the explorer",
+   "enabled": true,
+   "recovered": true
+  },
+  "missing_meta_then_retry": {
+   "message": "The explorer could not start: data/meta.json: HTTP 404. The static tables remain complete. Retry",
+   "recovered": true
+  },
+  "missing_view_file_then_retry": {
+   "message": "Data file failed to load: data/prices-petrol.json: HTTP 404. The static tables remain complete. Retry",
+   "recovered": true
+  },
+  "hung_request_bounded": {
+   "seconds_to_failure": 20.1,
+   "message": "Data file failed to load: data/upstream.json: no response within 20 s. The static tables remain complete. Retry"
+  },
+  "headers_then_body_stalls": {
+   "view_file": {
+    "seconds_to_failure": 20.1,
+    "message": "Data file failed to load: data/upstream.json: no response within 20 s. The static tables remain complete. Retry",
+    "retry_recovered": true
+   },
+   "meta": {
+    "seconds_to_failure": 20.0,
+    "message": "The explorer could not start: data/meta.json: no response within 20 s. The static tables remain complete. Retry",
+    "retry_recovered": true
+   }
+  }
+ }
+}
