@@ -122,19 +122,19 @@
  ],
  "builder": {
   "path": "tools/build_petrol_module.py",
-  "sha256": "c86528537360082cb8de563b70b2435bb2163142e5d8ef2c30dc1678e5897e2a"
+  "sha256": "10ba460051e0d2f2f72b0d3665271860712392206e47e8fc5d6de516c1204ef4"
  },
  "provenance": "provenance.html (public extract of the source register for the sources used)",
  "outputs": [
   {
    "path": "petrol.html",
-   "bytes": 39656,
-   "sha256": "e0f7423cea9ce8eaa8900d183efcf4b9dfe5a44af4c93c0adddc2f272cda37a4"
+   "bytes": 39695,
+   "sha256": "94b2fb14425c462fd4cee144fd0fb1446e7be11e19e03e37918d88cbb8b7f027"
   },
   {
    "path": "provenance.html",
-   "bytes": 27875,
-   "sha256": "7091a212fc7c59a38ef556ff9245bdfc26d180de764edd0575161a37d42ef30f"
+   "bytes": 27914,
+   "sha256": "67a9323ce9092bd614ec597dfa088b99aa186c20214f1fb8e438213b58078c5f"
   },
   {
    "path": "assets/petrol/petrol-module.json",
