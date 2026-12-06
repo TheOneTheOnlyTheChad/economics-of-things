@@ -1,0 +1,406 @@
+{
+ "base": "http://127.0.0.1:8765/economics-of-things",
+ "pages": {
+  "index.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Home"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": [],
+    "screenshot": "index-1280.png"
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Home"
+    ],
+    "h_overflow_px": 0,
+    "screenshot": "index-390.png"
+   }
+  },
+  "sources.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Sources"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": [],
+    "screenshot": "sources-1280.png"
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Sources"
+    ],
+    "h_overflow_px": 0,
+    "screenshot": "sources-390.png"
+   }
+  },
+  "petrol.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Petrol"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": [],
+    "screenshot": "petrol-1280.png"
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Petrol"
+    ],
+    "h_overflow_px": 0,
+    "screenshot": "petrol-390.png"
+   }
+  },
+  "provenance.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [],
+    "h_overflow_px": 0,
+    "axe_violations": [],
+    "screenshot": "provenance-1280.png"
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [],
+    "h_overflow_px": 0,
+    "screenshot": "provenance-390.png"
+   }
+  },
+  "fuel/index.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": []
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0
+   }
+  },
+  "fuel/provenance.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": []
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0
+   }
+  },
+  "fuel/t/ZA-petrol95.html": {
+   "1280": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0,
+    "axe_violations": []
+   },
+   "390": {
+    "nav": [
+     "Home",
+     "Petrol",
+     "Fuel",
+     "Sources"
+    ],
+    "nav_targets": [
+     "index.html",
+     "petrol.html",
+     "fuel/index.html",
+     "sources.html"
+    ],
+    "aria_current": [
+     "Fuel"
+    ],
+    "h_overflow_px": 0
+   }
+  }
+ },
+ "links": {
+  "index.html": {
+   "internal": [
+    {
+     "href": "fuel/index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "petrol.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "sources.html",
+     "status": 200,
+     "fragment_ok": true
+    }
+   ],
+   "external_count_not_fetched": 1
+  },
+  "sources.html": {
+   "internal": [
+    {
+     "href": "fuel/index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "fuel/index.html#credits",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "fuel/provenance.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "petrol.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "provenance.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "sources.html",
+     "status": 200,
+     "fragment_ok": true
+    }
+   ],
+   "external_count_not_fetched": 30
+  },
+  "petrol.html": {
+   "internal": [
+    {
+     "href": "fuel/index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "petrol.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "provenance.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "sources.html",
+     "status": 200,
+     "fragment_ok": true
+    }
+   ],
+   "external_count_not_fetched": 31
+  },
+  "provenance.html": {
+   "internal": [
+    {
+     "href": "fuel/index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "index.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "petrol.html",
+     "status": 200,
+     "fragment_ok": true
+    },
+    {
+     "href": "sources.html",
+     "status": 200,
+     "fragment_ok": true
+    }
+   ],
+   "external_count_not_fetched": 33
+  }
+ },
+ "fail": [],
+ "result": "PASS"
+}

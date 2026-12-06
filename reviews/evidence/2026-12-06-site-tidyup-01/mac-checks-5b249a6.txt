@@ -1,0 +1,17 @@
+# Site tidy-up 01 — Mac checks on tree of 5b249a62c63642aa22a095465aa2023656cc61a1
+tree archive sha256: 42b7355a54108a086490479bc7797bede8fb9418a3d5c8bb8dcaef1748b793aa
+start 2026-12-06T12:26:07Z
+## verify_served --dir .
+OK: 178 of 178 served files byte-identical
+## petrol --check
+CHECK OK: 6 inputs and 5 research scripts verified, 4 outputs byte-identical
+## fuel --check
+CHECK OK: 7 inputs and 1 research script verified, 166 outputs byte-identical
+## petrol tests
+PASS   tampered output rejected by --check, nothing rewritten: FAIL: committed files differ from a fresh build: petrol.html
+ALL PASS
+## fuel tests
+
+ALL PASS: 57 lines
+PASS lines: 57
+end 2026-12-06T12:26:09Z
