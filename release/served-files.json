@@ -868,23 +868,23 @@
   },
   {
    "path": "index.html",
-   "bytes": 2761,
-   "sha256": "074a60ac8b7bfc8547acedbe78e7f02a0e74aa4240e0f7d8ee38b902261a206f"
+   "bytes": 3188,
+   "sha256": "ccdbd69ab9c6c70d0af6e51f099a17556f4230aeb5395b7890959e9e4a9ccd41"
   },
   {
    "path": "petrol.html",
-   "bytes": 39656,
-   "sha256": "e0f7423cea9ce8eaa8900d183efcf4b9dfe5a44af4c93c0adddc2f272cda37a4"
+   "bytes": 39695,
+   "sha256": "94b2fb14425c462fd4cee144fd0fb1446e7be11e19e03e37918d88cbb8b7f027"
   },
   {
    "path": "provenance.html",
-   "bytes": 27875,
-   "sha256": "7091a212fc7c59a38ef556ff9245bdfc26d180de764edd0575161a37d42ef30f"
+   "bytes": 27914,
+   "sha256": "67a9323ce9092bd614ec597dfa088b99aa186c20214f1fb8e438213b58078c5f"
   },
   {
    "path": "sources.html",
-   "bytes": 7988,
-   "sha256": "15896738498a2bc6c244a9fc5bf5638aac3adf6c50e364802a1cff821411fbff"
+   "bytes": 9421,
+   "sha256": "126c388800c7cd7d084068639bb1da1faee5b67f207b367b25ae030320971746"
   },
   {
    "path": "style.css",
