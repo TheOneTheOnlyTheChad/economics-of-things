@@ -4,7 +4,7 @@
   if (window.EOT_RAND_LOADED) return;
   window.EOT_RAND_LOADED = true;
   var ex = document.getElementById("ex"), btn = document.getElementById("ex-open");
-  var V = "202612082", D = {}, ST = {}, CUR = null, PLAY = null, INSP = false;
+  var V = "202612083", D = {}, ST = {}, CUR = null, PLAY = null, INSP = false;
   var MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var KEYS = ["petrol", "goldzar", "usdzar", "golddollar", "cpi"];
   function lab(m) { return MN[+m.slice(5) - 1] + " " + m.slice(0, 4); }
@@ -217,7 +217,13 @@
     ex.appendChild(el("figure", { id: "ex-fig" }));
     ex.appendChild(el("div", { id: "ex-strip" }));
     ex.appendChild(el("div", { id: "ex-read", "class": "readout", "aria-live": "polite" }));
-    ex.appendChild(el("div", { id: "ex-insp", "class": "insp", hidden: "", tabindex: "-1", "aria-label": "Point inspector" }));
+    var ip = el("div", { id: "ex-insp", "class": "insp", hidden: "", tabindex: "-1", "aria-label": "Point inspector" });
+    ip.addEventListener("keydown", function (ev) {
+      if (ev.key !== "Escape") return;
+      ev.preventDefault(); INSP = false; place();
+      var s = document.getElementById("ex-svg"); if (s) s.focus();
+    });
+    ex.appendChild(ip);
     ex.appendChild(el("div", { id: "ex-stats" }));
     ex.appendChild(el("p", { id: "ex-flags", "class": "note" }));
     ex.appendChild(el("p", { "class": "note" }, ["Move over the chart, or focus it and use the arrow keys, to move the cursor. Click or tap a point, or press Enter, to open its sources. ",
@@ -358,7 +364,7 @@
       var step = { ArrowLeft: -1, ArrowRight: 1, PageUp: -12, PageDown: 12, Home: -1e6, End: 1e6 }[ev.key];
       if (step !== undefined) { ev.preventDefault(); stop(); move(step); }
       else if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); stop(); INSP = true; place(); document.getElementById("ex-insp").focus(); }
-      else if (ev.key === "Escape") { INSP = false; place(); }
+      else if (ev.key === "Escape") { INSP = false; place(); document.getElementById("ex-svg").focus(); }
     });
     PLACE();
   }
@@ -403,6 +409,15 @@
       lines.push("Published " + o.usd + " USD/oz; no correction; used = published. Definition segment " + o.segment + ". Evidence: published.");
     }
     var kids = [el("b", { text: head + ": " }), lines.join(" "), el("br"), "Where: " + o.locator + ". Source ", srcBlock(o.source), "."];
+    var cf = (i.s === "p93" || i.s === "p95") ? corrFlag(i.m, i.s) : null;
+    if (cf) {
+      /* the source that establishes the corrected amount (flags.json evidence other than the table that printed the error) */
+      cf.evidence.filter(function (id) { return id !== o.source; }).forEach(function (id) {
+        var loc = cf.evidence_locators && cf.evidence_locators[id];
+        kids.push(el("br"));
+        kids.push(el("span", { "class": "corr-ev", "data-flag": cf.id }, [el("b", { text: "Correction evidence (" + cf.id + "): " }), (loc ? "Where: " + loc + ". " : ""), "Source ", srcBlock(id), "."]));
+      });
+    }
     return el("li", {}, kids);
   }
   function transformText(k) {

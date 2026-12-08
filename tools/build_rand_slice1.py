@@ -453,10 +453,13 @@ def flags_list():
         {'id': 'F3', 'month': '2025-06', 'series': 'gold', 'kind': 'definition-break', 'published': None, 'corrected': None, 'evidence': ['wb-cmo-2026-12'],
          'note': 'World Bank gold: London afternoon fixing, average of daily rates, to May 2025; spot average of daily rates from June 2025. The workbook does not name the provider of the later spot averages.'},
         {'id': 'F4', 'month': '2013-05', 'series': 'p93', 'kind': 'confirmed-correction', 'published': '1124.00', 'corrected': '1224.00', 'evidence': ['dmpr-pdf-2013', 'dmpr-stmt-2013-05'],
+         'evidence_locators': {'dmpr-stmt-2013-05': 'Gauteng price composition for 01/05/2013 to 04/06/2013, row "Retail Price", column "Petrol 93 ULP & LRP": 1,224.00'},
          'note': "The department's 2013 annual table prints 1124; its dated statement for 1 May to 4 June 2013 gives 1224 (a 73 c/l cut from April's 1297). We use 1224."},
         {'id': 'F5', 'month': '2011-01', 'series': 'p95', 'kind': 'confirmed-correction', 'published': '858.00', 'corrected': '873.00', 'evidence': ['dmpr-pdf-2011', 'dmpr-stmt-2013-05'],
+         'evidence_locators': {'dmpr-stmt-2013-05': '"Statistics of price changes", row 05-Jan-11, Gauteng 95: 873.00'},
          'note': "The 2011 annual table prints inland 95 as 858, the same as inland 93; the department's price-change statistics list Gauteng 95 at 873 from 5 Jan 2011. We use 873."},
         {'id': 'F6', 'month': '2007-04', 'series': 'p95', 'kind': 'confirmed-correction', 'published': '643.00', 'corrected': '667.00', 'evidence': ['dmpr-html-2007', 'govza-stmt-2007-05'],
+         'evidence_locators': {'govza-stmt-2007-05': 'price history list, row "4-Apr-07": Petrol 95 ULP Gauteng 667.00 (Coast 643.00)'},
          'note': 'The 2007 archive table prints Coast 95 667 and Inland 95 643; the dated government statement lists 4 Apr 2007 Gauteng 95 667 and Coast 95 643, so the archive columns are reversed. We use 667.'},
         {'id': 'F7', 'month': '2016-11', 'series': 'p95', 'kind': 'suspected-source-error', 'published': '1257.00', 'corrected': None, 'evidence': ['dmpr-pdf-2016'],
          'note': 'The 2016 table prints Coast 95 1305 above Inland 95 1257 (the paraffin columns are reversed in the same row). Unconfirmed: shown as published, flagged.'},
@@ -631,6 +634,8 @@ def assemble(root):
             need(S[f['month']][f['series']]['published'] == f['published'], 'published mismatch ' + f['id'])
         if f['kind'] == 'confirmed-correction':
             need(f['corrected'] == corr_src[f['id']], 'correction value vs primary source ' + f['id'])
+            el_ = f.get('evidence_locators') or {}
+            need(el_ and all(k in f['evidence'] for k in el_), 'correction evidence locator ' + f['id'])
     for r in series:
         for s in ('p93', 'p95', 'cpi'):
             if r[s].get('source'):
@@ -683,7 +688,7 @@ def max_drawdown(vals):
 
 
 # ---------------------------------------------------------------- page writing
-CSSV = '202612082'
+CSSV = '202612083'
 STARTS = None
 def page(title, promise, body, current=True, desc='', depth=2):
     return _page(title, promise, body, current, desc, '../' * depth)
@@ -888,7 +893,7 @@ def build(root):
             'data/sources.json': J({'vintage': VINTAGE, 'sources': sources_l})}
     flags_rows = ''.join('<tr><th scope="row" id="%s">%s</th><td>%s</td><td>%s</td><td>%s</td><td class="n">%s</td><td class="n">%s</td><td>%s</td><td>%s</td></tr>'
                          % (e(f['id']), e(f['id']), e(f['month']), e(f['series']), e(f['kind']), e(f['published'] or ''), e(f['corrected'] or ''),
-                            ', '.join('<a href="provenance.html#%s">%s</a>' % (e(x), e(x)) for x in f['evidence']), e(f['note'])) for f in flags)
+                            ', '.join('<a href="provenance.html#%s">%s</a>' % (e(x), e(x)) + ((' <span class="dim">(%s)</span>' % e(f['evidence_locators'][x])) if x in (f.get('evidence_locators') or {}) else '') for x in f['evidence']), e(f['note'])) for f in flags)
     flags_tbl = ('<div class="scroll" tabindex="0" role="region" aria-label="Flags and corrections"><table class="wide"><caption>Flags and corrections (the single list used by charts, statistics, tables and CSV)</caption>'
                  '<thead><tr><th scope="col">Id</th><th scope="col">Month</th><th scope="col">Series</th><th scope="col">Kind</th><th scope="col" class="n">Published</th><th scope="col" class="n">Corrected</th><th scope="col">Evidence</th><th scope="col">Note</th></tr></thead><tbody>%s</tbody></table></div>' % flags_rows)
     srows = ''.join('<tr><th scope="row" id="%s">%s</th><td>%s</td><td>%s%s</td><td>%s</td><td><code>%s</code></td><td>%s</td><td>%s</td></tr>'

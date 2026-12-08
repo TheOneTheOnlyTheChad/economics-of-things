@@ -110,9 +110,43 @@ async def run(site):
         check('real value resolves both deflator inputs (CPI this month and CPI base month)', '(deflator, this month)' in txt and '(deflator, base month)' in txt and 'Oct 2026' in txt)
         exp = 1224.0 * float(S['2026-10']['cpi']['published']) / float(S['2013-05']['cpi']['published'])
         check('inspector value equals 1224 x CPI(Oct 2026)/CPI(May 2013), 2 dp', ('Value %s c/l' % '{:,.2f}'.format(exp)) in txt, '%.2f' % exp)
+        # Escape from inside the panel (focus is on #ex-insp, not the chart): panel closes and focus returns to the chart
         await pg.keyboard.press('Escape')
+        check('Escape inside the inspector closes it and returns focus to the chart', await pg.evaluate('document.getElementById("ex-insp").hidden') and await pg.evaluate('document.activeElement && document.activeElement.id') == 'ex-svg')
+
+        # 3b. correction evidence: the inspector cites the source that establishes each corrected amount (F4, F5, F6)
+        src_all = {x['id']: x for x in json.load(open(os.path.join(site, 'rand/data/sources.json')))['sources']}
+        flg = {f['id']: f for f in json.load(open(os.path.join(site, 'rand/data/flags.json')))['flags']}
+
+        async def corr_case(label, q, fid):
+            await opened(q)
+            await pg.click('#ex-insp-open'); await pg.wait_for_selector('#ex-insp:not([hidden])')
+            t = await pg.inner_text('#ex-insp')
+            hs = await pg.eval_on_selector_all('#ex-insp .corr-ev[data-flag="%s"] a' % fid, 'es => es.map(e => e.getAttribute("href"))')
+            cs = await pg.eval_on_selector_all('#ex-insp .corr-ev[data-flag="%s"] code' % fid, 'es => es.map(e => e.textContent)')
+            ev = [x for x in flg[fid]['evidence'] if x in flg[fid].get('evidence_locators', {})]
+            ok = bool(ev) and all(('provenance.html#' + x) in hs and src_all[x]['url'] in hs and src_all[x]['sha256'] in cs and flg[fid]['evidence_locators'][x] in t for x in ev)
+            check('%s: inspector cites the correcting source %s (provenance link, publisher link, SHA-256, locator)' % (label, ','.join(ev)), ok and ('Correction evidence (%s)' % fid) in t, (hs, cs[:1]))
+            await pg.keyboard.press('Escape')
+        await corr_case('F4 May 2013 p93', '?view=single&mode=nominal&grade=p93&start=2010-01&show=petrol&at=2013-05', 'F4')
+        await corr_case('F5 Jan 2011 p95', '?view=single&mode=nominal&grade=p95&start=2010-01&show=petrol&at=2011-01', 'F5')
+        await corr_case('F6 Apr 2007 p95', '?view=single&mode=nominal&grade=p95&start=2006-01&show=petrol&at=2007-04', 'F6')
+        await corr_case('corrected index-start input (start May 2013)', '?view=compare&mode=nominal&grade=p93&start=2013-05&show=petrol&at=2015-01', 'F4')
+        await opened('?view=compare&mode=nominal&grade=p93&start=2013-05&show=petrol&at=2015-01')
+        await pg.click('#ex-insp-open'); await pg.wait_for_selector('#ex-insp:not([hidden])')
+        lis = await pg.eval_on_selector_all('#ex-insp li', 'es => es.map(e => e.textContent)')
+        check('index-start row (May 2013) carries the F4 correction evidence; the Jan 2015 row carries none', any('May 2013 (index start)' in x and 'Correction evidence (F4)' in x for x in lis) and not any('Jan 2015 (this month)' in x and 'Correction evidence' in x for x in lis))
+        await pg.keyboard.press('Escape')
+        # Escape after a pointer click (focus moved into the panel by the click)
+        await opened('?view=compare&mode=nominal&start=2005-01&show=goldzar')
+        await pg.locator('#ex-svg').scroll_into_view_if_needed(); bx = await pg.locator('#ex-svg').bounding_box()
+        await pg.mouse.click(bx['x'] + bx['width'] / 3, bx['y'] + bx['height'] / 2); await pg.wait_for_selector('#ex-insp:not([hidden])')
+        await pg.keyboard.press('Escape')
+        check('Escape after a pointer-opened inspector closes it and returns focus to the chart', await pg.evaluate('document.getElementById("ex-insp").hidden') and await pg.evaluate('document.activeElement.id') == 'ex-svg')
+        await corr_case('ratio using a corrected month (litres of 93, May 2013)', '?view=litres&grade=p93&start=2010-01&at=2013-05', 'F4')
 
         # 4. keyboard cursor movement
+        await opened('?view=single&mode=real&grade=p93&start=2010-01&base=2026-10&show=petrol&at=2013-05')
         await pg.focus('#ex-svg')
         for _ in range(3):
             await pg.keyboard.press('ArrowLeft')

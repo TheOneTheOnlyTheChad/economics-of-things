@@ -8,6 +8,7 @@ and exits non-zero on any FAIL. Standard library only. This file covers the data
 contract. The page's behaviour (inspector, playback, CPI strip, D1 durations, flag roles, gaps, 95 handling, keyboard, layout) is
 executed in a real browser by tools/test_rand_browser.py against the exact served files.
 """
+from html import unescape as html_unescape
 import argparse, csv, hashlib, importlib.util, io, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 from decimal import Decimal, ROUND_HALF_EVEN, getcontext
 
@@ -263,6 +264,8 @@ def cases(root, work):
     check(5, 'F4 2013-05 p93 1124 -> 1224 (DMPR May 2013 statement)', F['F4']['published'] == S['2013-05']['p93']['published'] == '1124.00' and F['F4']['corrected'] == st['dmpr-stmt-2013-05/p93']['canonical'] == '1224.00')
     check(5, 'F5 2011-01 p95 858 -> 873 (statement row 05-Jan-11)', F['F5']['published'] == S['2011-01']['p95']['published'] == '858.00' and F['F5']['corrected'] == st['dmpr-stmt-2013-05/p95-2011-01']['canonical'] == '873.00')
     check(5, 'F6 2007-04 p95 643 -> 667 (gov.za 4-Apr-07 row)', F['F6']['published'] == S['2007-04']['p95']['published'] == '643.00' and F['F6']['corrected'] == '667.00' and re.search(r'4-Apr-07.{0,200}?667\.00\s*-\s*643\.00', re.sub(r'<[^>]+>|\s+', ' ', gz), re.S))
+    check(5, 'F4-F6 name the correcting source and its locator (evidence_locators), distinct from the table that printed the error', all(set(F[i].get('evidence_locators', {})) and all(k in F[i]['evidence'] and not k.startswith(('dmpr-pdf', 'dmpr-html')) for k in F[i]['evidence_locators']) for i in ('F4', 'F5', 'F6')) and '05-Jan-11' in F['F5']['evidence_locators']['dmpr-stmt-2013-05'] and '4-Apr-07' in F['F6']['evidence_locators']['govza-stmt-2007-05'])
+    check(5, 'no-JS flags table shows the correcting locators', all(F[i]['evidence_locators'][k] in html_unescape(t1['index.html'].decode()) for i in ('F4', 'F5', 'F6') for k in F[i]['evidence_locators']))
     check(5, 'F7, F8 suspected: published, no correction', all(F[i]['kind'] == 'suspected-source-error' and F[i]['corrected'] is None for i in ('F7', 'F8')) and S['2016-11']['p95']['published'] == '1257.00' and S['2020-05']['p95']['published'] == '1222.00')
     p95csv = {r['month']: r for r in csv.DictReader(io.StringIO('\n'.join(t1['t/p95.csv'].decode().splitlines()[1:])))}
     check(5, 'F7/F8 used = published in table CSV; F5/F6 used = corrected', p95csv['2016-11']['used'] == '1257.00' and p95csv['2020-05']['used'] == '1222.00' and p95csv['2011-01']['used'] == '873.00' and p95csv['2007-04']['used'] == '667.00')
