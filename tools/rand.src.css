@@ -1,0 +1,31 @@
+/* Rand explorer (slice 1): additions to style.css, house tokens only. */
+body.module main{max-width:980px}
+button,select,.ex input{font:14px var(--mono);color:var(--fg);background:var(--card);border:1px solid var(--line-strong);padding:8px 10px;min-height:44px}
+button{cursor:pointer}
+button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.6;cursor:default}
+.ex .bar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:10px 0}
+.ex fieldset{border:1px solid var(--line);margin:10px 0;padding:8px 10px}
+.ex legend{font:600 13px/1.3 var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.ex label{display:inline-flex;align-items:center;gap:6px;min-height:32px;margin-right:12px;font-size:13px}
+.ex input[type=range]{width:100%;min-height:32px;padding:0;accent-color:var(--accent)}
+.ex .readout{border-left:3px solid var(--accent);padding:6px 12px;background:var(--card);font-size:13px}
+.ex .note,.ex .warn{font-size:12px;color:var(--dim)}
+.ex .warn{border-left:3px solid #e08a5a;padding:4px 10px}
+.chart .ln{fill:none;stroke-width:2.2}
+.chart .k0{stroke:var(--accent)}.chart .k1{stroke:#bfe6ff}.chart .k2{stroke:#7fb5d5;stroke-dasharray:6 3}.chart .k3{stroke:#d6dde8;stroke-dasharray:2 3}.chart .k4{stroke:#9aa3ad;stroke-width:1.6;stroke-dasharray:10 3 2 3}
+.chart .brk{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3;opacity:.6}
+.chart .cur{stroke:var(--accent);stroke-width:1;opacity:.7}
+.chart .corr{fill:var(--bg);stroke:#e08a5a;stroke-width:2}
+.chart .susp{fill:#e08a5a}
+.swatch{display:inline-block;width:18px;height:0;border-top:3px solid;margin-right:6px;vertical-align:middle}
+.swatch.k0{border-color:var(--accent)}.swatch.k1{border-color:#bfe6ff}.swatch.k2{border-color:#7fb5d5;border-top-style:dashed}.swatch.k3{border-color:#d6dde8;border-top-style:dotted}.swatch.k4{border-color:#9aa3ad;border-top-style:double}
+.scroll{overflow-x:auto}
+table.wide{min-width:820px}
+.src,.notes,.kicker,.prov{overflow-wrap:anywhere}.prov code{word-break:break-all}
+details.explain{margin:12px 0}
+details.explain summary{cursor:pointer;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chart:focus{outline:2px solid var(--accent)}
+#summary table.wide td:last-child,#summary table.wide th:last-child{min-width:300px}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="../style.css?v=202612041321">
+<link rel="stylesheet" href="../rand/rand.css?v=202612081">
+<link rel="icon" href="../assets/brand/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../assets/brand/eot-mark-small.svg" type="image/svg+xml">
+<title>The Economics of Things — The rand through time: provenance</title>
+<meta name="description" content="Sources, locators, hashes, terms, transformations, breaks and limitations for the rand explorer.">
+</head>
+<body class="module">
+<header class="top">
+  <h1><a href="../index.html"><img class="brand-mark" src="../assets/brand/eot-mark.svg" width="32" height="32" alt="">The Economics of Things</a></h1>
+  <div class="promise">The rand through time: provenance</div>
+  <nav aria-label="Pages"><a href="../index.html">Home</a><a href="../petrol.html">Petrol</a><a href="../fuel/index.html">Fuel</a><a href="../rand/index.html">Rand</a><a href="../sources.html">Sources</a></nav>
+</header>
+<main>
+<p class="kicker">Vintage <code>{{VINTAGE}}</code> · <a href="index.html">back to the explorer</a></p>
+<h2 class="pagetitle">Provenance</h2>
+<p>Every file the explorer's figures come from, with where in it each value sits and its SHA-256. The files are retained privately in the project's research folder; links go to the publishers' copies. File sizes and hashes of the generated data and pages are in <a href="data/meta.json">data/meta.json</a>.</p>
+<section id="sources" aria-labelledby="h-s"><h2 id="h-s">Sources</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Sources"><table class="wide prov"><caption>Sources and pinned extraction files</caption><thead><tr><th scope="col">Id</th><th scope="col">Publisher</th><th scope="col">Document</th><th scope="col">Locator</th><th scope="col">SHA-256</th><th scope="col">Terms</th><th scope="col">Feeds</th></tr></thead><tbody>{{SOURCES}}</tbody></table></div></section>
+<section id="method" aria-labelledby="h-m"><h2 id="h-m">Transformations</h2><ul class="notes">
+<li><b>Petrol.</b> Published regulated Gauteng retail prices, c/l. Printed amounts are normalised to one decimal form ("2 112.00", "2295,00", "1,000.00" and "1482" are recorded as printed beside the normalised value). The used value is the published value unless a confirmed correction applies. Effective dates are given only where the source prints them; the release date is kept separately.</li>
+<li><b>93 octane product.</b> 1999-01 to 2000-04: the "Reef 93" leaded column. 2000-05 to 2010-12: the separately printed unleaded "Reef/Inland 93" column. 2011 to 2026: the only 93 column printed, headed "Leaded Replacement Petrol, Inland 93" (2025-12: "Petrol 93 ULP &amp; LRP"). Read as the one regulated price shared by 93 ULP and LRP because, where both are printed (2006-2010), they are equal in 59 of 60 months (the exception, June 2008, is a typo in the LRP column, 893 against 983; the ULP value 983 is used), and the dated statements of May 2013 and December 2025 print a single "Petrol 93 ULP &amp; LRP" price. This supports the reading for those periods; it is not a check of every month's product definition.</li>
+<li><b>CPI.</b> Table B1 as published (one decimal). Year-on-year = 100 × (B1(t) ÷ B1(t−12) − 1), our calculation; official rates are in Table B2.</li>
+<li><b>Rand per US dollar.</b> On each date with both rates published, ZAR per USD = ZAR per EUR ÷ USD per EUR (ECB). Monthly mean = arithmetic mean of those daily cross rates, rounded half-even to 8 decimals; last = latest paired date in the month; dates with a rate missing are listed, never filled. A month still in progress at the vintage cutoff (4 Dec 2026) is incomplete.</li>
+<li><b>Gold.</b> World Bank monthly USD per troy ounce as published. Rand proxy = USD × monthly mean ZAR per USD; charts and statistics use the unrounded product, tables and CSV show it rounded half-even to 2 decimals.</li>
+<li><b>Inflation adjustment.</b> Real value = value × CPI(base) ÷ CPI(month), keeping its unit (real petrol stays c/l; real gold is rand per ounce). USD gold is never adjusted with South African CPI. Indexed comparison from a start month = 100 × value ÷ value(start), with the same CPI factor in real mode.</li>
+<li><b>Litres per ounce.</b> Rand gold proxy ÷ (petrol c/l ÷ 100), nominal only: the CPI factor would cancel.</li>
+<li><b>Largest fall.</b> Running peak from the selected start; decline = value ÷ running peak − 1; the deepest decline, earliest tie, with recovery only after the trough. Monthly observations, not intramonth extremes.</li>
+<li><b>Rounding.</b> Calculations in double precision; display rounds half away from zero.</li>
+</ul></section>
+<section id="flags" aria-labelledby="h-f"><h2 id="h-f">Flags and corrections</h2>{{FLAGS}}</section>
+<section id="limits" aria-labelledby="h-l"><h2 id="h-l">Limits</h2><ul class="notes">
+<li>Petrol is a regulated price set on a date; gold and the exchange rate are monthly averages. Ratios between them are calculated scenarios, not transaction quotes.</li>
+<li>The two unconfirmed 95 anomalies (F7, F8) may be source errors; they are shown as published.</li>
+<li>Fonts load from Google Fonts, as on every page of this site. The explorer itself requests only its own files.</li>
+<li>PDF extraction check at build time: {{RD}}.</li>
+<li>Manual screen-reader check and real-device testing: not done (deferred).</li>
+</ul></section>
+</main>
+<footer>The Economics of Things · sister site of <a href="https://theonetheonlythechad.github.io/mother-earth/">Mother Earth</a> · code under AGPL-3.0</footer>
+</body>
+</html>

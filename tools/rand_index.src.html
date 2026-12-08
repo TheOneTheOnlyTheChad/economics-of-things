@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="../style.css?v=202612041321">
+<link rel="stylesheet" href="../rand/rand.css?v=202612081">
+<link rel="icon" href="../assets/brand/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../assets/brand/eot-mark-small.svg" type="image/svg+xml">
+<title>The Economics of Things — The rand through time, 1999–2026</title>
+<meta name="description" content="South African petrol, gold in rand, the rand per US dollar and consumer prices, month by month from January 1999 to October 2026, in nominal and inflation-adjusted terms, with every figure traceable to its source.">
+</head>
+<body class="module">
+<header class="top">
+  <h1><a href="../index.html"><img class="brand-mark" src="../assets/brand/eot-mark.svg" width="32" height="32" alt="">The Economics of Things</a></h1>
+  <div class="promise">The rand through time, 1999–2026</div>
+  <nav aria-label="Pages"><a href="../index.html">Home</a><a href="../petrol.html">Petrol</a><a href="../fuel/index.html">Fuel</a><a href="../rand/index.html" aria-current="page">Rand</a><a href="../sources.html">Sources</a></nav>
+</header>
+<main>
+<p class="kicker">Historical snapshot · vintage <code>{{VINTAGE}}</code> · common window January 1999 to October 2026 (latest month with all four series) · checked 8 Dec 2026</p>
+<h2 class="pagetitle">The rand through time, 1999–2026</h2>
+<p>Four things a South African household meets, on one timeline: the regulated petrol price, gold priced in rand, the rand per US dollar, and the consumer price index. Choose a start month and compare them in <b>nominal</b> rand or <b>inflation-adjusted</b> (CPI-adjusted) rand. The page shows what moved and by how much. It does <b>not</b> say why, and coincidence on a chart does not establish cause.</p>
+<ul class="legend"><li><b>Published</b> a value as the source printed it</li><li><b>Correction</b> a published value replaced only where a dated official statement confirms it</li><li><b>Our calculation</b> cross rates, averages, rand conversion, inflation adjustment, changes</li><li><b>Flag</b> a break in definition or an unconfirmed anomaly</li></ul>
+<details class="explain"><summary>What this is, and what it isn't</summary><ul class="notes">
+<li><b>Petrol</b> is the department's regulated retail price for Gauteng (inland), in cents per litre, as in force from each month's adjustment. The main line is 93 octane: leaded 93 until April 2000, unleaded 93 from May 2000 (a linked product history). A 95 octane line is available from January 2006.</li>
+<li><b>Gold in rand</b> is our approximation: the World Bank's monthly average gold price in US dollars × the month's average rand per dollar. It is not the price a South African buyer paid (no premiums, VAT where it applies, spreads or storage). The World Bank changed its gold definition in June 2025.</li>
+<li><b>Rand per US dollar</b> is our calculation from the European Central Bank's euro reference rates: each day's ZAR per EUR ÷ USD per EUR, averaged over the month. Reference rates, not trading prices.</li>
+<li><b>CPI</b> is Stats SA's headline consumer price index (CPI history Table B1): primary urban areas to December 2008, all urban areas from January 2009, linked by Stats SA. It measures an average urban basket, not any particular household's costs.</li>
+<li><b>Inflation-adjusted</b> means expressed in rand of a chosen base month: value × CPI(base) ÷ CPI(month). Changing the base only rescales a line; changing the start changes the measured gain. Only rand prices are adjusted: the rand per dollar, gold in dollars and the CPI itself are shown as published.</li>
+<li>No additional transaction costs or investor-tax adjustments are modelled. Published pump prices and CPI retain the taxes embedded in their source measures (petrol prices include the fuel levy, Road Accident Fund levy and the other components in the DMPR/CEF price structures). Fees, spreads, storage and the gold-proxy qualifications are noted separately.</li>
+<li>Falls are measured on monthly observations and monthly averages, not the full within-month low, and are not investable returns.</li>
+</ul></details>
+<section id="explorer" aria-labelledby="h-ex"><h2 id="h-ex">Explorer</h2>
+<p id="ex-intro">The explorer draws the lines in your browser. It loads one script (under 30 KB) and then four data files (about 330 KB in all). Every value is also in the tables below, which need no script.</p>
+<p><button type="button" id="ex-open" hidden>Open the explorer</button></p>
+<noscript><p class="dim">Scripts are off: use the summary and tables below.</p></noscript>
+<div id="ex" aria-live="polite"></div></section>
+<script>(function(){var b=document.getElementById("ex-open"),ex=document.getElementById("ex"),tm;b.hidden=false;function fail(m){clearTimeout(tm);b.disabled=false;b.textContent="Retry loading the explorer";ex.textContent=m+" The tables below are complete."}function go(){if(window.EOT_RAND_LOADED)return;b.disabled=true;ex.textContent="Loading explorer.js…";var s=document.createElement("script");s.src="explorer.js?v=202612081";s.onerror=function(){s.remove();fail("The explorer script failed to load.")};tm=setTimeout(function(){if(!window.EOT_RAND_LOADED){s.remove();fail("The explorer script did not load within 20 s.")}},20000);s.onload=function(){clearTimeout(tm)};document.body.appendChild(s)}b.addEventListener("click",go);if(/[?&](v|view)=/.test(location.search))go()})();</script>
+<section id="summary" aria-labelledby="h-sum"><h2 id="h-sum">January 1999 to October 2026</h2>
+<p>The default view without a script. Real changes are in October 2026 rand (CPI Table B1). Gold's figures cross the World Bank's June 2025 definition change; petrol's cross its May 2000 product change; every real figure crosses the CPI geography change of January 2009.</p>
+{{SUMMARY}}
+<p class="dim">{{STARTS}}</p></section>
+<section id="tables" aria-labelledby="h-t"><h2 id="h-t">Every value</h2>
+<p>Each table shows the published value, how it was printed, any confirmed correction, the value used, its source and locator, and its flags. Each has a CSV with the same columns.</p>
+<ul class="notes"><li><a href="t/p93.html">Petrol 93, inland</a> (<a href="t/p93.csv">CSV</a>)</li><li><a href="t/p95.html">Petrol 95, inland, from 2006</a> (<a href="t/p95.csv">CSV</a>)</li><li><a href="t/cpi.html">CPI headline index</a> (<a href="t/cpi.csv">CSV</a>)</li><li><a href="t/usdzar.html">Rand per US dollar</a> (<a href="t/usdzar.csv">CSV</a>)</li><li><a href="t/gold.html">Gold: USD per ounce and rand proxy</a> (<a href="t/gold.csv">CSV</a>)</li></ul></section>
+<section id="flags" aria-labelledby="h-f"><h2 id="h-f">Flags and corrections</h2>
+<p>Why a chart point can differ from a source table: the department's 2013 annual table prints 1124 c/l for May 2013, but its own dated statement for 1 May to 4 June 2013 gives 1224 c/l, so 1224 is used and both are shown. Unconfirmed anomalies stay as published, flagged. Every statistic that touches a flagged month carries the flag.</p>
+{{FLAGS}}</section>
+<section id="credits" aria-labelledby="h-cr"><h2 id="h-cr">Sources and terms</h2><ul class="notes">
+<li>Department of Mineral and Petroleum Resources (DMPR), fuel price history tables and statements, © DMPR, <a href="https://www.dmpr.gov.za/Branches/Petroleum-Resources/Petrol-Price-Archive">petrol price archive</a>. Reproduced for non-commercial use under the <a href="https://www.dmpr.gov.za/terms-conditions">DMPR terms</a>; published values unaltered, corrections shown separately.</li>
+<li>Central Energy Fund (CEF), price adjustment effective 3 December 2025: two numbers cited with attribution. No reuse licence was found in the locations we checked, so that status is recorded as unknown; the document is not hosted or copied.</li>
+<li>South African Government, <a href="https://www.gov.za/news/adjustment-fuel-price-2-may-2007-25-apr-2007">statement of 25 April 2007</a> (evidence for one correction).</li>
+<li>Basic data: Statistics South Africa, <a href="https://www.statssa.gov.za/publications/P0141/CPIHistory.pdf">CPI history (P0141), Table B1</a>. Calculations and presentation: The Economics of Things; our own processing.</li>
+<li>Source: European Central Bank, <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">euro foreign exchange reference rates</a>. ZAR per USD cross rates, monthly means and every further transform are our calculations, as the <a href="https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html">ECB's terms</a> require us to state.</li>
+<li>The World Bank: <a href="https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections">Commodity Price Data (The Pink Sheet)</a>: Bloomberg Finance L.P.; Kitco.com; International Monetary Fund, International Financial Statistics; London Bullion Market; Metals Week; Platts Metals Week; Shearson Lehman Brothers, Metal Market Weekly Review; Thomson Reuters Datastream; World Bank. <a href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets">CC BY 4.0</a>. Changes: gold only; rand conversion and all transforms are ours. From June 2025 the workbook does not name which provider supplies the spot averages; one metadata field ("150000000" under access and use limitations) has no stated meaning and was not decoded.</li>
+<li>No institution endorses this page.</li></ul>
+<p class="src">Built by <code>tools/build_rand_slice1.py</code> from pinned research files. Data specification 02 with erratum 02.1. Manual screen-reader check: not done (deferred).</p>
+<p>Identities of every source, data and code file: <a href="provenance.html">rand provenance</a>.</p></section>
+</main>
+<footer>The Economics of Things · sister site of <a href="https://theonetheonlythechad.github.io/mother-earth/">Mother Earth</a> · code under AGPL-3.0</footer>
+</body>
+</html>
