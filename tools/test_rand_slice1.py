@@ -4,7 +4,9 @@
   python3 tools/test_rand_slice1.py --inputs "<project root>"
 
 Builds into scratch directories (never touches rand/ except to compare with it), asserts every case, prints one line per check,
-and exits non-zero on any FAIL. Standard library only; case 10's browser checks are recorded separately (manual/visual).
+and exits non-zero on any FAIL. Standard library only. This file covers the data, build, fail-closed, export and calculation
+contract. The page's behaviour (inspector, playback, CPI strip, D1 durations, flag roles, gaps, 95 handling, keyboard, layout) is
+executed in a real browser by tools/test_rand_browser.py against the exact served files.
 """
 import argparse, csv, hashlib, importlib.util, io, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 from decimal import Decimal, ROUND_HALF_EVEN, getcontext
@@ -75,6 +77,12 @@ def cases(root, work):
     check(2, 'second build succeeds', r2.returncode == 0)
     t1, t2 = tree(o1), tree(o2)
     check(2, 'two builds byte-identical', t1 == t2 and len(t1) == 18, '%d files' % len(t1))
+    nopdf = tempfile.mkdtemp(prefix='nopath-', dir=work)
+    o3 = os.path.join(work, 'b3')
+    r3 = subprocess.run([sys.executable, BUILDER, '--inputs', root, '--out', o3], capture_output=True, text=True, env=dict(os.environ, PATH=nopdf))
+    check(2, 'build without pdftotext on PATH succeeds and says the re-derivation did not run', r3.returncode == 0 and 'NOT RUN' in r3.stdout, r3.stdout.strip().splitlines()[0] if r3.stdout.strip() else '')
+    check(2, 'served output identical with and without pdftotext (C4)', os.path.isdir(o3) and tree(o3) == t1)
+    check(2, 'served files do not record whether pdftotext ran', all(b'RAN, identical' not in v and b'NOT RUN' not in v for v in t1.values()))
     if os.path.isdir(os.path.join(REPO, 'rand')):
         r = subprocess.run([sys.executable, BUILDER, '--inputs', root, '--check'], capture_output=True, text=True)
         check(2, 'candidate rand/ equals a fresh build (--check)', r.returncode == 0, r.stdout.strip())
@@ -105,6 +113,21 @@ def cases(root, work):
     tamper('changed input hash', 'fuel-programme/sources/ecb/ECB-eurofxref-hist.zip', lambda fp: append(fp, b'x'))
     tamper('changed extraction hash', 'rand-explorer/extracted/statement-values.csv', lambda fp: append(fp, b'\n'))
     tamper('missing input', 'rand-explorer/sources/statssa/StatsSA-CPIHistory.pdf', os.remove)
+    tamper('changed extraction-script hash (C4 pin)', 'rand-explorer/code/extract_lexemes_slice1.py', lambda fp: append(fp, b'# x\n'))
+    nopdf2 = tempfile.mkdtemp(prefix='nopath-', dir=work)
+    o4 = os.path.join(work, 'fo-require')
+    r4 = subprocess.run([sys.executable, BUILDER, '--inputs', root, '--out', o4, '--require-pdftotext'], capture_output=True, text=True, env=dict(os.environ, PATH=nopdf2))
+    check(1, 'fails closed: --require-pdftotext without pdftotext', r4.returncode != 0 and not os.path.exists(o4), r4.stdout.strip()[-80:])
+    # a failing --write must leave an existing rand/ untouched: run in a scratch copy of the repo tools with a seeded rand/
+    srepo = os.path.join(work, 'scratch-repo')
+    shutil.copytree(HERE, os.path.join(srepo, 'tools'))
+    shutil.copytree(o1, os.path.join(srepo, 'rand'))
+    seeded = tree(os.path.join(srepo, 'rand'))
+    bad_in = shadow(root, os.path.join(work, 'sh-write'))
+    open(os.path.join(bad_in, 'rand-explorer/extracted/cpi-b1-lexemes.csv'), 'ab').write(b'\n')
+    r5 = subprocess.run([sys.executable, os.path.join(srepo, 'tools', 'build_rand_slice1.py'), '--inputs', bad_in, '--write'], capture_output=True, text=True)
+    left = sorted(x for x in os.listdir(srepo) if x not in ('tools', 'rand'))
+    check(1, 'failing --write leaves the existing rand/ byte-identical and no scratch dirs behind', r5.returncode != 0 and tree(os.path.join(srepo, 'rand')) == seeded and not left, r5.stdout.strip()[-80:] + (' left=%s' % left if left else ''))
     # semantic checks: run the builder's assemble() with a patched in-memory input set
     sem = [('duplicate month', 'cpi', lambda rows: rows + [rows[-1]]),
            ('missing month', 'cpi', lambda rows: rows[:100] + rows[101:]),
@@ -256,59 +279,78 @@ def cases(root, work):
     rg = lambda m: b.gold_zar(S[m]) / float(S[m]['cpi']['published'])
     ill = (rg('2026-10') / rg('2011-09') - 1) * 100
     check(6, 'B1 illustration: real rand gold proxy Sep 2011 -> Oct 2026 = +143.43% (01.2 addendum / GPT 01.2 recheck)', round(ill, 2) == 143.43, '%.4f' % ill)
-    js = t1['explorer.js'].decode()
-    check(6, 'ratio label and units follow grade (litres of 93/95 per troy ounce, L/oz)', '"Litres of " + (ST.grade === "p95" ? "95" : "93") + " per troy ounce of gold"' in js and 'unit: "L/oz"' in js and 'g / (pp / 100)' in js)
-    check(6, 'deflation keeps units: real petrol c/l, x CPI(base)/CPI(month); USD gold, ZAR/USD and CPI never deflated', 'x = x * cb / cm' in js and re.search(r'golddollar: \{.*?real: false \}', js) and re.search(r'\n    cpi: \{.*?real: false \}', js) and re.search(r'usdzar: \{.*?real: false \}', js) and re.search(r'petrol: \{.*?unit: "c/l".*?real: true \}', js))
-    check(6, 'litres view is nominal only (no CPI factor applied)', 'g / (pp / 100)' in js and 'inflation adjustment cancels' in js)
+    check(6, 'ratio scenario units: (gold USD x ZAR/USD) / (c/l / 100) = litres per troy ounce (2013-05 used value)', abs(b.gold_zar(S['2013-05']) / (1224.0 / 100) - float(Decimal(S['2013-05']['gold']['usd']) * Decimal(S['2013-05']['usdzar']['mean']) / Decimal('12.24'))) < 1e-6)
+    m0 = '2009-02'
+    exp = (float(S[m0]['cpi']['published']) / float(S['2008-02']['cpi']['published']) - 1) * 100
+    check(6, 'CPI YoY 2009-02 = B1(2009-02)/B1(2008-02) - 1, exported to 1 dp', cpicsv[m0]['yoy_pct_our_calculation'] == b.fmt(exp, 1) and cpicsv[m0]['yoy_inputs'] == 'B1 2008-02 and 2009-02')
+    check(6, 'deflation helper keeps units: real petrol c/l = c/l x CPI(base)/CPI(month)', abs(b.used(S['2013-05'], 'p93', flags) * float(S['2026-10']['cpi']['published']) / float(S['2013-05']['cpi']['published']) - 1224.0 * 108.9 / float(S['2013-05']['cpi']['published'])) < 1e-9)
 
-    # ---------------- case 7: D1 asserted cases
+    # ---------------- case 7: D1 asserted cases (builder implementation; explorer.js is executed against the same cases in the browser test)
     L = lambda n: ['m%d' % i for i in range(n)]
     D = lambda v: b.max_drawdown(list(zip(L(len(v)), v)))
     # cases as recorded in rand-explorer/code/drawdown_reference.py (GPT's two counterexamples from the 01.1 recheck, plus ties,
-    # recovery strictly after the trough, no decline, unrecovered); asserted here, not read from that script's printout
-    cs = [('GPT counterexample 1', [100, 80, 120, 110], ('m0', 'm1', 'm2', -20.0)),
-          ('GPT counterexample 2', [100, 80, 120], ('m0', 'm1', 'm2', -20.0)),
-          ('unrecovered', [100, 90, 95], ('m0', 'm1', None, -10.0)),
+    # recovery strictly after the trough, no decline, unrecovered), with the three durations peak->trough, trough->recovery, peak->recovery
+    cs = [('GPT counterexample 1', [100, 80, 120, 110], ('m0', 'm1', 'm2', -20.0, 1, 1, 2)),
+          ('GPT counterexample 2', [100, 80, 120], ('m0', 'm1', 'm2', -20.0, 1, 1, 2)),
+          ('unrecovered', [100, 90, 95], ('m0', 'm1', None, -10.0, 1, None, None)),
           ('no decline (monotone up)', [100, 101, 105], None),
           ('no decline (flat)', [100, 100, 100], None),
-          ('tied peaks, earliest kept', [100, 100, 70, 100], ('m0', 'm2', 'm3', -30.0)),
-          ('tied depth, earliest trough', [100, 50, 100, 50, 100], ('m0', 'm1', 'm2', -50.0)),
-          ('recovery strictly after trough', [120, 100, 90, 119, 121], ('m0', 'm2', 'm4', -25.0))]
+          ('tied peaks, earliest kept', [100, 100, 70, 100], ('m0', 'm2', 'm3', -30.0, 2, 1, 3)),
+          ('tied depth, earliest trough', [100, 50, 100, 50, 100], ('m0', 'm1', 'm2', -50.0, 1, 1, 2)),
+          ('recovery strictly after trough', [120, 100, 90, 119, 121], ('m0', 'm2', 'm4', -25.0, 2, 2, 4))]
     for name, v, exp in cs:
         got = D(v)
         if exp is None:
             check(7, 'D1 ' + name, got is None)
         else:
-            check(7, 'D1 ' + name, got is not None and (got['peak'], got['trough'], got['recovery'], round(got['pct'], 6)) == exp, str(got and (got['peak'], got['trough'], got['recovery'], round(got['pct'], 4))))
-    jsdd = js[js.index('function drawdown'):js.index('function rise')]
-    check(7, 'explorer.js drawdown uses the same rule (strict >, strict <, recovery from trough+1, >=)', 'pts[i][1] > pts[pk][1]' in jsdd and 'd < best[0]' in jsdd and 'best[1] + 1' in jsdd and '>= pts[best[2]][1]' in jsdd and "best[0] === 0" in jsdd)
+            g = got and (got['peak'], got['trough'], got['recovery'], round(got['pct'], 6), got['pt'], got['tr'], got['pr'])
+            check(7, 'D1 ' + name + ' (with durations)', g == exp, str(g))
 
-    # ---------------- case 8: coverage behaviour and inheritance (logic in explorer.js; executed in the browser check)
-    check(8, '95 before 2006: unavailable message, explicit move button, dates kept, no clamp', 'unavailable before' in js and '"Move start to "' in js and 'months(a, b)' in js and 's0 =' not in js)
-    check(8, 'cursor bounds clamp to window', 'Math.max(0, Math.min(all.length - 1, i))' in js)
-    check(8, 'ratio inherits gold, FX and the selected grade flags (F3, F4)', 'k === "litres" ? [ST.grade, "gold", "usdzar"]' in js)
-    check(8, 'real views inherit CPI flags (F2 across 2009-01)', 'n = n.concat(["cpi"])' in js)
-    check(8, 'gold windows across Jun 2025 show per-segment figures', 'Spot-average segment' in js and 'London PM fixing segment' in js)
-    check(8, 'missing input at start/base shows "unavailable: series status at month"', '" unavailable: "' in js and 'rec(m)[n].status' in js)
-
-    # ---------------- case 9: no-JS tables and CSV
+    # ---------------- case 9: no-JS tables and CSV, every row of all five series
     p93h = t1['t/p93.html'].decode()
     check(9, 'p93 table: published, printed, correction, used, source, flags columns', all(x in p93h for x in ('>Published<', '>Printed as<', '>Correction<', '>Used<', '>Source<', '>Flags<')))
-    check(9, '2013-05 explanation visible in p93 table', re.search(r'2013-05</th>.*?1124\.00.*?1224\.00.*?prints 1124.*?gives 1224', p93h, re.S) is not None)
+    check(9, '2013-05 explanation visible in p93 table and above it', re.search(r'2013-05</th>.*?1124\.00.*?1224\.00.*?prints 1124.*?gives 1224', p93h, re.S) is not None and '<li><b>F4, May 2013</b>' in p93h)
+    rows = {}
     for k in ('p93', 'p95', 'cpi', 'usdzar', 'gold'):
         c = t1['t/%s.csv' % k].decode().splitlines()
-        check(9, '%s.csv: vintage header line and source column' % k, c[0].startswith('# The Economics of Things, rand explorer, vintage RAND-2026-12-08-A') and ('source_id' in c[1] or 'source_ids' in c[1]))
+        check(9, '%s.csv: vintage header line' % k, c[0].startswith('# The Economics of Things, rand explorer, vintage RAND-2026-12-08-A'))
+        rows[k] = list(csv.DictReader(io.StringIO('\n'.join(c[1:]))))
+    sids = {x['id'] for x in sources}
+    for k, cols in (('p93', [('source_id', 'source_locator')]), ('p95', [('source_id', 'source_locator')]), ('cpi', [('source_id', 'source_locator')]),
+                    ('usdzar', [('source_id', 'source_locator')]), ('gold', [('gold_source_id', 'gold_source_locator'), ('fx_source_id', 'fx_source_locator')])):
+        okrows = [r for r in rows[k] if r['status'].split(';')[0] in ('complete', 'incomplete')]
+        # gold: the FX input is required only where a rand proxy exists (no ECB rates before 1999)
+        act = lambda r, si: not (k == 'gold' and si == 'fx_source_id' and not r['gold_zar_proxy_2dp_export'])
+        bad = [r['month'] for r in okrows for si, lo in cols if act(r, si) and (r[si] not in sids or not r[lo].strip())]
+        badnofx = [r['month'] for r in okrows if k == 'gold' and not r['gold_zar_proxy_2dp_export'] and (r['month'] >= '1999-01' or 'no FX' not in r['status'])]
+        check(9, '%s.csv: every available row names a known source id and a non-empty locator (%d rows)' % (k, len(okrows)), not bad and okrows, str(bad[:3]))
+        if k == 'gold':
+            check(9, 'gold.csv: rows without a rand proxy are exactly 1998 and say "no FX for this month"', not badnofx and sum(1 for r in okrows if not r['gold_zar_proxy_2dp_export']) == 12, str(badnofx[:3]))
+        corrcol = 'correction'
+        badc = [r['month'] for r in okrows if not r[corrcol].strip()]
+        check(9, '%s.csv: correction column explicit on every row ("none" or the corrected value)' % k, not badc, str(badc[:3]))
+        h = t1['t/%s.html' % k].decode()
+        used_ids = sorted({r[si] for r in okrows for si, _ in cols if r[si]})
+        check(9, '%s table links each source it uses to its provenance anchor' % k, all('href="../provenance.html#%s"' % i in h for i in used_ids) and all(('id="%s"' % i) in t1['provenance.html'].decode() for i in used_ids), ','.join(used_ids))
+    U = {r['month']: r for r in rows['usdzar']}
+    check(9, 'usdzar.csv 2026-12: status incomplete and flag F9 exported (C3)', U['2026-12']['status'] == 'incomplete' and 'F9' in U['2026-12']['flags'])
+    C = {r['month']: r for r in rows['cpi']}
+    check(9, 'cpi.csv YoY spanning the 2009 break carries F2 (2009-02, 2009-12); not after (2010-02)', 'F2' in C['2009-02']['flags'] and 'F2' in C['2009-12']['flags'] and 'F2' not in C['2010-02']['flags'] and 'F2' not in C['2008-12']['flags'])
+    G = {r['month']: r for r in rows['gold']}
+    check(9, 'gold.csv: proxy rows name both inputs; F3 on 2025-06; corrections declared', G['2025-06']['gold_source_id'] == 'wb-cmo-2026-12' and G['2025-06']['fx_source_id'] == 'ecb-hist' and 'F3' in G['2025-06']['flags'] and G['2010-01']['correction'].startswith('none'))
+    check(9, 'gold.csv 2026-11: proxy uses FX 2026-11 (complete); no gold row for 2026-12 (not yet published)', G['2026-11']['zar_per_usd_used'] == S['2026-11']['usdzar']['mean'] and '2026-12' not in G)
+    P = {r['month']: r for r in rows['p93']}
+    check(9, 'p93.csv: 2013-05 correction 1224.00, used 1224.00, F4; 2013-06 "none (used = published)"', P['2013-05']['correction'] == '1224.00' and P['2013-05']['used'] == '1224.00' and 'F4' in P['2013-05']['flags'] and P['2013-06']['correction'] == 'none (used = published)')
+    check(9, 'per-row locators are month-specific (CPI row/column; FX dates; gold row; petrol row)', C['2009-02']['source_locator'] == 'page 1, Table B1, row 2009, column Feb' and U['2026-12']['source_locator'].startswith('eurofxref-hist.csv, the 4 rows dated 2026-12-01 to 2026-12-04') and G['2025-06']['gold_source_locator'].startswith('sheet "Monthly Prices", row 2025M06') and 'row May' in P['2013-05']['source_locator'])
     idx = t1['index.html'].decode()
     check(9, 'explorer page: no-JS summary table, flags table, links to all five tables', '<caption>Jan 1999 to Oct 2026' in idx and 'id="F4"' in idx and all('t/%s.html' % k in idx for k in ('p93', 'p95', 'cpi', 'usdzar', 'gold')))
     check(9, 'E3 tax wording present verbatim (page)', 'No additional transaction costs or investor-tax adjustments are modelled.' in idx)
-
-    # ---------------- case 10 (static part)
-    check(10, 'explorer.js makes no external requests (only data/*.json)', re.findall(r'https?://[^"]*', js) == ['http://www.w3.org/2000/svg'] and 'fetch(u + "?v="' in js)
-    check(10, 'keyboard: chart focusable, arrow/Page/Home/End keys; visible focus style', 'tabindex: "0"' in js and 'ArrowLeft' in js and ':focus-visible' in t1['rand.css'].decode())
-    check(10, 'reduced motion respected (no animation; media rule present)', 'prefers-reduced-motion' in t1['rand.css'].decode() and 'animate' not in js)
-    check(10, 'text alternative on chart; colour not alone (dash patterns, ring/dot markers, text readout)', 'role: "img"' in js and 'aria-label' in js and 'stroke-dasharray' in t1['rand.css'].decode() and 'Ringed point' in js)
-    check(10, 'screen-reader and real-device checks recorded as deferred', 'screen-reader check: not done (deferred)' in idx or 'screen-reader check' in idx and 'deferred' in idx)
-
+    js = t1['explorer.js'].decode()
+    tot = len(t1['explorer.js']), sum(len(t1['data/%s.json' % k]) for k in ('series', 'flags', 'sources', 'meta'))
+    check(9, 'page states sizes truthfully: script under 45 KB, data under 450 KB', 'under 45 KB' in idx and 'under 450 KB' in idx and tot[0] < 45 * 1024 and tot[1] < 450 * 1024, '%d / %d bytes' % tot)
+    check(10, 'static: explorer.js contains no URL other than the SVG namespace (network behaviour is checked in the browser test)', re.findall(r'https?://[^"]*', js) == ['http://www.w3.org/2000/svg'])
+    check(10, 'Google Fonts disclosed as the page\'s one external request', 'fonts.googleapis.com' in idx and 'Google Fonts' in t1['provenance.html'].decode())
+    check(10, 'screen-reader and real-device checks recorded as deferred', 'screen-reader check: not done (deferred)' in idx.lower() or ('screen-reader check' in idx and 'deferred' in idx))
 
 if __name__ == '__main__':
     sys.exit(main())

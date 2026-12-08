@@ -9,7 +9,10 @@ Contract: research folder rand-explorer/ — data specification 02 + erratum 02.
 
 Fail closed: every input is hash-pinned; any validation failure exits non-zero before anything is written, and the existing
 rand/ is replaced only after a complete scratch build. Output is deterministic (no clock, sorted keys, fixed separators).
-Standard library only. pdftotext (poppler), if present, is used to re-derive the pinned PDF extractions and must agree.
+Standard library only. The three pinned extraction CSVs and the extraction script are hash-checked on every build. Re-deriving the
+CSVs from the PDFs with pdftotext (poppler) is an optional verification: if pdftotext is present it runs and must agree byte for byte
+(--require-pdftotext makes its absence a failure). Its result is printed to the build log only; served files never depend on whether
+the tool is installed, so builds with and without it are byte-identical.
 """
 import argparse, csv, hashlib, html, io, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 from decimal import Decimal, ROUND_HALF_EVEN, ROUND_HALF_UP, getcontext
@@ -63,6 +66,7 @@ PIN = {  # path relative to --inputs : sha256
     'fuel-programme/sources/ecb/ECB-eurofxref-hist.zip': 'f3d4cb0e2429ccabcb48dcc4adf53bba1c9fbd113d8904debdf268660e8399bd',
     'fuel-programme/sources/worldbank/WB-CMO-Historical-Data-Monthly.xlsx': 'd7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14',
 }
+EXTRACT_SCRIPT = 'rand-explorer/code/extract_lexemes_slice1.py'  # pinned in rand_slice1_extraction_pins.json
 EXTRACTED = {  # pinned extraction files (made by rand-explorer/code/extract_lexemes_slice1.py; filled in by --pin-extractions)
     'rand-explorer/extracted/dmpr-pdf-2011-2025-lexemes.csv': None,
     'rand-explorer/extracted/cpi-b1-lexemes.csv': None,
@@ -346,7 +350,7 @@ def ecb(zb):
     for m, xs in by.items():
         xs.sort()
         mean = sum(v for _, v in xs) / len(xs)
-        out[m] = {'mean': str(mean.quantize(Decimal('0.00000001'), rounding=ROUND_HALF_EVEN)),
+        out[m] = {'first_date': xs[0][0], 'mean': str(mean.quantize(Decimal('0.00000001'), rounding=ROUND_HALF_EVEN)),
                   'mean6': str(mean.quantize(Decimal('0.000001'), rounding=ROUND_HALF_EVEN)),
                   'last': str(xs[-1][1].quantize(Decimal('0.00000001'), rounding=ROUND_HALF_EVEN)),
                   'last_date': xs[-1][0], 'days': len(xs), 'missing': sorted(missing.get(m, []))}
@@ -464,6 +468,18 @@ def flags_list():
 
 
 # ---------------------------------------------------------------- assemble
+def pet_locator(src, k, label, eff):
+    if src == 'cef-2025-12':
+        return 'p. 2, Gauteng price structure, row "Retail Price", column "%s"' % ('Petrol 93 ULP & LRP' if '93' in label else 'Petrol 95 ULP')
+    if src == 'dmpr-zip-2026-12':
+        return 'DOCX table, row %s, column "%s"' % (MNAME[int(k[5:]) - 1], label.split(' / ')[-1])
+    if src.startswith('dmpr-pdf'):
+        return 'page 1, row %s, column "%s"' % (MNAME[int(k[5:]) - 1], label)
+    if src == 'dmpr-html-1999':
+        return 'table row dated %s, column "REEF 93" (leaded)' % eff
+    return 'table row %s%s, column "%s"' % (mlabel(k), (' (effective %s)' % eff) if eff else '', label)
+
+
 def load_inputs(root):
     files = {}
     for p, h in PIN.items():
@@ -480,15 +496,25 @@ def load_inputs(root):
         need(sha(b) == pins[p], 'hash mismatch ' + p)
         EXTRACTED[p] = pins[p]
         files[p] = b
+    fp = os.path.join(root, EXTRACT_SCRIPT)
+    need(os.path.isfile(fp), 'missing extraction script ' + EXTRACT_SCRIPT)
+    need(sha(open(fp, 'rb').read()) == pins[EXTRACT_SCRIPT], 'hash mismatch ' + EXTRACT_SCRIPT)
     return files
 
 
+REQUIRE_PDFTOTEXT = False
+RD_POLICY = ('The three pinned extraction files and the extraction script are hash-checked on every build. Re-deriving the extraction '
+             'files from the PDFs with pdftotext is an optional check; when it runs it must match byte for byte, and its outcome is recorded '
+             'in the build log, not in these files. The independent check of 537 petrol cells and 562 CPI values is in the research record.')
+
+
 def rederive_pdf(root, files):
-    """If pdftotext exists, re-run the pinned extraction into a temp dir and require identical CSVs."""
+    """If pdftotext exists, re-run the pinned (hash-checked) extraction script in a temp dir and require identical CSVs.
+    Returns a log line only; nothing served depends on it."""
     if not shutil.which('pdftotext'):
-        return 'skipped (pdftotext not available); pinned extraction hashes verified'
-    script = os.path.join(root, 'rand-explorer/code/extract_lexemes_slice1.py')
-    need(os.path.isfile(script), 'extraction script missing')
+        need(not REQUIRE_PDFTOTEXT, 'pdftotext required (--require-pdftotext) but not found on PATH')
+        return 'PDF re-derivation: NOT RUN (pdftotext not on PATH); pinned extraction and script hashes verified'
+    script = os.path.join(root, EXTRACT_SCRIPT)
     tmp = tempfile.mkdtemp(prefix='rand-x-')
     try:
         os.makedirs(os.path.join(tmp, 'rand-explorer'), exist_ok=True)
@@ -501,7 +527,9 @@ def rederive_pdf(root, files):
             need(open(os.path.join(tmp, p), 'rb').read() == files[p], 'pdftotext re-derivation differs: ' + p)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    return 'pdftotext re-derivation identical (3 files)'
+    v = subprocess.run(['pdftotext', '-v'], capture_output=True, text=True)
+    ver = (v.stderr or v.stdout).strip().splitlines()[0] if (v.stderr or v.stdout).strip() else 'unknown version'
+    return 'PDF re-derivation: RAN, identical (3 files) with %s' % ver
 
 
 def assemble(root):
@@ -555,12 +583,13 @@ def assemble(root):
                 rec[g] = {'published': c, 'lexeme': lex if lex != c else None, 'source': src, 'printed_label': label,
                           'product': ('leaded-93' if 'leaded' in label and 'unleaded' not in label else '93-ulp-lrp-shared') if g == 'p93' else '95-ulp',
                           'effective_from': eff, 'release_date': '2025-11-28' if src == 'cef-2025-12' else None,
-                          'status': 'complete'}
+                          'locator': pet_locator(src, k, label, eff), 'status': 'complete'}
             else:
                 rec[g] = {'published': None, 'status': 'out-of-coverage'}
         if k in cpi:
             lex, c = cpi[k]
             rec['cpi'] = {'published': c, 'lexeme': lex, 'source': 'statssa-cpihistory',
+                          'locator': 'page 1, Table B1, row %s, column %s' % (k[:4], MNAME[int(k[5:]) - 1]),
                           'geography': 'primary-urban' if k <= '2008-12' else 'all-urban', 'status': 'complete'}
         else:
             rec['cpi'] = {'published': None, 'status': 'not-yet-published'}
@@ -568,12 +597,14 @@ def assemble(root):
             f = fx[k]
             st_ = 'incomplete' if k == CUTOFF['ecb'][:7] else 'complete'
             rec['usdzar'] = {'mean': f['mean'], 'last': f['last'], 'last_date': f['last_date'], 'days': f['days'],
-                             'missing_dates': f['missing'], 'source': 'ecb-hist', 'status': st_}
+                             'missing_dates': f['missing'], 'source': 'ecb-hist', 'status': st_,
+                             'locator': 'eurofxref-hist.csv, the %d rows dated %s to %s with both USD and ZAR' % (f['days'], f['first_date'], f['last_date'])}
         else:
             rec['usdzar'] = {'mean': None, 'status': 'out-of-coverage'}
         if k in gold:
             lex, c = gold[k]
-            rec['gold'] = {'usd': c, 'source': 'wb-cmo-2026-12', 'segment': 'spot-average-daily' if k >= '2025-06' else 'london-pm-fixing-average', 'status': 'complete'}
+            rec['gold'] = {'usd': c, 'source': 'wb-cmo-2026-12', 'segment': 'spot-average-daily' if k >= '2025-06' else 'london-pm-fixing-average',
+                           'locator': 'sheet "Monthly Prices", row %sM%s, column BR ("Gold", "($/troy oz)")' % (k[:4], k[5:]), 'status': 'complete'}
         else:
             rec['gold'] = {'usd': None, 'status': 'not-yet-published'}
         series.append(rec)
@@ -622,6 +653,18 @@ def gold_zar(rec):
     return float(rec['gold']['usd']) * float(rec['usdzar']['mean'])
 
 
+def deps_flags(flags, inputs, spans):
+    """Dependency rule (spec 02 s7), shared with explorer.js: a figure carries every flag on each (series, month) input it uses,
+    plus every definition break or product transition of a series strictly after a and at or before b for each (series, a, b) span."""
+    out = []
+    for f in flags:
+        hit = (f['series'], f['month']) in inputs or any(f['kind'] in ('definition-break', 'product-transition') and f['series'] == sr and a < f['month'] <= b
+                                                         for sr, a, b in spans)
+        if hit:
+            out.append(f)
+    return out
+
+
 def max_drawdown(vals):
     """vals: list of (month, value). Spec 02 / addendum 01.2 D1."""
     best, pk = None, 0
@@ -640,7 +683,7 @@ def max_drawdown(vals):
 
 
 # ---------------------------------------------------------------- page writing
-CSSV = '202612081'
+CSSV = '202612082'
 STARTS = None
 def page(title, promise, body, current=True, desc='', depth=2):
     return _page(title, promise, body, current, desc, '../' * depth)
@@ -702,56 +745,79 @@ def build_pages(series, flags, sources_l, rd):
             corr = [f for f in fl if f['kind'] == 'confirmed-correction']
             expl = ' '.join(f['note'] for f in fl)
             rows.append(['<th scope="row">%s</th>' % e(r['month']), '<td class="n">%s</td>' % e(o['published']), '<td>%s</td>' % e(o.get('lexeme') or ''),
-                         '<td class="n">%s</td>' % e(corr[0]['corrected'] if corr else ''), '<td class="n"><b>%s</b></td>' % e('%.2f' % u),
-                         '<td>%s</td>' % e(o['printed_label']), '<td>%s<br><span class="dim">%s</span></td>' % (src_link(o['source'], sources), e(sources[o['source']]['locator'])),
+                         '<td class="n">%s</td>' % e(corr[0]['corrected'] if corr else 'none (used = published)'), '<td class="n"><b>%s</b></td>' % e('%.2f' % u),
+                         '<td>%s</td>' % e(o['printed_label']), '<td>%s<br><span class="dim">%s</span></td>' % (src_link(o['source'], sources), e(o['locator'])),
                          '<td>%s</td>' % e(o.get('effective_from') or ''), '<td>%s%s</td>' % (e(flagtxt(r['month'], g)), ('<br><span class="dim">%s</span>' % e(expl)) if expl else '')])
-            crow.append([r['month'], o['published'], o.get('lexeme') or '', corr[0]['corrected'] if corr else '', '%.2f' % u, unit, o['printed_label'], o['product'],
-                         o['source'], sources[o['source']]['locator'], o.get('effective_from') or '', o.get('release_date') or '', flagtxt(r['month'], g), o['status']])
+            crow.append([r['month'], o['published'], o.get('lexeme') or '', corr[0]['corrected'] if corr else 'none (used = published)', '%.2f' % u, unit, o['printed_label'], o['product'],
+                         o['source'], o['locator'], o.get('effective_from') or '', o.get('release_date') or '', flagtxt(r['month'], g), o['status']])
         tables[g] = (title, tbl(title + ' (' + unit + ')', [('Month', 0), ('Published', 1), ('Printed as', 0), ('Correction', 1), ('Used', 1), ('Printed column', 0), ('Source', 0), ('Effective from', 0), ('Flags', 0)], rows, 'wide'))
         csvs[g] = (['month', 'published', 'printed_lexeme', 'correction', 'used', 'unit', 'printed_column_label', 'harmonised_product', 'source_id', 'source_locator', 'effective_from', 'release_date', 'flags', 'status'], crow)
-    # --- CPI
+    NOCORR = 'none (used = published)'
+
+    def srccell(sid, loc):
+        return '%s<br><span class="dim">%s</span>' % (src_link(sid, sources), e(loc))
+
+    def flagcell(fs):
+        return (e('; '.join('%s %s' % (f['id'], f['kind']) for f in fs)) + ''.join('<br><span class="dim">%s</span>' % e(f['note']) for f in fs)) if fs else ''
+
+    def flagcsv(fs):
+        return '; '.join('%s %s' % (f['id'], f['kind']) for f in fs)
+    # --- CPI (inputs of the YoY figure: B1(t-12) and B1(t); breaks inside (t-12, t])
     rows, crow = [], []
     for r in series:
-        o = r['cpi']
+        o, m = r['cpi'], r['month']
         if o['status'] != 'complete':
-            rows.append(['<th scope="row">%s</th>' % e(r['month']), '<td class="n">—</td>', '<td></td>', '<td></td>', '<td class="n"></td>', '<td>%s</td>' % e(o['status'])])
-            crow.append([r['month'], '', '', '', '', '', o['status']])
+            rows.append(['<th scope="row">%s</th>' % e(m)] + ['<td></td>'] * 8 + ['<td>%s</td>' % e(o['status'])])
+            crow.append([m, '', '', '', '', 'index (Dec 2024 = 100)', '', '', '', 'statssa-cpihistory', '', '', o['status']])
             continue
-        prev = S.get('%d-%s' % (int(r['month'][:4]) - 1, r['month'][5:]))
-        yoy = (float(o['published']) / float(prev['cpi']['published']) - 1) * 100 if prev and prev['cpi'].get('published') else None
-        rows.append(['<th scope="row">%s</th>' % e(r['month']), '<td class="n">%s</td>' % e(o['published']), '<td>%s</td>' % e(o['lexeme']), '<td>%s</td>' % e(o['geography']),
-                     '<td class="n">%s</td>' % e(pct(yoy) if yoy is not None else '—'), '<td>%s %s</td>' % (e(o['status']), e(flagtxt(r['month'], 'cpi')))])
-        crow.append([r['month'], o['published'], o['lexeme'], o['geography'], '' if yoy is None else fmt(yoy, 1), 'statssa-cpihistory', o['status'] + ((' ' + flagtxt(r['month'], 'cpi')) if flagtxt(r['month'], 'cpi') else '')])
-    tables['cpi'] = ('CPI headline index (Stats SA Table B1, Dec 2024 = 100)', tbl('CPI headline index, Dec 2024 = 100. Year-on-year: our calculation from B1; official rates are Stats SA Table B2 (rounding differences possible).',
-                     [('Month', 0), ('Index', 1), ('Printed as', 0), ('Geography', 0), ('Year on year', 1), ('Status / flags', 0)], rows))
-    csvs['cpi'] = (['month', 'index_dec2024_100', 'printed_lexeme', 'geography', 'yoy_pct_our_calculation', 'source_id', 'status_flags'], crow)
-    # --- USD/ZAR
+        pm = '%d-%s' % (int(m[:4]) - 1, m[5:])
+        prev = S.get(pm)
+        has = prev is not None and prev['cpi'].get('published') is not None
+        yoy = (float(o['published']) / float(prev['cpi']['published']) - 1) * 100 if has else None
+        fs = deps_flags(flags, [('cpi', m)] + ([('cpi', pm)] if has else []), [('cpi', pm, m)] if has else [])
+        rows.append(['<th scope="row">%s</th>' % e(m), '<td class="n">%s</td>' % e(o['published']), '<td>%s</td>' % e(o['lexeme']), '<td>%s</td>' % e(NOCORR),
+                     '<td class="n"><b>%s</b></td>' % e(o['published']), '<td>%s</td>' % e(o['geography']),
+                     '<td class="n">%s</td>' % e(pct(yoy) if yoy is not None else '—'), '<td>%s</td>' % srccell('statssa-cpihistory', o['locator']),
+                     '<td>%s</td>' % flagcell(fs), '<td>%s</td>' % e(o['status'])])
+        crow.append([m, o['published'], o['lexeme'], NOCORR, o['published'], 'index (Dec 2024 = 100)', o['geography'], '' if yoy is None else fmt(yoy, 1),
+                     ('B1 %s and %s' % (pm, m)) if has else '', 'statssa-cpihistory', o['locator'], flagcsv(fs), o['status']])
+    tables['cpi'] = ('CPI headline index (Stats SA Table B1, Dec 2024 = 100)', tbl('CPI headline index, Dec 2024 = 100. Year-on-year: our calculation from B1 (it carries the flags of both months it uses and of any break between them); official rates are Stats SA Table B2 (rounding differences possible).',
+                     [('Month', 0), ('Published', 1), ('Printed as', 0), ('Correction', 0), ('Used', 1), ('Geography', 0), ('Year on year', 1), ('Source', 0), ('Flags', 0), ('Status', 0)], rows, 'wide'))
+    csvs['cpi'] = (['month', 'published', 'printed_lexeme', 'correction', 'used', 'unit', 'geography', 'yoy_pct_our_calculation', 'yoy_inputs', 'source_id', 'source_locator', 'flags', 'status'], crow)
+    # --- USD/ZAR (our calculation from published daily rates)
     rows, crow = [], []
     for r in series:
-        o = r['usdzar']
+        o, m = r['usdzar'], r['month']
         if o['status'] == 'out-of-coverage':
             continue
-        rows.append(['<th scope="row">%s</th>' % e(r['month']), '<td class="n">%s</td>' % e(o['mean']), '<td class="n">%s</td>' % e(o['last']), '<td>%s</td>' % e(o['last_date']),
-                     '<td class="n">%s</td>' % e(o['days']), '<td>%s</td>' % e(', '.join(o['missing_dates']) or '—'), '<td>%s %s</td>' % (e(o['status']), e(flagtxt(r['month'], 'usdzar')))])
-        crow.append([r['month'], o['mean'], o['last'], o['last_date'], o['days'], ' '.join(o['missing_dates']), 'ecb-hist', o['status']])
-    tables['usdzar'] = ('Rand per US dollar (from ECB reference rates)', tbl('ZAR per USD: monthly mean of daily cross rates (our calculation from ECB statistics), 8 decimals', [('Month', 0), ('Mean', 1), ('Last fixing', 1), ('Last date', 0), ('Days', 1), ('Dates with a rate missing', 0), ('Status', 0)], rows))
-    csvs['usdzar'] = (['month', 'zar_per_usd_mean_8dp', 'zar_per_usd_last', 'last_date', 'paired_days', 'missing_rate_dates', 'source_id', 'status'], crow)
-    # --- gold
+        fs = deps_flags(flags, [('usdzar', m)], [])
+        rows.append(['<th scope="row">%s</th>' % e(m), '<td class="n"><b>%s</b></td>' % e(o['mean']), '<td class="n">%s</td>' % e(o['last']), '<td>%s</td>' % e(o['last_date']),
+                     '<td class="n">%s</td>' % e(o['days']), '<td>%s</td>' % e(', '.join(o['missing_dates']) or '—'), '<td>%s</td>' % e('none'),
+                     '<td>%s</td>' % srccell('ecb-hist', o['locator']), '<td>%s</td>' % flagcell(fs), '<td>%s</td>' % e(o['status'])])
+        crow.append([m, o['mean'], o['last'], o['last_date'], o['days'], ' '.join(o['missing_dates']), 'none', o['mean'], 'ZAR per USD',
+                     'our calculation from published ECB daily reference rates', 'ecb-hist', o['locator'], flagcsv(fs), o['status']])
+    tables['usdzar'] = ('Rand per US dollar (from ECB reference rates)', tbl('ZAR per USD: monthly mean of daily cross rates (our calculation from published ECB daily rates; this mean is the value used), 8 decimals', [('Month', 0), ('Mean (used)', 1), ('Last fixing', 1), ('Last date', 0), ('Days', 1), ('Dates with a rate missing', 0), ('Correction', 0), ('Source', 0), ('Flags', 0), ('Status', 0)], rows, 'wide'))
+    csvs['usdzar'] = (['month', 'zar_per_usd_mean_8dp', 'zar_per_usd_last', 'last_date', 'paired_days', 'missing_rate_dates', 'correction', 'used', 'unit', 'evidence', 'source_id', 'source_locator', 'flags', 'status'], crow)
+    # --- gold (USD published; rand proxy = our calculation from gold(t) and usdzar(t))
     rows, crow = [], []
     for r in series:
-        o = r['gold']
+        o, m = r['gold'], r['month']
         if o['status'] != 'complete':
             continue
-        gz = gold_zar(r)
-        gz2 = ''
-        if gz is not None:
-            gz2 = str((Decimal(o['usd']) * Decimal(r['usdzar']['mean'])).quantize(Decimal('0.01'), rounding=ROUND_HALF_EVEN))
-        st_ = r['usdzar']['status'] if r['usdzar'].get('mean') else 'no FX'
-        rows.append(['<th scope="row">%s</th>' % e(r['month']), '<td class="n">%s</td>' % e(o['usd']), '<td>%s</td>' % e(o['segment']), '<td class="n">%s</td>' % e(gz2 or '—'),
-                     '<td>%s</td>' % e(('FX ' + st_) if gz is not None and st_ != 'complete' else ('no FX for this month' if gz is None else '')), '<td>%s</td>' % e(flagtxt(r['month'], 'gold'))])
-        crow.append([r['month'], o['usd'], o['segment'], gz2, 'usd x usdzar.mean (unrounded) rounded half-even to 0.01; charts use the unrounded product', 'wb-cmo-2026-12 + ecb-hist', flagtxt(r['month'], 'gold'), o['status']])
-    tables['gold'] = ('Gold: World Bank monthly average (USD/oz) and rand proxy', tbl('Gold, USD per troy ounce (World Bank) and our rand proxy (approximation: product of monthly means)', [('Month', 0), ('USD/oz', 1), ('Definition segment', 0), ('Rand/oz (proxy)', 1), ('Note', 0), ('Flags', 0)], rows))
-    csvs['gold'] = (['month', 'gold_usd_per_troy_oz', 'segment', 'gold_zar_proxy_2dp_export', 'calculation_basis', 'source_ids', 'flags', 'status'], crow)
+        fx_ = r['usdzar']
+        has = fx_.get('mean') is not None
+        gz2 = str((Decimal(o['usd']) * Decimal(fx_['mean'])).quantize(Decimal('0.01'), rounding=ROUND_HALF_EVEN)) if has else ''
+        fs = deps_flags(flags, [('gold', m)] + ([('usdzar', m)] if has else []), [])
+        note = '' if has and fx_['status'] == 'complete' else ('FX month %s' % fx_['status'] if has else 'no FX for this month: no rand proxy')
+        rows.append(['<th scope="row">%s</th>' % e(m), '<td class="n">%s</td>' % e(o['usd']), '<td>%s</td>' % e(NOCORR), '<td class="n"><b>%s</b></td>' % e(o['usd']),
+                     '<td>%s</td>' % e(o['segment']), '<td>%s</td>' % srccell('wb-cmo-2026-12', o['locator']),
+                     '<td class="n">%s</td>' % e(fx_['mean'] if has else '—'), '<td>%s</td>' % (srccell('ecb-hist', fx_['locator']) if has else ''),
+                     '<td class="n">%s</td>' % e(gz2 or '—'), '<td>%s</td>' % flagcell(fs), '<td>%s</td>' % e((o['status'] + ('; ' + note if note else '')))])
+        crow.append([m, o['usd'], NOCORR, o['usd'], 'USD per troy ounce', o['segment'], 'wb-cmo-2026-12', o['locator'], fx_['mean'] if has else '',
+                     'ecb-hist' if has else '', fx_['locator'] if has else '', gz2, 'ZAR per troy ounce (proxy)',
+                     'gold_usd x usdzar.mean (unrounded) rounded half-even to 0.01; charts and statistics use the unrounded product', flagcsv(fs), o['status'] + ('; ' + note if note else '')])
+    tables['gold'] = ('Gold: World Bank monthly average (USD/oz) and rand proxy', tbl('Gold, USD per troy ounce (World Bank, published) and our rand proxy (approximation: USD price × monthly mean ZAR per USD; it carries the flags of both inputs)', [('Month', 0), ('Published USD/oz', 1), ('Correction', 0), ('Used USD/oz', 1), ('Definition segment', 0), ('Gold source', 0), ('ZAR/USD used', 1), ('FX source', 0), ('Rand/oz (proxy, 2 dp)', 1), ('Flags', 0), ('Status', 0)], rows, 'wide'))
+    csvs['gold'] = (['month', 'gold_usd_published', 'correction', 'gold_usd_used', 'gold_unit', 'segment', 'gold_source_id', 'gold_source_locator', 'zar_per_usd_used', 'fx_source_id', 'fx_source_locator', 'gold_zar_proxy_2dp_export', 'proxy_unit', 'calculation_basis', 'flags', 'status'], crow)
 
     for k, (title, t) in tables.items():
         intro = {'p93': 'The department publishes one regulated Gauteng (inland) price for 93 octane. Before May 2000 the column is leaded 93; from May 2000 unleaded 93; from 2011 the tables print it under "Leaded Replacement Petrol, Inland 93", the price shared by 93 ULP and LRP (see the explorer page for the basis). "Used" equals "Published" except where a dated official statement confirms a correction.',
@@ -831,14 +897,14 @@ def build(root):
                        e(s['locator']), e(s['sha256']), ('<a href="%s">terms</a>' % e(s['terms_url'])) if s['terms_url'] else '', e(s['feeds'])) for s in sources_l)
     meta = {'vintage': VINTAGE, 'cutoff': CUTOFF, 'common_window': list(COMMON), 'p95_start': P95_START, 'base_default': BASE_DEFAULT,
             'calculation_basis': 'All transforms use published (or confirmed-corrected) petrol c/l, CPI B1 and gold USD as published, and usdzar.mean (8 dp, half-even) as the FX input, in IEEE double; rounding only at display (half away from zero). The 2-decimal rand gold proxy in tables/CSV is export-only.',
-            'pdf_rederivation': rd, 'inputs': PIN, 'extractions': {k: v for k, v in EXTRACTED.items()},
+            'pdf_rederivation_policy': RD_POLICY, 'extraction_script': {EXTRACT_SCRIPT: json.load(open(os.path.join(HERE, 'rand_slice1_extraction_pins.json')))[EXTRACT_SCRIPT]}, 'inputs': PIN, 'extractions': {k: v for k, v in EXTRACTED.items()},
             'builder_sha256': sha(open(os.path.abspath(__file__), 'rb').read()), 'explorer_src_sha256': sha(explorer), 'css_src_sha256': sha(css),
             'attribution': {s['id']: s['attribution'] for s in sources_l if s['attribution']}}
     summary = static_summary(series, flags)
     idx = open(os.path.join(HERE, 'rand_index.src.html'), encoding='utf-8').read()
     idx = idx.replace('{{VINTAGE}}', VINTAGE).replace('{{SUMMARY}}', summary).replace('{{STARTS}}', e(STARTS)).replace('{{FLAGS}}', flags_tbl)
     prov = open(os.path.join(HERE, 'rand_provenance.src.html'), encoding='utf-8').read()
-    prov = prov.replace('{{VINTAGE}}', VINTAGE).replace('{{SOURCES}}', srows).replace('{{FLAGS}}', flags_tbl).replace('{{RD}}', e(rd))
+    prov = prov.replace('{{VINTAGE}}', VINTAGE).replace('{{SOURCES}}', srows).replace('{{FLAGS}}', flags_tbl).replace('{{RD}}', e(RD_POLICY))
     files = {'index.html': idx, 'provenance.html': prov, 'explorer.js': explorer, 'rand.css': css}
     files.update(out)
     files.update(data)
@@ -849,7 +915,7 @@ def build(root):
         man[k] = {'bytes': len(b), 'sha256': sha(b)}
     meta['files'] = man
     files['data/meta.json'] = J(meta).encode('utf-8')
-    return files
+    return files, rd
 
 
 def write_tree(files, d):
@@ -867,12 +933,16 @@ def main():
     g.add_argument('--write', action='store_true')
     g.add_argument('--check', action='store_true')
     g.add_argument('--out')
+    a.add_argument('--require-pdftotext', action='store_true', help='fail if pdftotext is not available for the optional re-derivation')
     o = a.parse_args()
+    global REQUIRE_PDFTOTEXT
+    REQUIRE_PDFTOTEXT = o.require_pdftotext
     try:
-        files = build(os.path.abspath(o.inputs))
+        files, rd = build(os.path.abspath(o.inputs))
     except Fail as x:
         print('BUILD FAILED (nothing written): %s' % x)
         return 2
+    print(rd)
     target = os.path.join(REPO, 'rand')
     if o.out:
         need_new = not os.path.exists(o.out)

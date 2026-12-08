@@ -1,338 +1,338 @@
 # The Economics of Things, rand explorer, vintage RAND-2026-12-08-A. Values as published; "used" applies confirmed corrections from flags.json.
 month,published,printed_lexeme,correction,used,unit,printed_column_label,harmonised_product,source_id,source_locator,effective_from,release_date,flags,status
-1999-01,230.00,,,230.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-01-06,,,complete
-1999-02,229.00,,,229.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-02-03,,,complete
-1999-03,231.00,,,231.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-03-03,,,complete
-1999-04,238.00,,,238.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-04-07,,,complete
-1999-05,256.00,,,256.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-05-05,,,complete
-1999-06,268.00,,,268.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-06-02,,,complete
-1999-07,268.00,,,268.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-07-07,,,complete
-1999-08,269.00,,,269.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-08-04,,,complete
-1999-09,282.00,,,282.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-09-01,,,complete
-1999-10,290.00,,,290.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-10-06,,,complete
-1999-11,291.00,,,291.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-11-03,,,complete
-1999-12,290.00,,,290.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table rows by effective date; column ""REEF 93"" (leaded)",1999-12-01,,,complete
-2000-01,292.00,,,292.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-01-01,,,complete
-2000-02,286.00,,,286.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-02-02,,,complete
-2000-03,295.00,,,295.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-03-01,,,complete
-2000-04,322.00,,,322.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-04-05,,,complete
-2000-05,323.00,323,,323.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-05-03,,F1 product-transition,complete
-2000-06,331.00,331,,331.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-06-07,,,complete
-2000-07,351.00,351,,351.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-07-05,,,complete
-2000-08,360.00,360,,360.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-08-02,,,complete
-2000-09,366.00,366,,366.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-09-06,,,complete
-2000-10,372.00,372,,372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-10-04,,,complete
-2000-11,374.00,374,,374.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-11-01,,,complete
-2000-12,372.00,372,,372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2000-12-06,,,complete
-2001-01,362.00,,,362.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-01-03,,,complete
-2001-02,349.00,,,349.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-02-07,,,complete
-2001-03,359.00,,,359.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-03-07,,,complete
-2001-04,377.00,,,377.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-04-01,,,complete
-2001-05,387.00,,,387.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-05-02,,,complete
-2001-06,401.00,,,401.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-06-06,,,complete
-2001-07,396.00,,,396.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-07-04,,,complete
-2001-08,370.00,,,370.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-08-01,,,complete
-2001-09,363.00,,,363.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-09-05,,,complete
-2001-10,375.00,,,375.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-10-03,,,complete
-2001-11,379.00,,,379.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",2001-11-07,,,complete
-2001-12,358.00,,,358.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-01,366.00,,,366.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-02,372.00,,,372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-03,378.00,,,378.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-04,403.00,,,403.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-05,432.00,,,432.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-06,419.00,,,419.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-07,400.00,,,400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-08,400.00,,,400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-09,409.00,,,409.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-10,421.00,,,421.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-11,425.00,,,425.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2002-12,409.00,,,409.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-01,392.00,,,392.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-02,392.00,,,392.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-03,422.00,,,422.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-04,426.00,,,426.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-05,388.00,,,388.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-06,361.00,,,361.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-07,382.00,,,382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-08,400.00,,,400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-09,406.00,,,406.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-10,384.00,,,384.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-11,382.00,,,382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2003-12,382.00,,,382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-01,378.00,378,,378.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-02,408.00,408,,408.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-03,417.00,417,,417.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-04,439.00,439,,439.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-05,441.00,441,,441.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-06,471.00,471,,471.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-07,454.00,454,,454.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-08,431.00,431,,431.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-09,454.00,454,,454.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-10,468.00,468,,468.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-11,485.00,485,,485.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2004-12,466.00,466,,466.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-01,422.00,,,422.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-02,420.00,,,420.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-03,462.00,,,462.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-04,502.00,,,502.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-05,522.00,,,522.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-06,506.00,,,506.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-07,535.00,,,535.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-08,562.00,,,562.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-09,591.00,,,591.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-10,603.00,,,603.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-11,572.00,,,572.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2005-12,542.00,,,542.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"rows by month; columns ""Reef 93"" leaded and ""Reef 93"" unleaded",,,,complete
-2006-01,536.00,,,536.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-02,550.00,,,550.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-03,539.00,,,539.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-04,561.00,,,561.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-05,600.00,,,600.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-06,636.00,,,636.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-07,661.00,,,661.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-08,692.00,,,692.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-09,656.00,,,656.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-10,606.00,,,606.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-11,585.00,,,585.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2006-12,578.00,,,578.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-01,584.00,,,584.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-02,561.00,,,561.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-03,585.00,,,585.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-04,654.00,,,654.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-05,688.00,,,688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-06,711.00,,,711.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-07,703.00,,,703.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-08,688.00,,,688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-09,678.00,,,678.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-10,687.00,,,687.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-11,690.00,,,690.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2007-12,733.00,,,733.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-01,733.00,733.0,,733.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-02,750.00,750.0,,750.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-03,811.00,,,811.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-04,878.00,,,878.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-05,933.00,,,933.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-06,983.00,,,983.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-07,1050.00,,,1050.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-08,1020.00,,,1020.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-09,951.00,,,951.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-10,924.00,,,924.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-11,879.00,,,879.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2008-12,718.00,,,718.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-01,582.00,,,582.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-02,643.00,,,643.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-03,688.00,,,688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-04,724.00,,,724.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-05,721.00,,,721.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-06,736.00,,,736.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-07,773.00,,,773.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-08,752.00,,,752.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-09,788.00,,,788.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-10,749.00,,,749.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-11,749.00,,,749.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2009-12,776.00,,,776.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-01,767.00,,,767.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-02,785.00,,,785.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-03,791.00,,,791.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-04,840.00,,,840.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-05,854.00,,,854.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-06,827.00,,,827.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-07,812.00,,,812.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-08,802.00,,,802.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-09,792.00,,,792.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-10,796.00,,,796.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-11,816.00,,,816.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2010-12,829.00,,,829.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"rows by month; columns ""Inland 93"" (LRP), ""Coast 95"", ""Inland 95"", ""Inland 93"" (unleaded)",,,,complete
-2011-01,858.00,,,858.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-02,884.00,,,884.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-03,927.00,,,927.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-04,980.00,,,980.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-05,1009.00,,,1009.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-06,1007.00,,,1007.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-07,974.00,,,974.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-08,991.00,,,991.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-09,1000.00,"1,000.00",,1000.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-10,1037.00,,,1037.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-11,1060.00,,,1060.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2011-12,1049.00,,,1049.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-01,1043.00,,,1043.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-02,1077.00,,,1077.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-03,1105.00,,,1105.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-04,1177.00,,,1177.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-05,1205.00,,,1205.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-06,1150.00,,,1150.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-07,1061.00,,,1061.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-08,1083.00,,,1083.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-09,1176.00,,,1176.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-10,1197.00,,,1197.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-11,1187.00,,,1187.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2012-12,1178.00,,,1178.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-01,1165.00,,,1165.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-02,1206.00,,,1206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-03,1287.00,,,1287.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-04,1297.00,,,1297.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-05,1124.00,,1224.00,1224.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,F4 confirmed-correction,complete
-2013-06,1216.00,,,1216.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-07,1300.00,,,1300.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-08,1332.00,,,1332.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-09,1327.00,,,1327.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-10,1308.00,,,1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-11,1280.00,,,1280.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2013-12,1297.00,,,1297.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-01,1336.00,,,1336.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-02,1375.00,,,1375.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-03,1411.00,,,1411.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-04,1416.00,,,1416.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-05,1401.00,,,1401.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-06,1379.00,,,1379.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-07,1408.00,,,1408.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-08,1408.00,,,1408.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-09,1341.00,,,1341.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-10,1343.00,,,1343.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-11,1298.00,,,1298.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2014-12,1229.00,,,1229.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-01,1102.00,,,1102.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-02,1009.00,,,1009.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-03,1105.00,,,1105.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-04,1261.00,,,1261.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-05,1261.00,,,1261.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-06,1308.00,,,1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-07,1352.00,,,1352.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-08,1301.00,,,1301.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-09,1232.00,,,1232.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-10,1230.00,,,1230.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-11,1208.00,,,1208.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2015-12,1209.00,,,1209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-01,1209.00,,,1209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-02,1215.00,,,1215.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-03,1146.00,,,1146.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-04,1232.00,,,1232.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-05,1244.00,,,1244.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-06,1296.00,,,1296.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-07,1307.00,,,1307.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-08,1208.00,,,1208.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-09,1190.00,,,1190.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-10,1234.00,,,1234.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-11,1279.00,,,1279.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2016-12,1259.00,,,1259.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-01,1309.00,,,1309.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-02,1338.00,,,1338.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-03,1330.00,,,1330.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-04,1308.00,,,1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-05,1357.00,,,1357.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-06,1332.00,,,1332.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-07,1263.00,,,1263.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-08,1282.00,,,1282.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-09,1349.00,,,1349.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-10,1374.00,,,1374.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-11,1378.00,,,1378.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2017-12,1449.00,,,1449.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-01,1420.00,,,1420.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-02,1390.00,,,1390.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-03,1354.00,,,1354.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-04,1423.00,,,1423.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-05,1472.00,,,1472.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-06,1554.00,,,1554.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-07,1580.00,,,1580.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-08,1581.00,,,1581.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-09,1586.00,,,1586.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-10,1685.00,,,1685.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-11,1685.00,,,1685.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2018-12,1501.00,,,1501.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-01,1379.00,,,1379.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-02,1386.00,,,1386.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-03,1460.00,,,1460.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-04,1594.00,,,1594.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-05,1648.00,,,1648.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-06,1657.00,,,1657.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-07,1561.00,,,1561.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-08,1572.00,,,1572.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-09,1583.00,,,1583.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-10,1579.00,,,1579.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-11,1566.00,,,1566.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2019-12,1588.00,,,1588.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-01,1584.00,,,1584.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-02,1571.00,,,1571.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-03,1552.00,,,1552.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-04,1376.00,,,1376.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-05,1202.00,,,1202.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-06,1320.00,,,1320.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-07,1483.00,,,1483.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-08,1488.00,,,1488.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-09,1489.00,,,1489.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-10,1466.00,,,1466.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-11,1439.00,,,1439.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2020-12,1426.00,,,1426.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-01,1469.00,,,1469.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-02,1550.00,,,1550.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-03,1615.00,,,1615.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-04,1710.00,,,1710.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-05,1701.00,,,1701.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-06,1691.00,,,1691.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-07,1720.00,,,1720.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-08,1811.00,,,1811.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-09,1815.00,,,1815.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-10,1811.00,,,1811.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-11,1932.00,,,1932.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2021-12,2007.00,,,2007.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-01,1936.00,,,1936.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-02,1989.00,,,1989.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-03,2135.00,,,2135.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-04,2163.00,,,2163.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-05,2151.00,,,2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-06,2394.00,,,2394.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-07,2631.00,,,2631.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-08,2499.00,,,2499.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-09,2295.00,"2295,00",,2295.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-10,2206.00,,,2206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-11,2257.00,,,2257.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2022-12,2316.00,,,2316.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-01,2110.00,,,2110.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-02,2138.00,,,2138.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-03,2265.00,,,2265.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-04,2264.00,,,2264.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-05,2301.00,,,2301.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-06,2230.00,,,2230.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-07,2206.00,,,2206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-08,2243.00,,,2243.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-09,2414.00,,,2414.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-10,2522.00,,,2522.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-11,2344.00,,,2344.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2023-12,2279.00,,,2279.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-01,2217.00,,,2217.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-02,2292.00,,,2292.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-03,2413.00,,,2413.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-04,2478.00,,,2478.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-05,2515.00,,,2515.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-06,2391.00,,,2391.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-07,2286.00,,,2286.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-08,2271.00,,,2271.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-09,2179.00,,,2179.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-10,2073.00,,,2073.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-11,2098.00,,,2098.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2024-12,2115.00,,,2115.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-01,2134.00,,,2134.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-02,2216.00,,,2216.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-03,2209.00,,,2209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-04,2151.00,,,2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-05,2129.00,,,2129.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-06,2124.00,,,2124.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-07,2179.00,,,2179.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-08,2151.00,,,2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-09,2147.00,,,2147.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-10,2148.00,,,2148.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-11,2097.00,,,2097.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, month rows; columns 1-3: ""Leaded Replacement Petrol, Inland 93"" / ""Coast 95"" / ""Inland 95""",,,,complete
-2025-12,2126.00,"2,126.00",,2126.00,c/l,Petrol 93 ULP & LRP (Gauteng),93-ulp-lrp-shared,cef-2025-12,"p. 2, Gauteng price structure, ""Retail Price"": ""Petrol 95 ULP"" 2,141.00 and ""Petrol 93 ULP & LRP"" 2,126.00",2025-12-03,2025-11-28,,complete
-2026-01,2064.00,,,2064.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-02,1999.00,,,1999.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-03,2019.00,,,2019.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-04,2325.00,,,2325.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-05,2652.00,,,2652.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-06,2795.00,,,2795.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-07,2594.00,,,2594.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-08,2542.00,,,2542.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-09,2676.00,,,2676.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-10,2988.00,,,2988.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-11,2987.00,,,2987.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
-2026-12,2635.00,,,2635.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"member ""History of Fuel Prices December 2026.docx"" (SHA-256 e166cf4908a53b1eec5049a50bf1c500c2d9dacfad511943fae6af49edb8a32a); columns ""Leaded Replacement Petrol / Inland93"", ""Inland95""",,,,complete
+1999-01,230.00,,none (used = published),230.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-01-06, column ""REEF 93"" (leaded)",1999-01-06,,,complete
+1999-02,229.00,,none (used = published),229.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-02-03, column ""REEF 93"" (leaded)",1999-02-03,,,complete
+1999-03,231.00,,none (used = published),231.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-03-03, column ""REEF 93"" (leaded)",1999-03-03,,,complete
+1999-04,238.00,,none (used = published),238.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-04-07, column ""REEF 93"" (leaded)",1999-04-07,,,complete
+1999-05,256.00,,none (used = published),256.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-05-05, column ""REEF 93"" (leaded)",1999-05-05,,,complete
+1999-06,268.00,,none (used = published),268.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-06-02, column ""REEF 93"" (leaded)",1999-06-02,,,complete
+1999-07,268.00,,none (used = published),268.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-07-07, column ""REEF 93"" (leaded)",1999-07-07,,,complete
+1999-08,269.00,,none (used = published),269.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-08-04, column ""REEF 93"" (leaded)",1999-08-04,,,complete
+1999-09,282.00,,none (used = published),282.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-09-01, column ""REEF 93"" (leaded)",1999-09-01,,,complete
+1999-10,290.00,,none (used = published),290.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-10-06, column ""REEF 93"" (leaded)",1999-10-06,,,complete
+1999-11,291.00,,none (used = published),291.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-11-03, column ""REEF 93"" (leaded)",1999-11-03,,,complete
+1999-12,290.00,,none (used = published),290.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-1999,"table row dated 1999-12-01, column ""REEF 93"" (leaded)",1999-12-01,,,complete
+2000-01,292.00,,none (used = published),292.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"table row Jan 2000 (effective 2000-01-01), column ""Reef 93 (leaded)""",2000-01-01,,,complete
+2000-02,286.00,,none (used = published),286.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"table row Feb 2000 (effective 2000-02-02), column ""Reef 93 (leaded)""",2000-02-02,,,complete
+2000-03,295.00,,none (used = published),295.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"table row Mar 2000 (effective 2000-03-01), column ""Reef 93 (leaded)""",2000-03-01,,,complete
+2000-04,322.00,,none (used = published),322.00,c/l,Reef 93 (leaded),leaded-93,dmpr-html-2000,"table row Apr 2000 (effective 2000-04-05), column ""Reef 93 (leaded)""",2000-04-05,,,complete
+2000-05,323.00,323,none (used = published),323.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row May 2000 (effective 2000-05-03), column ""Reef 93 (unleaded)""",2000-05-03,,F1 product-transition,complete
+2000-06,331.00,331,none (used = published),331.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Jun 2000 (effective 2000-06-07), column ""Reef 93 (unleaded)""",2000-06-07,,,complete
+2000-07,351.00,351,none (used = published),351.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Jul 2000 (effective 2000-07-05), column ""Reef 93 (unleaded)""",2000-07-05,,,complete
+2000-08,360.00,360,none (used = published),360.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Aug 2000 (effective 2000-08-02), column ""Reef 93 (unleaded)""",2000-08-02,,,complete
+2000-09,366.00,366,none (used = published),366.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Sep 2000 (effective 2000-09-06), column ""Reef 93 (unleaded)""",2000-09-06,,,complete
+2000-10,372.00,372,none (used = published),372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Oct 2000 (effective 2000-10-04), column ""Reef 93 (unleaded)""",2000-10-04,,,complete
+2000-11,374.00,374,none (used = published),374.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Nov 2000 (effective 2000-11-01), column ""Reef 93 (unleaded)""",2000-11-01,,,complete
+2000-12,372.00,372,none (used = published),372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2000,"table row Dec 2000 (effective 2000-12-06), column ""Reef 93 (unleaded)""",2000-12-06,,,complete
+2001-01,362.00,,none (used = published),362.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Jan 2001 (effective 2001-01-03), column ""Reef 93 (unleaded)""",2001-01-03,,,complete
+2001-02,349.00,,none (used = published),349.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Feb 2001 (effective 2001-02-07), column ""Reef 93 (unleaded)""",2001-02-07,,,complete
+2001-03,359.00,,none (used = published),359.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Mar 2001 (effective 2001-03-07), column ""Reef 93 (unleaded)""",2001-03-07,,,complete
+2001-04,377.00,,none (used = published),377.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Apr 2001 (effective 2001-04-01), column ""Reef 93 (unleaded)""",2001-04-01,,,complete
+2001-05,387.00,,none (used = published),387.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row May 2001 (effective 2001-05-02), column ""Reef 93 (unleaded)""",2001-05-02,,,complete
+2001-06,401.00,,none (used = published),401.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Jun 2001 (effective 2001-06-06), column ""Reef 93 (unleaded)""",2001-06-06,,,complete
+2001-07,396.00,,none (used = published),396.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Jul 2001 (effective 2001-07-04), column ""Reef 93 (unleaded)""",2001-07-04,,,complete
+2001-08,370.00,,none (used = published),370.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Aug 2001 (effective 2001-08-01), column ""Reef 93 (unleaded)""",2001-08-01,,,complete
+2001-09,363.00,,none (used = published),363.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Sep 2001 (effective 2001-09-05), column ""Reef 93 (unleaded)""",2001-09-05,,,complete
+2001-10,375.00,,none (used = published),375.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Oct 2001 (effective 2001-10-03), column ""Reef 93 (unleaded)""",2001-10-03,,,complete
+2001-11,379.00,,none (used = published),379.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Nov 2001 (effective 2001-11-07), column ""Reef 93 (unleaded)""",2001-11-07,,,complete
+2001-12,358.00,,none (used = published),358.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2001,"table row Dec 2001, column ""Reef 93 (unleaded)""",,,,complete
+2002-01,366.00,,none (used = published),366.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Jan 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-02,372.00,,none (used = published),372.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Feb 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-03,378.00,,none (used = published),378.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Mar 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-04,403.00,,none (used = published),403.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Apr 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-05,432.00,,none (used = published),432.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row May 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-06,419.00,,none (used = published),419.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Jun 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-07,400.00,,none (used = published),400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Jul 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-08,400.00,,none (used = published),400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Aug 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-09,409.00,,none (used = published),409.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Sep 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-10,421.00,,none (used = published),421.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Oct 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-11,425.00,,none (used = published),425.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Nov 2002, column ""Reef 93 (unleaded)""",,,,complete
+2002-12,409.00,,none (used = published),409.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2002,"table row Dec 2002, column ""Reef 93 (unleaded)""",,,,complete
+2003-01,392.00,,none (used = published),392.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Jan 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-02,392.00,,none (used = published),392.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Feb 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-03,422.00,,none (used = published),422.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Mar 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-04,426.00,,none (used = published),426.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Apr 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-05,388.00,,none (used = published),388.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row May 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-06,361.00,,none (used = published),361.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Jun 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-07,382.00,,none (used = published),382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Jul 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-08,400.00,,none (used = published),400.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Aug 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-09,406.00,,none (used = published),406.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Sep 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-10,384.00,,none (used = published),384.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Oct 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-11,382.00,,none (used = published),382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Nov 2003, column ""Reef 93 (unleaded)""",,,,complete
+2003-12,382.00,,none (used = published),382.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2003,"table row Dec 2003, column ""Reef 93 (unleaded)""",,,,complete
+2004-01,378.00,378,none (used = published),378.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Jan 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-02,408.00,408,none (used = published),408.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Feb 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-03,417.00,417,none (used = published),417.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Mar 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-04,439.00,439,none (used = published),439.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Apr 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-05,441.00,441,none (used = published),441.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row May 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-06,471.00,471,none (used = published),471.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Jun 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-07,454.00,454,none (used = published),454.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Jul 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-08,431.00,431,none (used = published),431.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Aug 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-09,454.00,454,none (used = published),454.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Sep 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-10,468.00,468,none (used = published),468.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Oct 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-11,485.00,485,none (used = published),485.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Nov 2004, column ""Reef 93 (unleaded)""",,,,complete
+2004-12,466.00,466,none (used = published),466.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2004,"table row Dec 2004, column ""Reef 93 (unleaded)""",,,,complete
+2005-01,422.00,,none (used = published),422.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Jan 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-02,420.00,,none (used = published),420.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Feb 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-03,462.00,,none (used = published),462.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Mar 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-04,502.00,,none (used = published),502.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Apr 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-05,522.00,,none (used = published),522.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row May 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-06,506.00,,none (used = published),506.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Jun 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-07,535.00,,none (used = published),535.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Jul 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-08,562.00,,none (used = published),562.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Aug 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-09,591.00,,none (used = published),591.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Sep 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-10,603.00,,none (used = published),603.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Oct 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-11,572.00,,none (used = published),572.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Nov 2005, column ""Reef 93 (unleaded)""",,,,complete
+2005-12,542.00,,none (used = published),542.00,c/l,Reef 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2005,"table row Dec 2005, column ""Reef 93 (unleaded)""",,,,complete
+2006-01,536.00,,none (used = published),536.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Jan 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-02,550.00,,none (used = published),550.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Feb 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-03,539.00,,none (used = published),539.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Mar 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-04,561.00,,none (used = published),561.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Apr 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-05,600.00,,none (used = published),600.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row May 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-06,636.00,,none (used = published),636.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Jun 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-07,661.00,,none (used = published),661.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Jul 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-08,692.00,,none (used = published),692.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Aug 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-09,656.00,,none (used = published),656.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Sep 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-10,606.00,,none (used = published),606.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Oct 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-11,585.00,,none (used = published),585.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Nov 2006, column ""Inland 93 (unleaded)""",,,,complete
+2006-12,578.00,,none (used = published),578.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2006,"table row Dec 2006, column ""Inland 93 (unleaded)""",,,,complete
+2007-01,584.00,,none (used = published),584.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Jan 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-02,561.00,,none (used = published),561.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Feb 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-03,585.00,,none (used = published),585.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Mar 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-04,654.00,,none (used = published),654.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Apr 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-05,688.00,,none (used = published),688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row May 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-06,711.00,,none (used = published),711.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Jun 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-07,703.00,,none (used = published),703.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Jul 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-08,688.00,,none (used = published),688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Aug 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-09,678.00,,none (used = published),678.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Sep 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-10,687.00,,none (used = published),687.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Oct 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-11,690.00,,none (used = published),690.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Nov 2007, column ""Inland 93 (unleaded)""",,,,complete
+2007-12,733.00,,none (used = published),733.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2007,"table row Dec 2007, column ""Inland 93 (unleaded)""",,,,complete
+2008-01,733.00,733.0,none (used = published),733.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Jan 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-02,750.00,750.0,none (used = published),750.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Feb 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-03,811.00,,none (used = published),811.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Mar 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-04,878.00,,none (used = published),878.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Apr 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-05,933.00,,none (used = published),933.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row May 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-06,983.00,,none (used = published),983.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Jun 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-07,1050.00,,none (used = published),1050.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Jul 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-08,1020.00,,none (used = published),1020.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Aug 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-09,951.00,,none (used = published),951.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Sep 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-10,924.00,,none (used = published),924.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Oct 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-11,879.00,,none (used = published),879.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Nov 2008, column ""Inland 93 (unleaded)""",,,,complete
+2008-12,718.00,,none (used = published),718.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2008,"table row Dec 2008, column ""Inland 93 (unleaded)""",,,,complete
+2009-01,582.00,,none (used = published),582.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Jan 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-02,643.00,,none (used = published),643.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Feb 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-03,688.00,,none (used = published),688.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Mar 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-04,724.00,,none (used = published),724.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Apr 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-05,721.00,,none (used = published),721.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row May 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-06,736.00,,none (used = published),736.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Jun 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-07,773.00,,none (used = published),773.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Jul 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-08,752.00,,none (used = published),752.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Aug 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-09,788.00,,none (used = published),788.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Sep 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-10,749.00,,none (used = published),749.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Oct 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-11,749.00,,none (used = published),749.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Nov 2009, column ""Inland 93 (unleaded)""",,,,complete
+2009-12,776.00,,none (used = published),776.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2009,"table row Dec 2009, column ""Inland 93 (unleaded)""",,,,complete
+2010-01,767.00,,none (used = published),767.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Jan 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-02,785.00,,none (used = published),785.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Feb 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-03,791.00,,none (used = published),791.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Mar 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-04,840.00,,none (used = published),840.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Apr 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-05,854.00,,none (used = published),854.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row May 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-06,827.00,,none (used = published),827.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Jun 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-07,812.00,,none (used = published),812.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Jul 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-08,802.00,,none (used = published),802.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Aug 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-09,792.00,,none (used = published),792.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Sep 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-10,796.00,,none (used = published),796.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Oct 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-11,816.00,,none (used = published),816.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Nov 2010, column ""Inland 93 (unleaded)""",,,,complete
+2010-12,829.00,,none (used = published),829.00,c/l,Inland 93 (unleaded),93-ulp-lrp-shared,dmpr-html-2010,"table row Dec 2010, column ""Inland 93 (unleaded)""",,,,complete
+2011-01,858.00,,none (used = published),858.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-02,884.00,,none (used = published),884.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-03,927.00,,none (used = published),927.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-04,980.00,,none (used = published),980.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-05,1009.00,,none (used = published),1009.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-06,1007.00,,none (used = published),1007.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-07,974.00,,none (used = published),974.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-08,991.00,,none (used = published),991.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-09,1000.00,"1,000.00",none (used = published),1000.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-10,1037.00,,none (used = published),1037.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-11,1060.00,,none (used = published),1060.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2011-12,1049.00,,none (used = published),1049.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2011,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-01,1043.00,,none (used = published),1043.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-02,1077.00,,none (used = published),1077.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-03,1105.00,,none (used = published),1105.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-04,1177.00,,none (used = published),1177.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-05,1205.00,,none (used = published),1205.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-06,1150.00,,none (used = published),1150.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-07,1061.00,,none (used = published),1061.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-08,1083.00,,none (used = published),1083.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-09,1176.00,,none (used = published),1176.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-10,1197.00,,none (used = published),1197.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-11,1187.00,,none (used = published),1187.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2012-12,1178.00,,none (used = published),1178.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2012,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-01,1165.00,,none (used = published),1165.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-02,1206.00,,none (used = published),1206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-03,1287.00,,none (used = published),1287.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-04,1297.00,,none (used = published),1297.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-05,1124.00,,1224.00,1224.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,F4 confirmed-correction,complete
+2013-06,1216.00,,none (used = published),1216.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-07,1300.00,,none (used = published),1300.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-08,1332.00,,none (used = published),1332.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-09,1327.00,,none (used = published),1327.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-10,1308.00,,none (used = published),1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-11,1280.00,,none (used = published),1280.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2013-12,1297.00,,none (used = published),1297.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2013,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-01,1336.00,,none (used = published),1336.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-02,1375.00,,none (used = published),1375.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-03,1411.00,,none (used = published),1411.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-04,1416.00,,none (used = published),1416.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-05,1401.00,,none (used = published),1401.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-06,1379.00,,none (used = published),1379.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-07,1408.00,,none (used = published),1408.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-08,1408.00,,none (used = published),1408.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-09,1341.00,,none (used = published),1341.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-10,1343.00,,none (used = published),1343.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-11,1298.00,,none (used = published),1298.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2014-12,1229.00,,none (used = published),1229.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2014,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-01,1102.00,,none (used = published),1102.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-02,1009.00,,none (used = published),1009.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-03,1105.00,,none (used = published),1105.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-04,1261.00,,none (used = published),1261.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-05,1261.00,,none (used = published),1261.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-06,1308.00,,none (used = published),1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-07,1352.00,,none (used = published),1352.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-08,1301.00,,none (used = published),1301.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-09,1232.00,,none (used = published),1232.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-10,1230.00,,none (used = published),1230.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-11,1208.00,,none (used = published),1208.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2015-12,1209.00,,none (used = published),1209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2015,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-01,1209.00,,none (used = published),1209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-02,1215.00,,none (used = published),1215.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-03,1146.00,,none (used = published),1146.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-04,1232.00,,none (used = published),1232.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-05,1244.00,,none (used = published),1244.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-06,1296.00,,none (used = published),1296.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-07,1307.00,,none (used = published),1307.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-08,1208.00,,none (used = published),1208.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-09,1190.00,,none (used = published),1190.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-10,1234.00,,none (used = published),1234.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-11,1279.00,,none (used = published),1279.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2016-12,1259.00,,none (used = published),1259.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2016,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-01,1309.00,,none (used = published),1309.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-02,1338.00,,none (used = published),1338.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-03,1330.00,,none (used = published),1330.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-04,1308.00,,none (used = published),1308.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-05,1357.00,,none (used = published),1357.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-06,1332.00,,none (used = published),1332.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-07,1263.00,,none (used = published),1263.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-08,1282.00,,none (used = published),1282.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-09,1349.00,,none (used = published),1349.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-10,1374.00,,none (used = published),1374.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-11,1378.00,,none (used = published),1378.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2017-12,1449.00,,none (used = published),1449.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2017,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-01,1420.00,,none (used = published),1420.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-02,1390.00,,none (used = published),1390.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-03,1354.00,,none (used = published),1354.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-04,1423.00,,none (used = published),1423.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-05,1472.00,,none (used = published),1472.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-06,1554.00,,none (used = published),1554.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-07,1580.00,,none (used = published),1580.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-08,1581.00,,none (used = published),1581.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-09,1586.00,,none (used = published),1586.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-10,1685.00,,none (used = published),1685.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-11,1685.00,,none (used = published),1685.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2018-12,1501.00,,none (used = published),1501.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2018,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-01,1379.00,,none (used = published),1379.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-02,1386.00,,none (used = published),1386.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-03,1460.00,,none (used = published),1460.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-04,1594.00,,none (used = published),1594.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-05,1648.00,,none (used = published),1648.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-06,1657.00,,none (used = published),1657.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-07,1561.00,,none (used = published),1561.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-08,1572.00,,none (used = published),1572.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-09,1583.00,,none (used = published),1583.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-10,1579.00,,none (used = published),1579.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-11,1566.00,,none (used = published),1566.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2019-12,1588.00,,none (used = published),1588.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2019,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-01,1584.00,,none (used = published),1584.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-02,1571.00,,none (used = published),1571.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-03,1552.00,,none (used = published),1552.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-04,1376.00,,none (used = published),1376.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-05,1202.00,,none (used = published),1202.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-06,1320.00,,none (used = published),1320.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-07,1483.00,,none (used = published),1483.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-08,1488.00,,none (used = published),1488.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-09,1489.00,,none (used = published),1489.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-10,1466.00,,none (used = published),1466.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-11,1439.00,,none (used = published),1439.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2020-12,1426.00,,none (used = published),1426.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2020,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-01,1469.00,,none (used = published),1469.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-02,1550.00,,none (used = published),1550.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-03,1615.00,,none (used = published),1615.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-04,1710.00,,none (used = published),1710.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-05,1701.00,,none (used = published),1701.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-06,1691.00,,none (used = published),1691.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-07,1720.00,,none (used = published),1720.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-08,1811.00,,none (used = published),1811.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-09,1815.00,,none (used = published),1815.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-10,1811.00,,none (used = published),1811.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-11,1932.00,,none (used = published),1932.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2021-12,2007.00,,none (used = published),2007.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2021,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-01,1936.00,,none (used = published),1936.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-02,1989.00,,none (used = published),1989.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-03,2135.00,,none (used = published),2135.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-04,2163.00,,none (used = published),2163.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-05,2151.00,,none (used = published),2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-06,2394.00,,none (used = published),2394.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-07,2631.00,,none (used = published),2631.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-08,2499.00,,none (used = published),2499.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-09,2295.00,"2295,00",none (used = published),2295.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-10,2206.00,,none (used = published),2206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-11,2257.00,,none (used = published),2257.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2022-12,2316.00,,none (used = published),2316.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2022,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-01,2110.00,,none (used = published),2110.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-02,2138.00,,none (used = published),2138.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-03,2265.00,,none (used = published),2265.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-04,2264.00,,none (used = published),2264.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-05,2301.00,,none (used = published),2301.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-06,2230.00,,none (used = published),2230.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-07,2206.00,,none (used = published),2206.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-08,2243.00,,none (used = published),2243.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-09,2414.00,,none (used = published),2414.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-10,2522.00,,none (used = published),2522.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-11,2344.00,,none (used = published),2344.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2023-12,2279.00,,none (used = published),2279.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2023,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-01,2217.00,,none (used = published),2217.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-02,2292.00,,none (used = published),2292.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-03,2413.00,,none (used = published),2413.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-04,2478.00,,none (used = published),2478.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-05,2515.00,,none (used = published),2515.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-06,2391.00,,none (used = published),2391.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-07,2286.00,,none (used = published),2286.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-08,2271.00,,none (used = published),2271.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-09,2179.00,,none (used = published),2179.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-10,2073.00,,none (used = published),2073.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-11,2098.00,,none (used = published),2098.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2024-12,2115.00,,none (used = published),2115.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2024,"page 1, row Dec, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-01,2134.00,,none (used = published),2134.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Jan, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-02,2216.00,,none (used = published),2216.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Feb, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-03,2209.00,,none (used = published),2209.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Mar, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-04,2151.00,,none (used = published),2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Apr, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-05,2129.00,,none (used = published),2129.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row May, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-06,2124.00,,none (used = published),2124.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Jun, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-07,2179.00,,none (used = published),2179.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Jul, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-08,2151.00,,none (used = published),2151.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Aug, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-09,2147.00,,none (used = published),2147.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Sep, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-10,2148.00,,none (used = published),2148.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Oct, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-11,2097.00,,none (used = published),2097.00,c/l,"Leaded Replacement Petrol, Inland 93",93-ulp-lrp-shared,dmpr-pdf-2025,"page 1, row Nov, column ""Leaded Replacement Petrol, Inland 93""",,,,complete
+2025-12,2126.00,"2,126.00",none (used = published),2126.00,c/l,Petrol 93 ULP & LRP (Gauteng),93-ulp-lrp-shared,cef-2025-12,"p. 2, Gauteng price structure, row ""Retail Price"", column ""Petrol 93 ULP & LRP""",2025-12-03,2025-11-28,,complete
+2026-01,2064.00,,none (used = published),2064.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Jan, column ""Inland93""",,,,complete
+2026-02,1999.00,,none (used = published),1999.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Feb, column ""Inland93""",,,,complete
+2026-03,2019.00,,none (used = published),2019.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Mar, column ""Inland93""",,,,complete
+2026-04,2325.00,,none (used = published),2325.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Apr, column ""Inland93""",,,,complete
+2026-05,2652.00,,none (used = published),2652.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row May, column ""Inland93""",,,,complete
+2026-06,2795.00,,none (used = published),2795.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Jun, column ""Inland93""",,,,complete
+2026-07,2594.00,,none (used = published),2594.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Jul, column ""Inland93""",,,,complete
+2026-08,2542.00,,none (used = published),2542.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Aug, column ""Inland93""",,,,complete
+2026-09,2676.00,,none (used = published),2676.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Sep, column ""Inland93""",,,,complete
+2026-10,2988.00,,none (used = published),2988.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Oct, column ""Inland93""",,,,complete
+2026-11,2987.00,,none (used = published),2987.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Nov, column ""Inland93""",,,,complete
+2026-12,2635.00,,none (used = published),2635.00,c/l,Leaded Replacement Petrol / Inland93,93-ulp-lrp-shared,dmpr-zip-2026-12,"DOCX table, row Dec, column ""Inland93""",,,,complete

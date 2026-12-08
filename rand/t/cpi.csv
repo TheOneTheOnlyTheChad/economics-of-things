@@ -1,350 +1,350 @@
 # The Economics of Things, rand explorer, vintage RAND-2026-12-08-A. Values as published; "used" applies confirmed corrections from flags.json.
-month,index_dec2024_100,printed_lexeme,geography,yoy_pct_our_calculation,source_id,status_flags
-1998-01,23.9,"23,9",primary-urban,,statssa-cpihistory,complete
-1998-02,23.9,"23,9",primary-urban,,statssa-cpihistory,complete
-1998-03,24.1,"24,1",primary-urban,,statssa-cpihistory,complete
-1998-04,24.3,"24,3",primary-urban,,statssa-cpihistory,complete
-1998-05,24.4,"24,4",primary-urban,,statssa-cpihistory,complete
-1998-06,24.5,"24,5",primary-urban,,statssa-cpihistory,complete
-1998-07,25.1,"25,1",primary-urban,,statssa-cpihistory,complete
-1998-08,25.3,"25,3",primary-urban,,statssa-cpihistory,complete
-1998-09,25.8,"25,8",primary-urban,,statssa-cpihistory,complete
-1998-10,25.8,"25,8",primary-urban,,statssa-cpihistory,complete
-1998-11,25.8,"25,8",primary-urban,,statssa-cpihistory,complete
-1998-12,25.8,"25,8",primary-urban,,statssa-cpihistory,complete
-1999-01,26.0,"26,0",primary-urban,8.8,statssa-cpihistory,complete
-1999-02,26.0,"26,0",primary-urban,8.8,statssa-cpihistory,complete
-1999-03,26.0,"26,0",primary-urban,7.9,statssa-cpihistory,complete
-1999-04,26.1,"26,1",primary-urban,7.4,statssa-cpihistory,complete
-1999-05,26.1,"26,1",primary-urban,7.0,statssa-cpihistory,complete
-1999-06,26.2,"26,2",primary-urban,6.9,statssa-cpihistory,complete
-1999-07,26.2,"26,2",primary-urban,4.4,statssa-cpihistory,complete
-1999-08,26.1,"26,1",primary-urban,3.2,statssa-cpihistory,complete
-1999-09,26.2,"26,2",primary-urban,1.6,statssa-cpihistory,complete
-1999-10,26.3,"26,3",primary-urban,1.9,statssa-cpihistory,complete
-1999-11,26.4,"26,4",primary-urban,2.3,statssa-cpihistory,complete
-1999-12,26.4,"26,4",primary-urban,2.3,statssa-cpihistory,complete
-2000-01,26.8,"26,8",primary-urban,3.1,statssa-cpihistory,complete
-2000-02,26.6,"26,6",primary-urban,2.3,statssa-cpihistory,complete
-2000-03,27.0,"27,0",primary-urban,3.8,statssa-cpihistory,complete
-2000-04,27.2,"27,2",primary-urban,4.2,statssa-cpihistory,complete
-2000-05,27.4,"27,4",primary-urban,5.0,statssa-cpihistory,complete
-2000-06,27.6,"27,6",primary-urban,5.3,statssa-cpihistory,complete
-2000-07,27.8,"27,8",primary-urban,6.1,statssa-cpihistory,complete
-2000-08,27.9,"27,9",primary-urban,6.9,statssa-cpihistory,complete
-2000-09,28.0,"28,0",primary-urban,6.9,statssa-cpihistory,complete
-2000-10,28.2,"28,2",primary-urban,7.2,statssa-cpihistory,complete
-2000-11,28.2,"28,2",primary-urban,6.8,statssa-cpihistory,complete
-2000-12,28.3,"28,3",primary-urban,7.2,statssa-cpihistory,complete
-2001-01,28.7,"28,7",primary-urban,7.1,statssa-cpihistory,complete
-2001-02,28.7,"28,7",primary-urban,7.9,statssa-cpihistory,complete
-2001-03,28.9,"28,9",primary-urban,7.0,statssa-cpihistory,complete
-2001-04,29.0,"29,0",primary-urban,6.6,statssa-cpihistory,complete
-2001-05,29.1,"29,1",primary-urban,6.2,statssa-cpihistory,complete
-2001-06,29.3,"29,3",primary-urban,6.2,statssa-cpihistory,complete
-2001-07,29.3,"29,3",primary-urban,5.4,statssa-cpihistory,complete
-2001-08,29.2,"29,2",primary-urban,4.7,statssa-cpihistory,complete
-2001-09,29.3,"29,3",primary-urban,4.6,statssa-cpihistory,complete
-2001-10,29.3,"29,3",primary-urban,3.9,statssa-cpihistory,complete
-2001-11,29.5,"29,5",primary-urban,4.6,statssa-cpihistory,complete
-2001-12,29.5,"29,5",primary-urban,4.2,statssa-cpihistory,complete
-2002-01,30.1,"30,1",primary-urban,4.9,statssa-cpihistory,complete
-2002-02,30.4,"30,4",primary-urban,5.9,statssa-cpihistory,complete
-2002-03,30.7,"30,7",primary-urban,6.2,statssa-cpihistory,complete
-2002-04,31.2,"31,2",primary-urban,7.6,statssa-cpihistory,complete
-2002-05,31.4,"31,4",primary-urban,7.9,statssa-cpihistory,complete
-2002-06,31.6,"31,6",primary-urban,7.8,statssa-cpihistory,complete
-2002-07,32.1,"32,1",primary-urban,9.6,statssa-cpihistory,complete
-2002-08,32.2,"32,2",primary-urban,10.3,statssa-cpihistory,complete
-2002-09,32.6,"32,6",primary-urban,11.3,statssa-cpihistory,complete
-2002-10,33.1,"33,1",primary-urban,13.0,statssa-cpihistory,complete
-2002-11,33.2,"33,2",primary-urban,12.5,statssa-cpihistory,complete
-2002-12,33.2,"33,2",primary-urban,12.5,statssa-cpihistory,complete
-2003-01,33.5,"33,5",primary-urban,11.3,statssa-cpihistory,complete
-2003-02,33.5,"33,5",primary-urban,10.2,statssa-cpihistory,complete
-2003-03,33.9,"33,9",primary-urban,10.4,statssa-cpihistory,complete
-2003-04,33.9,"33,9",primary-urban,8.7,statssa-cpihistory,complete
-2003-05,33.9,"33,9",primary-urban,8.0,statssa-cpihistory,complete
-2003-06,33.8,"33,8",primary-urban,7.0,statssa-cpihistory,complete
-2003-07,33.8,"33,8",primary-urban,5.3,statssa-cpihistory,complete
-2003-08,33.9,"33,9",primary-urban,5.3,statssa-cpihistory,complete
-2003-09,33.8,"33,8",primary-urban,3.7,statssa-cpihistory,complete
-2003-10,33.5,"33,5",primary-urban,1.2,statssa-cpihistory,complete
-2003-11,33.3,"33,3",primary-urban,0.3,statssa-cpihistory,complete
-2003-12,33.3,"33,3",primary-urban,0.3,statssa-cpihistory,complete
-2004-01,33.6,"33,6",primary-urban,0.3,statssa-cpihistory,complete
-2004-02,33.8,"33,8",primary-urban,0.9,statssa-cpihistory,complete
-2004-03,34.0,"34,0",primary-urban,0.3,statssa-cpihistory,complete
-2004-04,34.0,"34,0",primary-urban,0.3,statssa-cpihistory,complete
-2004-05,34.0,"34,0",primary-urban,0.3,statssa-cpihistory,complete
-2004-06,34.1,"34,1",primary-urban,0.9,statssa-cpihistory,complete
-2004-07,34.3,"34,3",primary-urban,1.5,statssa-cpihistory,complete
-2004-08,34.3,"34,3",primary-urban,1.2,statssa-cpihistory,complete
-2004-09,34.3,"34,3",primary-urban,1.5,statssa-cpihistory,complete
-2004-10,34.4,"34,4",primary-urban,2.7,statssa-cpihistory,complete
-2004-11,34.5,"34,5",primary-urban,3.6,statssa-cpihistory,complete
-2004-12,34.5,"34,5",primary-urban,3.6,statssa-cpihistory,complete
-2005-01,34.6,"34,6",primary-urban,3.0,statssa-cpihistory,complete
-2005-02,34.6,"34,6",primary-urban,2.4,statssa-cpihistory,complete
-2005-03,35.0,"35,0",primary-urban,2.9,statssa-cpihistory,complete
-2005-04,35.1,"35,1",primary-urban,3.2,statssa-cpihistory,complete
-2005-05,35.1,"35,1",primary-urban,3.2,statssa-cpihistory,complete
-2005-06,35.1,"35,1",primary-urban,2.9,statssa-cpihistory,complete
-2005-07,35.4,"35,4",primary-urban,3.2,statssa-cpihistory,complete
-2005-08,35.6,"35,6",primary-urban,3.8,statssa-cpihistory,complete
-2005-09,35.7,"35,7",primary-urban,4.1,statssa-cpihistory,complete
-2005-10,35.7,"35,7",primary-urban,3.8,statssa-cpihistory,complete
-2005-11,35.7,"35,7",primary-urban,3.5,statssa-cpihistory,complete
-2005-12,35.7,"35,7",primary-urban,3.5,statssa-cpihistory,complete
-2006-01,35.9,"35,9",primary-urban,3.8,statssa-cpihistory,complete
-2006-02,36.0,"36,0",primary-urban,4.0,statssa-cpihistory,complete
-2006-03,36.2,"36,2",primary-urban,3.4,statssa-cpihistory,complete
-2006-04,36.3,"36,3",primary-urban,3.4,statssa-cpihistory,complete
-2006-05,36.5,"36,5",primary-urban,4.0,statssa-cpihistory,complete
-2006-06,36.8,"36,8",primary-urban,4.8,statssa-cpihistory,complete
-2006-07,37.2,"37,2",primary-urban,5.1,statssa-cpihistory,complete
-2006-08,37.5,"37,5",primary-urban,5.3,statssa-cpihistory,complete
-2006-09,37.6,"37,6",primary-urban,5.3,statssa-cpihistory,complete
-2006-10,37.6,"37,6",primary-urban,5.3,statssa-cpihistory,complete
-2006-11,37.6,"37,6",primary-urban,5.3,statssa-cpihistory,complete
-2006-12,37.8,"37,8",primary-urban,5.9,statssa-cpihistory,complete
-2007-01,38.1,"38,1",primary-urban,6.1,statssa-cpihistory,complete
-2007-02,38.1,"38,1",primary-urban,5.8,statssa-cpihistory,complete
-2007-03,38.4,"38,4",primary-urban,6.1,statssa-cpihistory,complete
-2007-04,38.8,"38,8",primary-urban,6.9,statssa-cpihistory,complete
-2007-05,39.1,"39,1",primary-urban,7.1,statssa-cpihistory,complete
-2007-06,39.4,"39,4",primary-urban,7.1,statssa-cpihistory,complete
-2007-07,39.8,"39,8",primary-urban,7.0,statssa-cpihistory,complete
-2007-08,40.0,"40,0",primary-urban,6.7,statssa-cpihistory,complete
-2007-09,40.3,"40,3",primary-urban,7.2,statssa-cpihistory,complete
-2007-10,40.7,"40,7",primary-urban,8.2,statssa-cpihistory,complete
-2007-11,40.8,"40,8",primary-urban,8.5,statssa-cpihistory,complete
-2007-12,41.2,"41,2",primary-urban,9.0,statssa-cpihistory,complete
-2008-01,41.6,"41,6",primary-urban,9.2,statssa-cpihistory,complete
-2008-02,41.8,"41,8",primary-urban,9.7,statssa-cpihistory,complete
-2008-03,42.5,"42,5",primary-urban,10.7,statssa-cpihistory,complete
-2008-04,43.2,"43,2",primary-urban,11.3,statssa-cpihistory,complete
-2008-05,43.7,"43,7",primary-urban,11.8,statssa-cpihistory,complete
-2008-06,44.3,"44,3",primary-urban,12.4,statssa-cpihistory,complete
-2008-07,45.1,"45,1",primary-urban,13.3,statssa-cpihistory,complete
-2008-08,45.5,"45,5",primary-urban,13.7,statssa-cpihistory,complete
-2008-09,45.6,"45,6",primary-urban,13.2,statssa-cpihistory,complete
-2008-10,45.6,"45,6",primary-urban,12.0,statssa-cpihistory,complete
-2008-11,45.6,"45,6",primary-urban,11.8,statssa-cpihistory,complete
-2008-12,45.1,"45,1",primary-urban,9.5,statssa-cpihistory,complete
-2009-01,45.3,"45,3",all-urban,8.9,statssa-cpihistory,complete F2 definition-break
-2009-02,45.7,"45,7",all-urban,9.3,statssa-cpihistory,complete
-2009-03,46.3,"46,3",all-urban,8.9,statssa-cpihistory,complete
-2009-04,46.6,"46,6",all-urban,7.9,statssa-cpihistory,complete
-2009-05,46.8,"46,8",all-urban,7.1,statssa-cpihistory,complete
-2009-06,47.0,"47,0",all-urban,6.1,statssa-cpihistory,complete
-2009-07,47.5,"47,5",all-urban,5.3,statssa-cpihistory,complete
-2009-08,47.6,"47,6",all-urban,4.6,statssa-cpihistory,complete
-2009-09,47.8,"47,8",all-urban,4.8,statssa-cpihistory,complete
-2009-10,47.8,"47,8",all-urban,4.8,statssa-cpihistory,complete
-2009-11,47.8,"47,8",all-urban,4.8,statssa-cpihistory,complete
-2009-12,48.0,"48,0",all-urban,6.4,statssa-cpihistory,complete
-2010-01,48.1,"48,1",all-urban,6.2,statssa-cpihistory,complete
-2010-02,48.4,"48,4",all-urban,5.9,statssa-cpihistory,complete
-2010-03,48.8,"48,8",all-urban,5.4,statssa-cpihistory,complete
-2010-04,48.8,"48,8",all-urban,4.7,statssa-cpihistory,complete
-2010-05,48.9,"48,9",all-urban,4.5,statssa-cpihistory,complete
-2010-06,48.9,"48,9",all-urban,4.0,statssa-cpihistory,complete
-2010-07,49.3,"49,3",all-urban,3.8,statssa-cpihistory,complete
-2010-08,49.3,"49,3",all-urban,3.6,statssa-cpihistory,complete
-2010-09,49.4,"49,4",all-urban,3.3,statssa-cpihistory,complete
-2010-10,49.4,"49,4",all-urban,3.3,statssa-cpihistory,complete
-2010-11,49.5,"49,5",all-urban,3.6,statssa-cpihistory,complete
-2010-12,49.6,"49,6",all-urban,3.3,statssa-cpihistory,complete
-2011-01,49.9,"49,9",all-urban,3.7,statssa-cpihistory,complete
-2011-02,50.1,"50,1",all-urban,3.5,statssa-cpihistory,complete
-2011-03,50.7,"50,7",all-urban,3.9,statssa-cpihistory,complete
-2011-04,50.9,"50,9",all-urban,4.3,statssa-cpihistory,complete
-2011-05,51.2,"51,2",all-urban,4.7,statssa-cpihistory,complete
-2011-06,51.4,"51,4",all-urban,5.1,statssa-cpihistory,complete
-2011-07,51.9,"51,9",all-urban,5.3,statssa-cpihistory,complete
-2011-08,51.9,"51,9",all-urban,5.3,statssa-cpihistory,complete
-2011-09,52.2,"52,2",all-urban,5.7,statssa-cpihistory,complete
-2011-10,52.4,"52,4",all-urban,6.1,statssa-cpihistory,complete
-2011-11,52.5,"52,5",all-urban,6.1,statssa-cpihistory,complete
-2011-12,52.6,"52,6",all-urban,6.0,statssa-cpihistory,complete
-2012-01,53.0,"53,0",all-urban,6.2,statssa-cpihistory,complete
-2012-02,53.2,"53,2",all-urban,6.2,statssa-cpihistory,complete
-2012-03,53.8,"53,8",all-urban,6.1,statssa-cpihistory,complete
-2012-04,54.1,"54,1",all-urban,6.3,statssa-cpihistory,complete
-2012-05,54.1,"54,1",all-urban,5.7,statssa-cpihistory,complete
-2012-06,54.3,"54,3",all-urban,5.6,statssa-cpihistory,complete
-2012-07,54.3,"54,3",all-urban,4.6,statssa-cpihistory,complete
-2012-08,54.5,"54,5",all-urban,5.0,statssa-cpihistory,complete
-2012-09,55.0,"55,0",all-urban,5.4,statssa-cpihistory,complete
-2012-10,55.3,"55,3",all-urban,5.5,statssa-cpihistory,complete
-2012-11,55.5,"55,5",all-urban,5.7,statssa-cpihistory,complete
-2012-12,55.6,"55,6",all-urban,5.7,statssa-cpihistory,complete
-2013-01,55.8,"55,8",all-urban,5.3,statssa-cpihistory,complete
-2013-02,56.3,"56,3",all-urban,5.8,statssa-cpihistory,complete
-2013-03,57.0,"57,0",all-urban,5.9,statssa-cpihistory,complete
-2013-04,57.2,"57,2",all-urban,5.7,statssa-cpihistory,complete
-2013-05,57.0,"57,0",all-urban,5.4,statssa-cpihistory,complete
-2013-06,57.2,"57,2",all-urban,5.3,statssa-cpihistory,complete
-2013-07,57.8,"57,8",all-urban,6.4,statssa-cpihistory,complete
-2013-08,58.0,"58,0",all-urban,6.4,statssa-cpihistory,complete
-2013-09,58.3,"58,3",all-urban,6.0,statssa-cpihistory,complete
-2013-10,58.4,"58,4",all-urban,5.6,statssa-cpihistory,complete
-2013-11,58.5,"58,5",all-urban,5.4,statssa-cpihistory,complete
-2013-12,58.7,"58,7",all-urban,5.6,statssa-cpihistory,complete
-2014-01,59.0,"59,0",all-urban,5.7,statssa-cpihistory,complete
-2014-02,59.7,"59,7",all-urban,6.0,statssa-cpihistory,complete
-2014-03,60.5,"60,5",all-urban,6.1,statssa-cpihistory,complete
-2014-04,60.7,"60,7",all-urban,6.1,statssa-cpihistory,complete
-2014-05,60.8,"60,8",all-urban,6.7,statssa-cpihistory,complete
-2014-06,61.0,"61,0",all-urban,6.6,statssa-cpihistory,complete
-2014-07,61.5,"61,5",all-urban,6.4,statssa-cpihistory,complete
-2014-08,61.8,"61,8",all-urban,6.6,statssa-cpihistory,complete
-2014-09,61.8,"61,8",all-urban,6.0,statssa-cpihistory,complete
-2014-10,61.8,"61,8",all-urban,5.8,statssa-cpihistory,complete
-2014-11,61.8,"61,8",all-urban,5.6,statssa-cpihistory,complete
-2014-12,61.8,"61,8",all-urban,5.3,statssa-cpihistory,complete
-2015-01,61.6,"61,6",all-urban,4.4,statssa-cpihistory,complete
-2015-02,62.0,"62,0",all-urban,3.9,statssa-cpihistory,complete
-2015-03,62.9,"62,9",all-urban,4.0,statssa-cpihistory,complete
-2015-04,63.5,"63,5",all-urban,4.6,statssa-cpihistory,complete
-2015-05,63.7,"63,7",all-urban,4.8,statssa-cpihistory,complete
-2015-06,63.9,"63,9",all-urban,4.8,statssa-cpihistory,complete
-2015-07,64.6,"64,6",all-urban,5.0,statssa-cpihistory,complete
-2015-08,64.6,"64,6",all-urban,4.5,statssa-cpihistory,complete
-2015-09,64.6,"64,6",all-urban,4.5,statssa-cpihistory,complete
-2015-10,64.8,"64,8",all-urban,4.9,statssa-cpihistory,complete
-2015-11,64.8,"64,8",all-urban,4.9,statssa-cpihistory,complete
-2015-12,64.9,"64,9",all-urban,5.0,statssa-cpihistory,complete
-2016-01,65.5,"65,5",all-urban,6.3,statssa-cpihistory,complete
-2016-02,66.3,"66,3",all-urban,6.9,statssa-cpihistory,complete
-2016-03,66.8,"66,8",all-urban,6.2,statssa-cpihistory,complete
-2016-04,67.4,"67,4",all-urban,6.1,statssa-cpihistory,complete
-2016-05,67.5,"67,5",all-urban,6.0,statssa-cpihistory,complete
-2016-06,67.9,"67,9",all-urban,6.3,statssa-cpihistory,complete
-2016-07,68.5,"68,5",all-urban,6.0,statssa-cpihistory,complete
-2016-08,68.4,"68,4",all-urban,5.9,statssa-cpihistory,complete
-2016-09,68.5,"68,5",all-urban,6.0,statssa-cpihistory,complete
-2016-10,68.8,"68,8",all-urban,6.2,statssa-cpihistory,complete
-2016-11,69.1,"69,1",all-urban,6.6,statssa-cpihistory,complete
-2016-12,69.3,"69,3",all-urban,6.8,statssa-cpihistory,complete
-2017-01,69.8,"69,8",all-urban,6.6,statssa-cpihistory,complete
-2017-02,70.5,"70,5",all-urban,6.3,statssa-cpihistory,complete
-2017-03,71.0,"71,0",all-urban,6.3,statssa-cpihistory,complete
-2017-04,71.0,"71,0",all-urban,5.3,statssa-cpihistory,complete
-2017-05,71.2,"71,2",all-urban,5.5,statssa-cpihistory,complete
-2017-06,71.4,"71,4",all-urban,5.2,statssa-cpihistory,complete
-2017-07,71.6,"71,6",all-urban,4.5,statssa-cpihistory,complete
-2017-08,71.7,"71,7",all-urban,4.8,statssa-cpihistory,complete
-2017-09,72.0,"72,0",all-urban,5.1,statssa-cpihistory,complete
-2017-10,72.2,"72,2",all-urban,4.9,statssa-cpihistory,complete
-2017-11,72.3,"72,3",all-urban,4.6,statssa-cpihistory,complete
-2017-12,72.6,"72,6",all-urban,4.8,statssa-cpihistory,complete
-2018-01,72.8,"72,8",all-urban,4.3,statssa-cpihistory,complete
-2018-02,73.4,"73,4",all-urban,4.1,statssa-cpihistory,complete
-2018-03,73.6,"73,6",all-urban,3.7,statssa-cpihistory,complete
-2018-04,74.2,"74,2",all-urban,4.5,statssa-cpihistory,complete
-2018-05,74.3,"74,3",all-urban,4.4,statssa-cpihistory,complete
-2018-06,74.6,"74,6",all-urban,4.5,statssa-cpihistory,complete
-2018-07,75.3,"75,3",all-urban,5.2,statssa-cpihistory,complete
-2018-08,75.2,"75,2",all-urban,4.9,statssa-cpihistory,complete
-2018-09,75.5,"75,5",all-urban,4.9,statssa-cpihistory,complete
-2018-10,75.9,"75,9",all-urban,5.1,statssa-cpihistory,complete
-2018-11,76.0,"76,0",all-urban,5.1,statssa-cpihistory,complete
-2018-12,75.9,"75,9",all-urban,4.5,statssa-cpihistory,complete
-2019-01,75.7,"75,7",all-urban,4.0,statssa-cpihistory,complete
-2019-02,76.3,"76,3",all-urban,4.0,statssa-cpihistory,complete
-2019-03,77.0,"77,0",all-urban,4.6,statssa-cpihistory,complete
-2019-04,77.4,"77,4",all-urban,4.3,statssa-cpihistory,complete
-2019-05,77.7,"77,7",all-urban,4.6,statssa-cpihistory,complete
-2019-06,78.0,"78,0",all-urban,4.6,statssa-cpihistory,complete
-2019-07,78.2,"78,2",all-urban,3.9,statssa-cpihistory,complete
-2019-08,78.5,"78,5",all-urban,4.4,statssa-cpihistory,complete
-2019-09,78.6,"78,6",all-urban,4.1,statssa-cpihistory,complete
-2019-10,78.6,"78,6",all-urban,3.6,statssa-cpihistory,complete
-2019-11,78.7,"78,7",all-urban,3.6,statssa-cpihistory,complete
-2019-12,78.9,"78,9",all-urban,4.0,statssa-cpihistory,complete
-2020-01,79.2,"79,2",all-urban,4.6,statssa-cpihistory,complete
-2020-02,79.9,"79,9",all-urban,4.7,statssa-cpihistory,complete
-2020-03,80.2,"80,2",all-urban,4.2,statssa-cpihistory,complete
-2020-04,79.8,"79,8",all-urban,3.1,statssa-cpihistory,complete
-2020-05,79.2,"79,2",all-urban,1.9,statssa-cpihistory,complete
-2020-06,79.7,"79,7",all-urban,2.2,statssa-cpihistory,complete
-2020-07,80.7,"80,7",all-urban,3.2,statssa-cpihistory,complete
-2020-08,80.9,"80,9",all-urban,3.1,statssa-cpihistory,complete
-2020-09,81.0,"81,0",all-urban,3.1,statssa-cpihistory,complete
-2020-10,81.2,"81,2",all-urban,3.3,statssa-cpihistory,complete
-2020-11,81.2,"81,2",all-urban,3.2,statssa-cpihistory,complete
-2020-12,81.3,"81,3",all-urban,3.0,statssa-cpihistory,complete
-2021-01,81.7,"81,7",all-urban,3.2,statssa-cpihistory,complete
-2021-02,82.2,"82,2",all-urban,2.9,statssa-cpihistory,complete
-2021-03,82.8,"82,8",all-urban,3.2,statssa-cpihistory,complete
-2021-04,83.3,"83,3",all-urban,4.4,statssa-cpihistory,complete
-2021-05,83.4,"83,4",all-urban,5.3,statssa-cpihistory,complete
-2021-06,83.5,"83,5",all-urban,4.8,statssa-cpihistory,complete
-2021-07,84.5,"84,5",all-urban,4.7,statssa-cpihistory,complete
-2021-08,84.8,"84,8",all-urban,4.8,statssa-cpihistory,complete
-2021-09,85.0,"85,0",all-urban,4.9,statssa-cpihistory,complete
-2021-10,85.3,"85,3",all-urban,5.0,statssa-cpihistory,complete
-2021-11,85.6,"85,6",all-urban,5.4,statssa-cpihistory,complete
-2021-12,86.1,"86,1",all-urban,5.9,statssa-cpihistory,complete
-2022-01,86.3,"86,3",all-urban,5.6,statssa-cpihistory,complete
-2022-02,86.8,"86,8",all-urban,5.6,statssa-cpihistory,complete
-2022-03,87.7,"87,7",all-urban,5.9,statssa-cpihistory,complete
-2022-04,88.2,"88,2",all-urban,5.9,statssa-cpihistory,complete
-2022-05,88.8,"88,8",all-urban,6.5,statssa-cpihistory,complete
-2022-06,89.8,"89,8",all-urban,7.5,statssa-cpihistory,complete
-2022-07,91.1,"91,1",all-urban,7.8,statssa-cpihistory,complete
-2022-08,91.3,"91,3",all-urban,7.7,statssa-cpihistory,complete
-2022-09,91.4,"91,4",all-urban,7.5,statssa-cpihistory,complete
-2022-10,91.7,"91,7",all-urban,7.5,statssa-cpihistory,complete
-2022-11,92.0,"92,0",all-urban,7.5,statssa-cpihistory,complete
-2022-12,92.3,"92,3",all-urban,7.2,statssa-cpihistory,complete
-2023-01,92.2,"92,2",all-urban,6.8,statssa-cpihistory,complete
-2023-02,92.9,"92,9",all-urban,7.0,statssa-cpihistory,complete
-2023-03,93.9,"93,9",all-urban,7.1,statssa-cpihistory,complete
-2023-04,94.2,"94,2",all-urban,6.8,statssa-cpihistory,complete
-2023-05,94.4,"94,4",all-urban,6.3,statssa-cpihistory,complete
-2023-06,94.6,"94,6",all-urban,5.3,statssa-cpihistory,complete
-2023-07,95.4,"95,4",all-urban,4.7,statssa-cpihistory,complete
-2023-08,95.7,"95,7",all-urban,4.8,statssa-cpihistory,complete
-2023-09,96.3,"96,3",all-urban,5.4,statssa-cpihistory,complete
-2023-10,97.2,"97,2",all-urban,6.0,statssa-cpihistory,complete
-2023-11,97.1,"97,1",all-urban,5.5,statssa-cpihistory,complete
-2023-12,97.1,"97,1",all-urban,5.2,statssa-cpihistory,complete
-2024-01,97.2,"97,2",all-urban,5.4,statssa-cpihistory,complete
-2024-02,98.1,"98,1",all-urban,5.6,statssa-cpihistory,complete
-2024-03,98.9,"98,9",all-urban,5.3,statssa-cpihistory,complete
-2024-04,99.1,"99,1",all-urban,5.2,statssa-cpihistory,complete
-2024-05,99.3,"99,3",all-urban,5.2,statssa-cpihistory,complete
-2024-06,99.4,"99,4",all-urban,5.1,statssa-cpihistory,complete
-2024-07,99.8,"99,8",all-urban,4.6,statssa-cpihistory,complete
-2024-08,99.9,"99,9",all-urban,4.4,statssa-cpihistory,complete
-2024-09,100.0,"100,0",all-urban,3.8,statssa-cpihistory,complete
-2024-10,99.9,"99,9",all-urban,2.8,statssa-cpihistory,complete
-2024-11,99.9,"99,9",all-urban,2.9,statssa-cpihistory,complete
-2024-12,100.0,"100,0",all-urban,3.0,statssa-cpihistory,complete
-2025-01,100.3,"100,3",all-urban,3.2,statssa-cpihistory,complete
-2025-02,101.2,"101,2",all-urban,3.2,statssa-cpihistory,complete
-2025-03,101.6,"101,6",all-urban,2.7,statssa-cpihistory,complete
-2025-04,101.9,"101,9",all-urban,2.8,statssa-cpihistory,complete
-2025-05,102.1,"102,1",all-urban,2.8,statssa-cpihistory,complete
-2025-06,102.4,"102,4",all-urban,3.0,statssa-cpihistory,complete
-2025-07,103.3,"103,3",all-urban,3.5,statssa-cpihistory,complete
-2025-08,103.2,"103,2",all-urban,3.3,statssa-cpihistory,complete
-2025-09,103.4,"103,4",all-urban,3.4,statssa-cpihistory,complete
-2025-10,103.5,"103,5",all-urban,3.6,statssa-cpihistory,complete
-2025-11,103.4,"103,4",all-urban,3.5,statssa-cpihistory,complete
-2025-12,103.6,"103,6",all-urban,3.6,statssa-cpihistory,complete
-2026-01,103.8,"103,8",all-urban,3.5,statssa-cpihistory,complete
-2026-02,104.2,"104,2",all-urban,3.0,statssa-cpihistory,complete
-2026-03,104.8,"104,8",all-urban,3.1,statssa-cpihistory,complete
-2026-04,106.0,"106,0",all-urban,4.0,statssa-cpihistory,complete
-2026-05,106.7,"106,7",all-urban,4.5,statssa-cpihistory,complete
-2026-06,107.5,"107,5",all-urban,5.0,statssa-cpihistory,complete
-2026-07,107.7,"107,7",all-urban,4.3,statssa-cpihistory,complete
-2026-08,107.7,"107,7",all-urban,4.4,statssa-cpihistory,complete
-2026-09,108.1,"108,1",all-urban,4.5,statssa-cpihistory,complete
-2026-10,108.9,"108,9",all-urban,5.2,statssa-cpihistory,complete
-2026-11,,,,,,not-yet-published
-2026-12,,,,,,not-yet-published
+month,published,printed_lexeme,correction,used,unit,geography,yoy_pct_our_calculation,yoy_inputs,source_id,source_locator,flags,status
+1998-01,23.9,"23,9",none (used = published),23.9,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Jan",,complete
+1998-02,23.9,"23,9",none (used = published),23.9,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Feb",,complete
+1998-03,24.1,"24,1",none (used = published),24.1,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Mar",,complete
+1998-04,24.3,"24,3",none (used = published),24.3,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Apr",,complete
+1998-05,24.4,"24,4",none (used = published),24.4,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column May",,complete
+1998-06,24.5,"24,5",none (used = published),24.5,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Jun",,complete
+1998-07,25.1,"25,1",none (used = published),25.1,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Jul",,complete
+1998-08,25.3,"25,3",none (used = published),25.3,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Aug",,complete
+1998-09,25.8,"25,8",none (used = published),25.8,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Sep",,complete
+1998-10,25.8,"25,8",none (used = published),25.8,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Oct",,complete
+1998-11,25.8,"25,8",none (used = published),25.8,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Nov",,complete
+1998-12,25.8,"25,8",none (used = published),25.8,index (Dec 2024 = 100),primary-urban,,,statssa-cpihistory,"page 1, Table B1, row 1998, column Dec",,complete
+1999-01,26.0,"26,0",none (used = published),26.0,index (Dec 2024 = 100),primary-urban,8.8,B1 1998-01 and 1999-01,statssa-cpihistory,"page 1, Table B1, row 1999, column Jan",,complete
+1999-02,26.0,"26,0",none (used = published),26.0,index (Dec 2024 = 100),primary-urban,8.8,B1 1998-02 and 1999-02,statssa-cpihistory,"page 1, Table B1, row 1999, column Feb",,complete
+1999-03,26.0,"26,0",none (used = published),26.0,index (Dec 2024 = 100),primary-urban,7.9,B1 1998-03 and 1999-03,statssa-cpihistory,"page 1, Table B1, row 1999, column Mar",,complete
+1999-04,26.1,"26,1",none (used = published),26.1,index (Dec 2024 = 100),primary-urban,7.4,B1 1998-04 and 1999-04,statssa-cpihistory,"page 1, Table B1, row 1999, column Apr",,complete
+1999-05,26.1,"26,1",none (used = published),26.1,index (Dec 2024 = 100),primary-urban,7.0,B1 1998-05 and 1999-05,statssa-cpihistory,"page 1, Table B1, row 1999, column May",,complete
+1999-06,26.2,"26,2",none (used = published),26.2,index (Dec 2024 = 100),primary-urban,6.9,B1 1998-06 and 1999-06,statssa-cpihistory,"page 1, Table B1, row 1999, column Jun",,complete
+1999-07,26.2,"26,2",none (used = published),26.2,index (Dec 2024 = 100),primary-urban,4.4,B1 1998-07 and 1999-07,statssa-cpihistory,"page 1, Table B1, row 1999, column Jul",,complete
+1999-08,26.1,"26,1",none (used = published),26.1,index (Dec 2024 = 100),primary-urban,3.2,B1 1998-08 and 1999-08,statssa-cpihistory,"page 1, Table B1, row 1999, column Aug",,complete
+1999-09,26.2,"26,2",none (used = published),26.2,index (Dec 2024 = 100),primary-urban,1.6,B1 1998-09 and 1999-09,statssa-cpihistory,"page 1, Table B1, row 1999, column Sep",,complete
+1999-10,26.3,"26,3",none (used = published),26.3,index (Dec 2024 = 100),primary-urban,1.9,B1 1998-10 and 1999-10,statssa-cpihistory,"page 1, Table B1, row 1999, column Oct",,complete
+1999-11,26.4,"26,4",none (used = published),26.4,index (Dec 2024 = 100),primary-urban,2.3,B1 1998-11 and 1999-11,statssa-cpihistory,"page 1, Table B1, row 1999, column Nov",,complete
+1999-12,26.4,"26,4",none (used = published),26.4,index (Dec 2024 = 100),primary-urban,2.3,B1 1998-12 and 1999-12,statssa-cpihistory,"page 1, Table B1, row 1999, column Dec",,complete
+2000-01,26.8,"26,8",none (used = published),26.8,index (Dec 2024 = 100),primary-urban,3.1,B1 1999-01 and 2000-01,statssa-cpihistory,"page 1, Table B1, row 2000, column Jan",,complete
+2000-02,26.6,"26,6",none (used = published),26.6,index (Dec 2024 = 100),primary-urban,2.3,B1 1999-02 and 2000-02,statssa-cpihistory,"page 1, Table B1, row 2000, column Feb",,complete
+2000-03,27.0,"27,0",none (used = published),27.0,index (Dec 2024 = 100),primary-urban,3.8,B1 1999-03 and 2000-03,statssa-cpihistory,"page 1, Table B1, row 2000, column Mar",,complete
+2000-04,27.2,"27,2",none (used = published),27.2,index (Dec 2024 = 100),primary-urban,4.2,B1 1999-04 and 2000-04,statssa-cpihistory,"page 1, Table B1, row 2000, column Apr",,complete
+2000-05,27.4,"27,4",none (used = published),27.4,index (Dec 2024 = 100),primary-urban,5.0,B1 1999-05 and 2000-05,statssa-cpihistory,"page 1, Table B1, row 2000, column May",,complete
+2000-06,27.6,"27,6",none (used = published),27.6,index (Dec 2024 = 100),primary-urban,5.3,B1 1999-06 and 2000-06,statssa-cpihistory,"page 1, Table B1, row 2000, column Jun",,complete
+2000-07,27.8,"27,8",none (used = published),27.8,index (Dec 2024 = 100),primary-urban,6.1,B1 1999-07 and 2000-07,statssa-cpihistory,"page 1, Table B1, row 2000, column Jul",,complete
+2000-08,27.9,"27,9",none (used = published),27.9,index (Dec 2024 = 100),primary-urban,6.9,B1 1999-08 and 2000-08,statssa-cpihistory,"page 1, Table B1, row 2000, column Aug",,complete
+2000-09,28.0,"28,0",none (used = published),28.0,index (Dec 2024 = 100),primary-urban,6.9,B1 1999-09 and 2000-09,statssa-cpihistory,"page 1, Table B1, row 2000, column Sep",,complete
+2000-10,28.2,"28,2",none (used = published),28.2,index (Dec 2024 = 100),primary-urban,7.2,B1 1999-10 and 2000-10,statssa-cpihistory,"page 1, Table B1, row 2000, column Oct",,complete
+2000-11,28.2,"28,2",none (used = published),28.2,index (Dec 2024 = 100),primary-urban,6.8,B1 1999-11 and 2000-11,statssa-cpihistory,"page 1, Table B1, row 2000, column Nov",,complete
+2000-12,28.3,"28,3",none (used = published),28.3,index (Dec 2024 = 100),primary-urban,7.2,B1 1999-12 and 2000-12,statssa-cpihistory,"page 1, Table B1, row 2000, column Dec",,complete
+2001-01,28.7,"28,7",none (used = published),28.7,index (Dec 2024 = 100),primary-urban,7.1,B1 2000-01 and 2001-01,statssa-cpihistory,"page 1, Table B1, row 2001, column Jan",,complete
+2001-02,28.7,"28,7",none (used = published),28.7,index (Dec 2024 = 100),primary-urban,7.9,B1 2000-02 and 2001-02,statssa-cpihistory,"page 1, Table B1, row 2001, column Feb",,complete
+2001-03,28.9,"28,9",none (used = published),28.9,index (Dec 2024 = 100),primary-urban,7.0,B1 2000-03 and 2001-03,statssa-cpihistory,"page 1, Table B1, row 2001, column Mar",,complete
+2001-04,29.0,"29,0",none (used = published),29.0,index (Dec 2024 = 100),primary-urban,6.6,B1 2000-04 and 2001-04,statssa-cpihistory,"page 1, Table B1, row 2001, column Apr",,complete
+2001-05,29.1,"29,1",none (used = published),29.1,index (Dec 2024 = 100),primary-urban,6.2,B1 2000-05 and 2001-05,statssa-cpihistory,"page 1, Table B1, row 2001, column May",,complete
+2001-06,29.3,"29,3",none (used = published),29.3,index (Dec 2024 = 100),primary-urban,6.2,B1 2000-06 and 2001-06,statssa-cpihistory,"page 1, Table B1, row 2001, column Jun",,complete
+2001-07,29.3,"29,3",none (used = published),29.3,index (Dec 2024 = 100),primary-urban,5.4,B1 2000-07 and 2001-07,statssa-cpihistory,"page 1, Table B1, row 2001, column Jul",,complete
+2001-08,29.2,"29,2",none (used = published),29.2,index (Dec 2024 = 100),primary-urban,4.7,B1 2000-08 and 2001-08,statssa-cpihistory,"page 1, Table B1, row 2001, column Aug",,complete
+2001-09,29.3,"29,3",none (used = published),29.3,index (Dec 2024 = 100),primary-urban,4.6,B1 2000-09 and 2001-09,statssa-cpihistory,"page 1, Table B1, row 2001, column Sep",,complete
+2001-10,29.3,"29,3",none (used = published),29.3,index (Dec 2024 = 100),primary-urban,3.9,B1 2000-10 and 2001-10,statssa-cpihistory,"page 1, Table B1, row 2001, column Oct",,complete
+2001-11,29.5,"29,5",none (used = published),29.5,index (Dec 2024 = 100),primary-urban,4.6,B1 2000-11 and 2001-11,statssa-cpihistory,"page 1, Table B1, row 2001, column Nov",,complete
+2001-12,29.5,"29,5",none (used = published),29.5,index (Dec 2024 = 100),primary-urban,4.2,B1 2000-12 and 2001-12,statssa-cpihistory,"page 1, Table B1, row 2001, column Dec",,complete
+2002-01,30.1,"30,1",none (used = published),30.1,index (Dec 2024 = 100),primary-urban,4.9,B1 2001-01 and 2002-01,statssa-cpihistory,"page 1, Table B1, row 2002, column Jan",,complete
+2002-02,30.4,"30,4",none (used = published),30.4,index (Dec 2024 = 100),primary-urban,5.9,B1 2001-02 and 2002-02,statssa-cpihistory,"page 1, Table B1, row 2002, column Feb",,complete
+2002-03,30.7,"30,7",none (used = published),30.7,index (Dec 2024 = 100),primary-urban,6.2,B1 2001-03 and 2002-03,statssa-cpihistory,"page 1, Table B1, row 2002, column Mar",,complete
+2002-04,31.2,"31,2",none (used = published),31.2,index (Dec 2024 = 100),primary-urban,7.6,B1 2001-04 and 2002-04,statssa-cpihistory,"page 1, Table B1, row 2002, column Apr",,complete
+2002-05,31.4,"31,4",none (used = published),31.4,index (Dec 2024 = 100),primary-urban,7.9,B1 2001-05 and 2002-05,statssa-cpihistory,"page 1, Table B1, row 2002, column May",,complete
+2002-06,31.6,"31,6",none (used = published),31.6,index (Dec 2024 = 100),primary-urban,7.8,B1 2001-06 and 2002-06,statssa-cpihistory,"page 1, Table B1, row 2002, column Jun",,complete
+2002-07,32.1,"32,1",none (used = published),32.1,index (Dec 2024 = 100),primary-urban,9.6,B1 2001-07 and 2002-07,statssa-cpihistory,"page 1, Table B1, row 2002, column Jul",,complete
+2002-08,32.2,"32,2",none (used = published),32.2,index (Dec 2024 = 100),primary-urban,10.3,B1 2001-08 and 2002-08,statssa-cpihistory,"page 1, Table B1, row 2002, column Aug",,complete
+2002-09,32.6,"32,6",none (used = published),32.6,index (Dec 2024 = 100),primary-urban,11.3,B1 2001-09 and 2002-09,statssa-cpihistory,"page 1, Table B1, row 2002, column Sep",,complete
+2002-10,33.1,"33,1",none (used = published),33.1,index (Dec 2024 = 100),primary-urban,13.0,B1 2001-10 and 2002-10,statssa-cpihistory,"page 1, Table B1, row 2002, column Oct",,complete
+2002-11,33.2,"33,2",none (used = published),33.2,index (Dec 2024 = 100),primary-urban,12.5,B1 2001-11 and 2002-11,statssa-cpihistory,"page 1, Table B1, row 2002, column Nov",,complete
+2002-12,33.2,"33,2",none (used = published),33.2,index (Dec 2024 = 100),primary-urban,12.5,B1 2001-12 and 2002-12,statssa-cpihistory,"page 1, Table B1, row 2002, column Dec",,complete
+2003-01,33.5,"33,5",none (used = published),33.5,index (Dec 2024 = 100),primary-urban,11.3,B1 2002-01 and 2003-01,statssa-cpihistory,"page 1, Table B1, row 2003, column Jan",,complete
+2003-02,33.5,"33,5",none (used = published),33.5,index (Dec 2024 = 100),primary-urban,10.2,B1 2002-02 and 2003-02,statssa-cpihistory,"page 1, Table B1, row 2003, column Feb",,complete
+2003-03,33.9,"33,9",none (used = published),33.9,index (Dec 2024 = 100),primary-urban,10.4,B1 2002-03 and 2003-03,statssa-cpihistory,"page 1, Table B1, row 2003, column Mar",,complete
+2003-04,33.9,"33,9",none (used = published),33.9,index (Dec 2024 = 100),primary-urban,8.7,B1 2002-04 and 2003-04,statssa-cpihistory,"page 1, Table B1, row 2003, column Apr",,complete
+2003-05,33.9,"33,9",none (used = published),33.9,index (Dec 2024 = 100),primary-urban,8.0,B1 2002-05 and 2003-05,statssa-cpihistory,"page 1, Table B1, row 2003, column May",,complete
+2003-06,33.8,"33,8",none (used = published),33.8,index (Dec 2024 = 100),primary-urban,7.0,B1 2002-06 and 2003-06,statssa-cpihistory,"page 1, Table B1, row 2003, column Jun",,complete
+2003-07,33.8,"33,8",none (used = published),33.8,index (Dec 2024 = 100),primary-urban,5.3,B1 2002-07 and 2003-07,statssa-cpihistory,"page 1, Table B1, row 2003, column Jul",,complete
+2003-08,33.9,"33,9",none (used = published),33.9,index (Dec 2024 = 100),primary-urban,5.3,B1 2002-08 and 2003-08,statssa-cpihistory,"page 1, Table B1, row 2003, column Aug",,complete
+2003-09,33.8,"33,8",none (used = published),33.8,index (Dec 2024 = 100),primary-urban,3.7,B1 2002-09 and 2003-09,statssa-cpihistory,"page 1, Table B1, row 2003, column Sep",,complete
+2003-10,33.5,"33,5",none (used = published),33.5,index (Dec 2024 = 100),primary-urban,1.2,B1 2002-10 and 2003-10,statssa-cpihistory,"page 1, Table B1, row 2003, column Oct",,complete
+2003-11,33.3,"33,3",none (used = published),33.3,index (Dec 2024 = 100),primary-urban,0.3,B1 2002-11 and 2003-11,statssa-cpihistory,"page 1, Table B1, row 2003, column Nov",,complete
+2003-12,33.3,"33,3",none (used = published),33.3,index (Dec 2024 = 100),primary-urban,0.3,B1 2002-12 and 2003-12,statssa-cpihistory,"page 1, Table B1, row 2003, column Dec",,complete
+2004-01,33.6,"33,6",none (used = published),33.6,index (Dec 2024 = 100),primary-urban,0.3,B1 2003-01 and 2004-01,statssa-cpihistory,"page 1, Table B1, row 2004, column Jan",,complete
+2004-02,33.8,"33,8",none (used = published),33.8,index (Dec 2024 = 100),primary-urban,0.9,B1 2003-02 and 2004-02,statssa-cpihistory,"page 1, Table B1, row 2004, column Feb",,complete
+2004-03,34.0,"34,0",none (used = published),34.0,index (Dec 2024 = 100),primary-urban,0.3,B1 2003-03 and 2004-03,statssa-cpihistory,"page 1, Table B1, row 2004, column Mar",,complete
+2004-04,34.0,"34,0",none (used = published),34.0,index (Dec 2024 = 100),primary-urban,0.3,B1 2003-04 and 2004-04,statssa-cpihistory,"page 1, Table B1, row 2004, column Apr",,complete
+2004-05,34.0,"34,0",none (used = published),34.0,index (Dec 2024 = 100),primary-urban,0.3,B1 2003-05 and 2004-05,statssa-cpihistory,"page 1, Table B1, row 2004, column May",,complete
+2004-06,34.1,"34,1",none (used = published),34.1,index (Dec 2024 = 100),primary-urban,0.9,B1 2003-06 and 2004-06,statssa-cpihistory,"page 1, Table B1, row 2004, column Jun",,complete
+2004-07,34.3,"34,3",none (used = published),34.3,index (Dec 2024 = 100),primary-urban,1.5,B1 2003-07 and 2004-07,statssa-cpihistory,"page 1, Table B1, row 2004, column Jul",,complete
+2004-08,34.3,"34,3",none (used = published),34.3,index (Dec 2024 = 100),primary-urban,1.2,B1 2003-08 and 2004-08,statssa-cpihistory,"page 1, Table B1, row 2004, column Aug",,complete
+2004-09,34.3,"34,3",none (used = published),34.3,index (Dec 2024 = 100),primary-urban,1.5,B1 2003-09 and 2004-09,statssa-cpihistory,"page 1, Table B1, row 2004, column Sep",,complete
+2004-10,34.4,"34,4",none (used = published),34.4,index (Dec 2024 = 100),primary-urban,2.7,B1 2003-10 and 2004-10,statssa-cpihistory,"page 1, Table B1, row 2004, column Oct",,complete
+2004-11,34.5,"34,5",none (used = published),34.5,index (Dec 2024 = 100),primary-urban,3.6,B1 2003-11 and 2004-11,statssa-cpihistory,"page 1, Table B1, row 2004, column Nov",,complete
+2004-12,34.5,"34,5",none (used = published),34.5,index (Dec 2024 = 100),primary-urban,3.6,B1 2003-12 and 2004-12,statssa-cpihistory,"page 1, Table B1, row 2004, column Dec",,complete
+2005-01,34.6,"34,6",none (used = published),34.6,index (Dec 2024 = 100),primary-urban,3.0,B1 2004-01 and 2005-01,statssa-cpihistory,"page 1, Table B1, row 2005, column Jan",,complete
+2005-02,34.6,"34,6",none (used = published),34.6,index (Dec 2024 = 100),primary-urban,2.4,B1 2004-02 and 2005-02,statssa-cpihistory,"page 1, Table B1, row 2005, column Feb",,complete
+2005-03,35.0,"35,0",none (used = published),35.0,index (Dec 2024 = 100),primary-urban,2.9,B1 2004-03 and 2005-03,statssa-cpihistory,"page 1, Table B1, row 2005, column Mar",,complete
+2005-04,35.1,"35,1",none (used = published),35.1,index (Dec 2024 = 100),primary-urban,3.2,B1 2004-04 and 2005-04,statssa-cpihistory,"page 1, Table B1, row 2005, column Apr",,complete
+2005-05,35.1,"35,1",none (used = published),35.1,index (Dec 2024 = 100),primary-urban,3.2,B1 2004-05 and 2005-05,statssa-cpihistory,"page 1, Table B1, row 2005, column May",,complete
+2005-06,35.1,"35,1",none (used = published),35.1,index (Dec 2024 = 100),primary-urban,2.9,B1 2004-06 and 2005-06,statssa-cpihistory,"page 1, Table B1, row 2005, column Jun",,complete
+2005-07,35.4,"35,4",none (used = published),35.4,index (Dec 2024 = 100),primary-urban,3.2,B1 2004-07 and 2005-07,statssa-cpihistory,"page 1, Table B1, row 2005, column Jul",,complete
+2005-08,35.6,"35,6",none (used = published),35.6,index (Dec 2024 = 100),primary-urban,3.8,B1 2004-08 and 2005-08,statssa-cpihistory,"page 1, Table B1, row 2005, column Aug",,complete
+2005-09,35.7,"35,7",none (used = published),35.7,index (Dec 2024 = 100),primary-urban,4.1,B1 2004-09 and 2005-09,statssa-cpihistory,"page 1, Table B1, row 2005, column Sep",,complete
+2005-10,35.7,"35,7",none (used = published),35.7,index (Dec 2024 = 100),primary-urban,3.8,B1 2004-10 and 2005-10,statssa-cpihistory,"page 1, Table B1, row 2005, column Oct",,complete
+2005-11,35.7,"35,7",none (used = published),35.7,index (Dec 2024 = 100),primary-urban,3.5,B1 2004-11 and 2005-11,statssa-cpihistory,"page 1, Table B1, row 2005, column Nov",,complete
+2005-12,35.7,"35,7",none (used = published),35.7,index (Dec 2024 = 100),primary-urban,3.5,B1 2004-12 and 2005-12,statssa-cpihistory,"page 1, Table B1, row 2005, column Dec",,complete
+2006-01,35.9,"35,9",none (used = published),35.9,index (Dec 2024 = 100),primary-urban,3.8,B1 2005-01 and 2006-01,statssa-cpihistory,"page 1, Table B1, row 2006, column Jan",,complete
+2006-02,36.0,"36,0",none (used = published),36.0,index (Dec 2024 = 100),primary-urban,4.0,B1 2005-02 and 2006-02,statssa-cpihistory,"page 1, Table B1, row 2006, column Feb",,complete
+2006-03,36.2,"36,2",none (used = published),36.2,index (Dec 2024 = 100),primary-urban,3.4,B1 2005-03 and 2006-03,statssa-cpihistory,"page 1, Table B1, row 2006, column Mar",,complete
+2006-04,36.3,"36,3",none (used = published),36.3,index (Dec 2024 = 100),primary-urban,3.4,B1 2005-04 and 2006-04,statssa-cpihistory,"page 1, Table B1, row 2006, column Apr",,complete
+2006-05,36.5,"36,5",none (used = published),36.5,index (Dec 2024 = 100),primary-urban,4.0,B1 2005-05 and 2006-05,statssa-cpihistory,"page 1, Table B1, row 2006, column May",,complete
+2006-06,36.8,"36,8",none (used = published),36.8,index (Dec 2024 = 100),primary-urban,4.8,B1 2005-06 and 2006-06,statssa-cpihistory,"page 1, Table B1, row 2006, column Jun",,complete
+2006-07,37.2,"37,2",none (used = published),37.2,index (Dec 2024 = 100),primary-urban,5.1,B1 2005-07 and 2006-07,statssa-cpihistory,"page 1, Table B1, row 2006, column Jul",,complete
+2006-08,37.5,"37,5",none (used = published),37.5,index (Dec 2024 = 100),primary-urban,5.3,B1 2005-08 and 2006-08,statssa-cpihistory,"page 1, Table B1, row 2006, column Aug",,complete
+2006-09,37.6,"37,6",none (used = published),37.6,index (Dec 2024 = 100),primary-urban,5.3,B1 2005-09 and 2006-09,statssa-cpihistory,"page 1, Table B1, row 2006, column Sep",,complete
+2006-10,37.6,"37,6",none (used = published),37.6,index (Dec 2024 = 100),primary-urban,5.3,B1 2005-10 and 2006-10,statssa-cpihistory,"page 1, Table B1, row 2006, column Oct",,complete
+2006-11,37.6,"37,6",none (used = published),37.6,index (Dec 2024 = 100),primary-urban,5.3,B1 2005-11 and 2006-11,statssa-cpihistory,"page 1, Table B1, row 2006, column Nov",,complete
+2006-12,37.8,"37,8",none (used = published),37.8,index (Dec 2024 = 100),primary-urban,5.9,B1 2005-12 and 2006-12,statssa-cpihistory,"page 1, Table B1, row 2006, column Dec",,complete
+2007-01,38.1,"38,1",none (used = published),38.1,index (Dec 2024 = 100),primary-urban,6.1,B1 2006-01 and 2007-01,statssa-cpihistory,"page 1, Table B1, row 2007, column Jan",,complete
+2007-02,38.1,"38,1",none (used = published),38.1,index (Dec 2024 = 100),primary-urban,5.8,B1 2006-02 and 2007-02,statssa-cpihistory,"page 1, Table B1, row 2007, column Feb",,complete
+2007-03,38.4,"38,4",none (used = published),38.4,index (Dec 2024 = 100),primary-urban,6.1,B1 2006-03 and 2007-03,statssa-cpihistory,"page 1, Table B1, row 2007, column Mar",,complete
+2007-04,38.8,"38,8",none (used = published),38.8,index (Dec 2024 = 100),primary-urban,6.9,B1 2006-04 and 2007-04,statssa-cpihistory,"page 1, Table B1, row 2007, column Apr",,complete
+2007-05,39.1,"39,1",none (used = published),39.1,index (Dec 2024 = 100),primary-urban,7.1,B1 2006-05 and 2007-05,statssa-cpihistory,"page 1, Table B1, row 2007, column May",,complete
+2007-06,39.4,"39,4",none (used = published),39.4,index (Dec 2024 = 100),primary-urban,7.1,B1 2006-06 and 2007-06,statssa-cpihistory,"page 1, Table B1, row 2007, column Jun",,complete
+2007-07,39.8,"39,8",none (used = published),39.8,index (Dec 2024 = 100),primary-urban,7.0,B1 2006-07 and 2007-07,statssa-cpihistory,"page 1, Table B1, row 2007, column Jul",,complete
+2007-08,40.0,"40,0",none (used = published),40.0,index (Dec 2024 = 100),primary-urban,6.7,B1 2006-08 and 2007-08,statssa-cpihistory,"page 1, Table B1, row 2007, column Aug",,complete
+2007-09,40.3,"40,3",none (used = published),40.3,index (Dec 2024 = 100),primary-urban,7.2,B1 2006-09 and 2007-09,statssa-cpihistory,"page 1, Table B1, row 2007, column Sep",,complete
+2007-10,40.7,"40,7",none (used = published),40.7,index (Dec 2024 = 100),primary-urban,8.2,B1 2006-10 and 2007-10,statssa-cpihistory,"page 1, Table B1, row 2007, column Oct",,complete
+2007-11,40.8,"40,8",none (used = published),40.8,index (Dec 2024 = 100),primary-urban,8.5,B1 2006-11 and 2007-11,statssa-cpihistory,"page 1, Table B1, row 2007, column Nov",,complete
+2007-12,41.2,"41,2",none (used = published),41.2,index (Dec 2024 = 100),primary-urban,9.0,B1 2006-12 and 2007-12,statssa-cpihistory,"page 1, Table B1, row 2007, column Dec",,complete
+2008-01,41.6,"41,6",none (used = published),41.6,index (Dec 2024 = 100),primary-urban,9.2,B1 2007-01 and 2008-01,statssa-cpihistory,"page 1, Table B1, row 2008, column Jan",,complete
+2008-02,41.8,"41,8",none (used = published),41.8,index (Dec 2024 = 100),primary-urban,9.7,B1 2007-02 and 2008-02,statssa-cpihistory,"page 1, Table B1, row 2008, column Feb",,complete
+2008-03,42.5,"42,5",none (used = published),42.5,index (Dec 2024 = 100),primary-urban,10.7,B1 2007-03 and 2008-03,statssa-cpihistory,"page 1, Table B1, row 2008, column Mar",,complete
+2008-04,43.2,"43,2",none (used = published),43.2,index (Dec 2024 = 100),primary-urban,11.3,B1 2007-04 and 2008-04,statssa-cpihistory,"page 1, Table B1, row 2008, column Apr",,complete
+2008-05,43.7,"43,7",none (used = published),43.7,index (Dec 2024 = 100),primary-urban,11.8,B1 2007-05 and 2008-05,statssa-cpihistory,"page 1, Table B1, row 2008, column May",,complete
+2008-06,44.3,"44,3",none (used = published),44.3,index (Dec 2024 = 100),primary-urban,12.4,B1 2007-06 and 2008-06,statssa-cpihistory,"page 1, Table B1, row 2008, column Jun",,complete
+2008-07,45.1,"45,1",none (used = published),45.1,index (Dec 2024 = 100),primary-urban,13.3,B1 2007-07 and 2008-07,statssa-cpihistory,"page 1, Table B1, row 2008, column Jul",,complete
+2008-08,45.5,"45,5",none (used = published),45.5,index (Dec 2024 = 100),primary-urban,13.7,B1 2007-08 and 2008-08,statssa-cpihistory,"page 1, Table B1, row 2008, column Aug",,complete
+2008-09,45.6,"45,6",none (used = published),45.6,index (Dec 2024 = 100),primary-urban,13.2,B1 2007-09 and 2008-09,statssa-cpihistory,"page 1, Table B1, row 2008, column Sep",,complete
+2008-10,45.6,"45,6",none (used = published),45.6,index (Dec 2024 = 100),primary-urban,12.0,B1 2007-10 and 2008-10,statssa-cpihistory,"page 1, Table B1, row 2008, column Oct",,complete
+2008-11,45.6,"45,6",none (used = published),45.6,index (Dec 2024 = 100),primary-urban,11.8,B1 2007-11 and 2008-11,statssa-cpihistory,"page 1, Table B1, row 2008, column Nov",,complete
+2008-12,45.1,"45,1",none (used = published),45.1,index (Dec 2024 = 100),primary-urban,9.5,B1 2007-12 and 2008-12,statssa-cpihistory,"page 1, Table B1, row 2008, column Dec",,complete
+2009-01,45.3,"45,3",none (used = published),45.3,index (Dec 2024 = 100),all-urban,8.9,B1 2008-01 and 2009-01,statssa-cpihistory,"page 1, Table B1, row 2009, column Jan",F2 definition-break,complete
+2009-02,45.7,"45,7",none (used = published),45.7,index (Dec 2024 = 100),all-urban,9.3,B1 2008-02 and 2009-02,statssa-cpihistory,"page 1, Table B1, row 2009, column Feb",F2 definition-break,complete
+2009-03,46.3,"46,3",none (used = published),46.3,index (Dec 2024 = 100),all-urban,8.9,B1 2008-03 and 2009-03,statssa-cpihistory,"page 1, Table B1, row 2009, column Mar",F2 definition-break,complete
+2009-04,46.6,"46,6",none (used = published),46.6,index (Dec 2024 = 100),all-urban,7.9,B1 2008-04 and 2009-04,statssa-cpihistory,"page 1, Table B1, row 2009, column Apr",F2 definition-break,complete
+2009-05,46.8,"46,8",none (used = published),46.8,index (Dec 2024 = 100),all-urban,7.1,B1 2008-05 and 2009-05,statssa-cpihistory,"page 1, Table B1, row 2009, column May",F2 definition-break,complete
+2009-06,47.0,"47,0",none (used = published),47.0,index (Dec 2024 = 100),all-urban,6.1,B1 2008-06 and 2009-06,statssa-cpihistory,"page 1, Table B1, row 2009, column Jun",F2 definition-break,complete
+2009-07,47.5,"47,5",none (used = published),47.5,index (Dec 2024 = 100),all-urban,5.3,B1 2008-07 and 2009-07,statssa-cpihistory,"page 1, Table B1, row 2009, column Jul",F2 definition-break,complete
+2009-08,47.6,"47,6",none (used = published),47.6,index (Dec 2024 = 100),all-urban,4.6,B1 2008-08 and 2009-08,statssa-cpihistory,"page 1, Table B1, row 2009, column Aug",F2 definition-break,complete
+2009-09,47.8,"47,8",none (used = published),47.8,index (Dec 2024 = 100),all-urban,4.8,B1 2008-09 and 2009-09,statssa-cpihistory,"page 1, Table B1, row 2009, column Sep",F2 definition-break,complete
+2009-10,47.8,"47,8",none (used = published),47.8,index (Dec 2024 = 100),all-urban,4.8,B1 2008-10 and 2009-10,statssa-cpihistory,"page 1, Table B1, row 2009, column Oct",F2 definition-break,complete
+2009-11,47.8,"47,8",none (used = published),47.8,index (Dec 2024 = 100),all-urban,4.8,B1 2008-11 and 2009-11,statssa-cpihistory,"page 1, Table B1, row 2009, column Nov",F2 definition-break,complete
+2009-12,48.0,"48,0",none (used = published),48.0,index (Dec 2024 = 100),all-urban,6.4,B1 2008-12 and 2009-12,statssa-cpihistory,"page 1, Table B1, row 2009, column Dec",F2 definition-break,complete
+2010-01,48.1,"48,1",none (used = published),48.1,index (Dec 2024 = 100),all-urban,6.2,B1 2009-01 and 2010-01,statssa-cpihistory,"page 1, Table B1, row 2010, column Jan",F2 definition-break,complete
+2010-02,48.4,"48,4",none (used = published),48.4,index (Dec 2024 = 100),all-urban,5.9,B1 2009-02 and 2010-02,statssa-cpihistory,"page 1, Table B1, row 2010, column Feb",,complete
+2010-03,48.8,"48,8",none (used = published),48.8,index (Dec 2024 = 100),all-urban,5.4,B1 2009-03 and 2010-03,statssa-cpihistory,"page 1, Table B1, row 2010, column Mar",,complete
+2010-04,48.8,"48,8",none (used = published),48.8,index (Dec 2024 = 100),all-urban,4.7,B1 2009-04 and 2010-04,statssa-cpihistory,"page 1, Table B1, row 2010, column Apr",,complete
+2010-05,48.9,"48,9",none (used = published),48.9,index (Dec 2024 = 100),all-urban,4.5,B1 2009-05 and 2010-05,statssa-cpihistory,"page 1, Table B1, row 2010, column May",,complete
+2010-06,48.9,"48,9",none (used = published),48.9,index (Dec 2024 = 100),all-urban,4.0,B1 2009-06 and 2010-06,statssa-cpihistory,"page 1, Table B1, row 2010, column Jun",,complete
+2010-07,49.3,"49,3",none (used = published),49.3,index (Dec 2024 = 100),all-urban,3.8,B1 2009-07 and 2010-07,statssa-cpihistory,"page 1, Table B1, row 2010, column Jul",,complete
+2010-08,49.3,"49,3",none (used = published),49.3,index (Dec 2024 = 100),all-urban,3.6,B1 2009-08 and 2010-08,statssa-cpihistory,"page 1, Table B1, row 2010, column Aug",,complete
+2010-09,49.4,"49,4",none (used = published),49.4,index (Dec 2024 = 100),all-urban,3.3,B1 2009-09 and 2010-09,statssa-cpihistory,"page 1, Table B1, row 2010, column Sep",,complete
+2010-10,49.4,"49,4",none (used = published),49.4,index (Dec 2024 = 100),all-urban,3.3,B1 2009-10 and 2010-10,statssa-cpihistory,"page 1, Table B1, row 2010, column Oct",,complete
+2010-11,49.5,"49,5",none (used = published),49.5,index (Dec 2024 = 100),all-urban,3.6,B1 2009-11 and 2010-11,statssa-cpihistory,"page 1, Table B1, row 2010, column Nov",,complete
+2010-12,49.6,"49,6",none (used = published),49.6,index (Dec 2024 = 100),all-urban,3.3,B1 2009-12 and 2010-12,statssa-cpihistory,"page 1, Table B1, row 2010, column Dec",,complete
+2011-01,49.9,"49,9",none (used = published),49.9,index (Dec 2024 = 100),all-urban,3.7,B1 2010-01 and 2011-01,statssa-cpihistory,"page 1, Table B1, row 2011, column Jan",,complete
+2011-02,50.1,"50,1",none (used = published),50.1,index (Dec 2024 = 100),all-urban,3.5,B1 2010-02 and 2011-02,statssa-cpihistory,"page 1, Table B1, row 2011, column Feb",,complete
+2011-03,50.7,"50,7",none (used = published),50.7,index (Dec 2024 = 100),all-urban,3.9,B1 2010-03 and 2011-03,statssa-cpihistory,"page 1, Table B1, row 2011, column Mar",,complete
+2011-04,50.9,"50,9",none (used = published),50.9,index (Dec 2024 = 100),all-urban,4.3,B1 2010-04 and 2011-04,statssa-cpihistory,"page 1, Table B1, row 2011, column Apr",,complete
+2011-05,51.2,"51,2",none (used = published),51.2,index (Dec 2024 = 100),all-urban,4.7,B1 2010-05 and 2011-05,statssa-cpihistory,"page 1, Table B1, row 2011, column May",,complete
+2011-06,51.4,"51,4",none (used = published),51.4,index (Dec 2024 = 100),all-urban,5.1,B1 2010-06 and 2011-06,statssa-cpihistory,"page 1, Table B1, row 2011, column Jun",,complete
+2011-07,51.9,"51,9",none (used = published),51.9,index (Dec 2024 = 100),all-urban,5.3,B1 2010-07 and 2011-07,statssa-cpihistory,"page 1, Table B1, row 2011, column Jul",,complete
+2011-08,51.9,"51,9",none (used = published),51.9,index (Dec 2024 = 100),all-urban,5.3,B1 2010-08 and 2011-08,statssa-cpihistory,"page 1, Table B1, row 2011, column Aug",,complete
+2011-09,52.2,"52,2",none (used = published),52.2,index (Dec 2024 = 100),all-urban,5.7,B1 2010-09 and 2011-09,statssa-cpihistory,"page 1, Table B1, row 2011, column Sep",,complete
+2011-10,52.4,"52,4",none (used = published),52.4,index (Dec 2024 = 100),all-urban,6.1,B1 2010-10 and 2011-10,statssa-cpihistory,"page 1, Table B1, row 2011, column Oct",,complete
+2011-11,52.5,"52,5",none (used = published),52.5,index (Dec 2024 = 100),all-urban,6.1,B1 2010-11 and 2011-11,statssa-cpihistory,"page 1, Table B1, row 2011, column Nov",,complete
+2011-12,52.6,"52,6",none (used = published),52.6,index (Dec 2024 = 100),all-urban,6.0,B1 2010-12 and 2011-12,statssa-cpihistory,"page 1, Table B1, row 2011, column Dec",,complete
+2012-01,53.0,"53,0",none (used = published),53.0,index (Dec 2024 = 100),all-urban,6.2,B1 2011-01 and 2012-01,statssa-cpihistory,"page 1, Table B1, row 2012, column Jan",,complete
+2012-02,53.2,"53,2",none (used = published),53.2,index (Dec 2024 = 100),all-urban,6.2,B1 2011-02 and 2012-02,statssa-cpihistory,"page 1, Table B1, row 2012, column Feb",,complete
+2012-03,53.8,"53,8",none (used = published),53.8,index (Dec 2024 = 100),all-urban,6.1,B1 2011-03 and 2012-03,statssa-cpihistory,"page 1, Table B1, row 2012, column Mar",,complete
+2012-04,54.1,"54,1",none (used = published),54.1,index (Dec 2024 = 100),all-urban,6.3,B1 2011-04 and 2012-04,statssa-cpihistory,"page 1, Table B1, row 2012, column Apr",,complete
+2012-05,54.1,"54,1",none (used = published),54.1,index (Dec 2024 = 100),all-urban,5.7,B1 2011-05 and 2012-05,statssa-cpihistory,"page 1, Table B1, row 2012, column May",,complete
+2012-06,54.3,"54,3",none (used = published),54.3,index (Dec 2024 = 100),all-urban,5.6,B1 2011-06 and 2012-06,statssa-cpihistory,"page 1, Table B1, row 2012, column Jun",,complete
+2012-07,54.3,"54,3",none (used = published),54.3,index (Dec 2024 = 100),all-urban,4.6,B1 2011-07 and 2012-07,statssa-cpihistory,"page 1, Table B1, row 2012, column Jul",,complete
+2012-08,54.5,"54,5",none (used = published),54.5,index (Dec 2024 = 100),all-urban,5.0,B1 2011-08 and 2012-08,statssa-cpihistory,"page 1, Table B1, row 2012, column Aug",,complete
+2012-09,55.0,"55,0",none (used = published),55.0,index (Dec 2024 = 100),all-urban,5.4,B1 2011-09 and 2012-09,statssa-cpihistory,"page 1, Table B1, row 2012, column Sep",,complete
+2012-10,55.3,"55,3",none (used = published),55.3,index (Dec 2024 = 100),all-urban,5.5,B1 2011-10 and 2012-10,statssa-cpihistory,"page 1, Table B1, row 2012, column Oct",,complete
+2012-11,55.5,"55,5",none (used = published),55.5,index (Dec 2024 = 100),all-urban,5.7,B1 2011-11 and 2012-11,statssa-cpihistory,"page 1, Table B1, row 2012, column Nov",,complete
+2012-12,55.6,"55,6",none (used = published),55.6,index (Dec 2024 = 100),all-urban,5.7,B1 2011-12 and 2012-12,statssa-cpihistory,"page 1, Table B1, row 2012, column Dec",,complete
+2013-01,55.8,"55,8",none (used = published),55.8,index (Dec 2024 = 100),all-urban,5.3,B1 2012-01 and 2013-01,statssa-cpihistory,"page 1, Table B1, row 2013, column Jan",,complete
+2013-02,56.3,"56,3",none (used = published),56.3,index (Dec 2024 = 100),all-urban,5.8,B1 2012-02 and 2013-02,statssa-cpihistory,"page 1, Table B1, row 2013, column Feb",,complete
+2013-03,57.0,"57,0",none (used = published),57.0,index (Dec 2024 = 100),all-urban,5.9,B1 2012-03 and 2013-03,statssa-cpihistory,"page 1, Table B1, row 2013, column Mar",,complete
+2013-04,57.2,"57,2",none (used = published),57.2,index (Dec 2024 = 100),all-urban,5.7,B1 2012-04 and 2013-04,statssa-cpihistory,"page 1, Table B1, row 2013, column Apr",,complete
+2013-05,57.0,"57,0",none (used = published),57.0,index (Dec 2024 = 100),all-urban,5.4,B1 2012-05 and 2013-05,statssa-cpihistory,"page 1, Table B1, row 2013, column May",,complete
+2013-06,57.2,"57,2",none (used = published),57.2,index (Dec 2024 = 100),all-urban,5.3,B1 2012-06 and 2013-06,statssa-cpihistory,"page 1, Table B1, row 2013, column Jun",,complete
+2013-07,57.8,"57,8",none (used = published),57.8,index (Dec 2024 = 100),all-urban,6.4,B1 2012-07 and 2013-07,statssa-cpihistory,"page 1, Table B1, row 2013, column Jul",,complete
+2013-08,58.0,"58,0",none (used = published),58.0,index (Dec 2024 = 100),all-urban,6.4,B1 2012-08 and 2013-08,statssa-cpihistory,"page 1, Table B1, row 2013, column Aug",,complete
+2013-09,58.3,"58,3",none (used = published),58.3,index (Dec 2024 = 100),all-urban,6.0,B1 2012-09 and 2013-09,statssa-cpihistory,"page 1, Table B1, row 2013, column Sep",,complete
+2013-10,58.4,"58,4",none (used = published),58.4,index (Dec 2024 = 100),all-urban,5.6,B1 2012-10 and 2013-10,statssa-cpihistory,"page 1, Table B1, row 2013, column Oct",,complete
+2013-11,58.5,"58,5",none (used = published),58.5,index (Dec 2024 = 100),all-urban,5.4,B1 2012-11 and 2013-11,statssa-cpihistory,"page 1, Table B1, row 2013, column Nov",,complete
+2013-12,58.7,"58,7",none (used = published),58.7,index (Dec 2024 = 100),all-urban,5.6,B1 2012-12 and 2013-12,statssa-cpihistory,"page 1, Table B1, row 2013, column Dec",,complete
+2014-01,59.0,"59,0",none (used = published),59.0,index (Dec 2024 = 100),all-urban,5.7,B1 2013-01 and 2014-01,statssa-cpihistory,"page 1, Table B1, row 2014, column Jan",,complete
+2014-02,59.7,"59,7",none (used = published),59.7,index (Dec 2024 = 100),all-urban,6.0,B1 2013-02 and 2014-02,statssa-cpihistory,"page 1, Table B1, row 2014, column Feb",,complete
+2014-03,60.5,"60,5",none (used = published),60.5,index (Dec 2024 = 100),all-urban,6.1,B1 2013-03 and 2014-03,statssa-cpihistory,"page 1, Table B1, row 2014, column Mar",,complete
+2014-04,60.7,"60,7",none (used = published),60.7,index (Dec 2024 = 100),all-urban,6.1,B1 2013-04 and 2014-04,statssa-cpihistory,"page 1, Table B1, row 2014, column Apr",,complete
+2014-05,60.8,"60,8",none (used = published),60.8,index (Dec 2024 = 100),all-urban,6.7,B1 2013-05 and 2014-05,statssa-cpihistory,"page 1, Table B1, row 2014, column May",,complete
+2014-06,61.0,"61,0",none (used = published),61.0,index (Dec 2024 = 100),all-urban,6.6,B1 2013-06 and 2014-06,statssa-cpihistory,"page 1, Table B1, row 2014, column Jun",,complete
+2014-07,61.5,"61,5",none (used = published),61.5,index (Dec 2024 = 100),all-urban,6.4,B1 2013-07 and 2014-07,statssa-cpihistory,"page 1, Table B1, row 2014, column Jul",,complete
+2014-08,61.8,"61,8",none (used = published),61.8,index (Dec 2024 = 100),all-urban,6.6,B1 2013-08 and 2014-08,statssa-cpihistory,"page 1, Table B1, row 2014, column Aug",,complete
+2014-09,61.8,"61,8",none (used = published),61.8,index (Dec 2024 = 100),all-urban,6.0,B1 2013-09 and 2014-09,statssa-cpihistory,"page 1, Table B1, row 2014, column Sep",,complete
+2014-10,61.8,"61,8",none (used = published),61.8,index (Dec 2024 = 100),all-urban,5.8,B1 2013-10 and 2014-10,statssa-cpihistory,"page 1, Table B1, row 2014, column Oct",,complete
+2014-11,61.8,"61,8",none (used = published),61.8,index (Dec 2024 = 100),all-urban,5.6,B1 2013-11 and 2014-11,statssa-cpihistory,"page 1, Table B1, row 2014, column Nov",,complete
+2014-12,61.8,"61,8",none (used = published),61.8,index (Dec 2024 = 100),all-urban,5.3,B1 2013-12 and 2014-12,statssa-cpihistory,"page 1, Table B1, row 2014, column Dec",,complete
+2015-01,61.6,"61,6",none (used = published),61.6,index (Dec 2024 = 100),all-urban,4.4,B1 2014-01 and 2015-01,statssa-cpihistory,"page 1, Table B1, row 2015, column Jan",,complete
+2015-02,62.0,"62,0",none (used = published),62.0,index (Dec 2024 = 100),all-urban,3.9,B1 2014-02 and 2015-02,statssa-cpihistory,"page 1, Table B1, row 2015, column Feb",,complete
+2015-03,62.9,"62,9",none (used = published),62.9,index (Dec 2024 = 100),all-urban,4.0,B1 2014-03 and 2015-03,statssa-cpihistory,"page 1, Table B1, row 2015, column Mar",,complete
+2015-04,63.5,"63,5",none (used = published),63.5,index (Dec 2024 = 100),all-urban,4.6,B1 2014-04 and 2015-04,statssa-cpihistory,"page 1, Table B1, row 2015, column Apr",,complete
+2015-05,63.7,"63,7",none (used = published),63.7,index (Dec 2024 = 100),all-urban,4.8,B1 2014-05 and 2015-05,statssa-cpihistory,"page 1, Table B1, row 2015, column May",,complete
+2015-06,63.9,"63,9",none (used = published),63.9,index (Dec 2024 = 100),all-urban,4.8,B1 2014-06 and 2015-06,statssa-cpihistory,"page 1, Table B1, row 2015, column Jun",,complete
+2015-07,64.6,"64,6",none (used = published),64.6,index (Dec 2024 = 100),all-urban,5.0,B1 2014-07 and 2015-07,statssa-cpihistory,"page 1, Table B1, row 2015, column Jul",,complete
+2015-08,64.6,"64,6",none (used = published),64.6,index (Dec 2024 = 100),all-urban,4.5,B1 2014-08 and 2015-08,statssa-cpihistory,"page 1, Table B1, row 2015, column Aug",,complete
+2015-09,64.6,"64,6",none (used = published),64.6,index (Dec 2024 = 100),all-urban,4.5,B1 2014-09 and 2015-09,statssa-cpihistory,"page 1, Table B1, row 2015, column Sep",,complete
+2015-10,64.8,"64,8",none (used = published),64.8,index (Dec 2024 = 100),all-urban,4.9,B1 2014-10 and 2015-10,statssa-cpihistory,"page 1, Table B1, row 2015, column Oct",,complete
+2015-11,64.8,"64,8",none (used = published),64.8,index (Dec 2024 = 100),all-urban,4.9,B1 2014-11 and 2015-11,statssa-cpihistory,"page 1, Table B1, row 2015, column Nov",,complete
+2015-12,64.9,"64,9",none (used = published),64.9,index (Dec 2024 = 100),all-urban,5.0,B1 2014-12 and 2015-12,statssa-cpihistory,"page 1, Table B1, row 2015, column Dec",,complete
+2016-01,65.5,"65,5",none (used = published),65.5,index (Dec 2024 = 100),all-urban,6.3,B1 2015-01 and 2016-01,statssa-cpihistory,"page 1, Table B1, row 2016, column Jan",,complete
+2016-02,66.3,"66,3",none (used = published),66.3,index (Dec 2024 = 100),all-urban,6.9,B1 2015-02 and 2016-02,statssa-cpihistory,"page 1, Table B1, row 2016, column Feb",,complete
+2016-03,66.8,"66,8",none (used = published),66.8,index (Dec 2024 = 100),all-urban,6.2,B1 2015-03 and 2016-03,statssa-cpihistory,"page 1, Table B1, row 2016, column Mar",,complete
+2016-04,67.4,"67,4",none (used = published),67.4,index (Dec 2024 = 100),all-urban,6.1,B1 2015-04 and 2016-04,statssa-cpihistory,"page 1, Table B1, row 2016, column Apr",,complete
+2016-05,67.5,"67,5",none (used = published),67.5,index (Dec 2024 = 100),all-urban,6.0,B1 2015-05 and 2016-05,statssa-cpihistory,"page 1, Table B1, row 2016, column May",,complete
+2016-06,67.9,"67,9",none (used = published),67.9,index (Dec 2024 = 100),all-urban,6.3,B1 2015-06 and 2016-06,statssa-cpihistory,"page 1, Table B1, row 2016, column Jun",,complete
+2016-07,68.5,"68,5",none (used = published),68.5,index (Dec 2024 = 100),all-urban,6.0,B1 2015-07 and 2016-07,statssa-cpihistory,"page 1, Table B1, row 2016, column Jul",,complete
+2016-08,68.4,"68,4",none (used = published),68.4,index (Dec 2024 = 100),all-urban,5.9,B1 2015-08 and 2016-08,statssa-cpihistory,"page 1, Table B1, row 2016, column Aug",,complete
+2016-09,68.5,"68,5",none (used = published),68.5,index (Dec 2024 = 100),all-urban,6.0,B1 2015-09 and 2016-09,statssa-cpihistory,"page 1, Table B1, row 2016, column Sep",,complete
+2016-10,68.8,"68,8",none (used = published),68.8,index (Dec 2024 = 100),all-urban,6.2,B1 2015-10 and 2016-10,statssa-cpihistory,"page 1, Table B1, row 2016, column Oct",,complete
+2016-11,69.1,"69,1",none (used = published),69.1,index (Dec 2024 = 100),all-urban,6.6,B1 2015-11 and 2016-11,statssa-cpihistory,"page 1, Table B1, row 2016, column Nov",,complete
+2016-12,69.3,"69,3",none (used = published),69.3,index (Dec 2024 = 100),all-urban,6.8,B1 2015-12 and 2016-12,statssa-cpihistory,"page 1, Table B1, row 2016, column Dec",,complete
+2017-01,69.8,"69,8",none (used = published),69.8,index (Dec 2024 = 100),all-urban,6.6,B1 2016-01 and 2017-01,statssa-cpihistory,"page 1, Table B1, row 2017, column Jan",,complete
+2017-02,70.5,"70,5",none (used = published),70.5,index (Dec 2024 = 100),all-urban,6.3,B1 2016-02 and 2017-02,statssa-cpihistory,"page 1, Table B1, row 2017, column Feb",,complete
+2017-03,71.0,"71,0",none (used = published),71.0,index (Dec 2024 = 100),all-urban,6.3,B1 2016-03 and 2017-03,statssa-cpihistory,"page 1, Table B1, row 2017, column Mar",,complete
+2017-04,71.0,"71,0",none (used = published),71.0,index (Dec 2024 = 100),all-urban,5.3,B1 2016-04 and 2017-04,statssa-cpihistory,"page 1, Table B1, row 2017, column Apr",,complete
+2017-05,71.2,"71,2",none (used = published),71.2,index (Dec 2024 = 100),all-urban,5.5,B1 2016-05 and 2017-05,statssa-cpihistory,"page 1, Table B1, row 2017, column May",,complete
+2017-06,71.4,"71,4",none (used = published),71.4,index (Dec 2024 = 100),all-urban,5.2,B1 2016-06 and 2017-06,statssa-cpihistory,"page 1, Table B1, row 2017, column Jun",,complete
+2017-07,71.6,"71,6",none (used = published),71.6,index (Dec 2024 = 100),all-urban,4.5,B1 2016-07 and 2017-07,statssa-cpihistory,"page 1, Table B1, row 2017, column Jul",,complete
+2017-08,71.7,"71,7",none (used = published),71.7,index (Dec 2024 = 100),all-urban,4.8,B1 2016-08 and 2017-08,statssa-cpihistory,"page 1, Table B1, row 2017, column Aug",,complete
+2017-09,72.0,"72,0",none (used = published),72.0,index (Dec 2024 = 100),all-urban,5.1,B1 2016-09 and 2017-09,statssa-cpihistory,"page 1, Table B1, row 2017, column Sep",,complete
+2017-10,72.2,"72,2",none (used = published),72.2,index (Dec 2024 = 100),all-urban,4.9,B1 2016-10 and 2017-10,statssa-cpihistory,"page 1, Table B1, row 2017, column Oct",,complete
+2017-11,72.3,"72,3",none (used = published),72.3,index (Dec 2024 = 100),all-urban,4.6,B1 2016-11 and 2017-11,statssa-cpihistory,"page 1, Table B1, row 2017, column Nov",,complete
+2017-12,72.6,"72,6",none (used = published),72.6,index (Dec 2024 = 100),all-urban,4.8,B1 2016-12 and 2017-12,statssa-cpihistory,"page 1, Table B1, row 2017, column Dec",,complete
+2018-01,72.8,"72,8",none (used = published),72.8,index (Dec 2024 = 100),all-urban,4.3,B1 2017-01 and 2018-01,statssa-cpihistory,"page 1, Table B1, row 2018, column Jan",,complete
+2018-02,73.4,"73,4",none (used = published),73.4,index (Dec 2024 = 100),all-urban,4.1,B1 2017-02 and 2018-02,statssa-cpihistory,"page 1, Table B1, row 2018, column Feb",,complete
+2018-03,73.6,"73,6",none (used = published),73.6,index (Dec 2024 = 100),all-urban,3.7,B1 2017-03 and 2018-03,statssa-cpihistory,"page 1, Table B1, row 2018, column Mar",,complete
+2018-04,74.2,"74,2",none (used = published),74.2,index (Dec 2024 = 100),all-urban,4.5,B1 2017-04 and 2018-04,statssa-cpihistory,"page 1, Table B1, row 2018, column Apr",,complete
+2018-05,74.3,"74,3",none (used = published),74.3,index (Dec 2024 = 100),all-urban,4.4,B1 2017-05 and 2018-05,statssa-cpihistory,"page 1, Table B1, row 2018, column May",,complete
+2018-06,74.6,"74,6",none (used = published),74.6,index (Dec 2024 = 100),all-urban,4.5,B1 2017-06 and 2018-06,statssa-cpihistory,"page 1, Table B1, row 2018, column Jun",,complete
+2018-07,75.3,"75,3",none (used = published),75.3,index (Dec 2024 = 100),all-urban,5.2,B1 2017-07 and 2018-07,statssa-cpihistory,"page 1, Table B1, row 2018, column Jul",,complete
+2018-08,75.2,"75,2",none (used = published),75.2,index (Dec 2024 = 100),all-urban,4.9,B1 2017-08 and 2018-08,statssa-cpihistory,"page 1, Table B1, row 2018, column Aug",,complete
+2018-09,75.5,"75,5",none (used = published),75.5,index (Dec 2024 = 100),all-urban,4.9,B1 2017-09 and 2018-09,statssa-cpihistory,"page 1, Table B1, row 2018, column Sep",,complete
+2018-10,75.9,"75,9",none (used = published),75.9,index (Dec 2024 = 100),all-urban,5.1,B1 2017-10 and 2018-10,statssa-cpihistory,"page 1, Table B1, row 2018, column Oct",,complete
+2018-11,76.0,"76,0",none (used = published),76.0,index (Dec 2024 = 100),all-urban,5.1,B1 2017-11 and 2018-11,statssa-cpihistory,"page 1, Table B1, row 2018, column Nov",,complete
+2018-12,75.9,"75,9",none (used = published),75.9,index (Dec 2024 = 100),all-urban,4.5,B1 2017-12 and 2018-12,statssa-cpihistory,"page 1, Table B1, row 2018, column Dec",,complete
+2019-01,75.7,"75,7",none (used = published),75.7,index (Dec 2024 = 100),all-urban,4.0,B1 2018-01 and 2019-01,statssa-cpihistory,"page 1, Table B1, row 2019, column Jan",,complete
+2019-02,76.3,"76,3",none (used = published),76.3,index (Dec 2024 = 100),all-urban,4.0,B1 2018-02 and 2019-02,statssa-cpihistory,"page 1, Table B1, row 2019, column Feb",,complete
+2019-03,77.0,"77,0",none (used = published),77.0,index (Dec 2024 = 100),all-urban,4.6,B1 2018-03 and 2019-03,statssa-cpihistory,"page 1, Table B1, row 2019, column Mar",,complete
+2019-04,77.4,"77,4",none (used = published),77.4,index (Dec 2024 = 100),all-urban,4.3,B1 2018-04 and 2019-04,statssa-cpihistory,"page 1, Table B1, row 2019, column Apr",,complete
+2019-05,77.7,"77,7",none (used = published),77.7,index (Dec 2024 = 100),all-urban,4.6,B1 2018-05 and 2019-05,statssa-cpihistory,"page 1, Table B1, row 2019, column May",,complete
+2019-06,78.0,"78,0",none (used = published),78.0,index (Dec 2024 = 100),all-urban,4.6,B1 2018-06 and 2019-06,statssa-cpihistory,"page 1, Table B1, row 2019, column Jun",,complete
+2019-07,78.2,"78,2",none (used = published),78.2,index (Dec 2024 = 100),all-urban,3.9,B1 2018-07 and 2019-07,statssa-cpihistory,"page 1, Table B1, row 2019, column Jul",,complete
+2019-08,78.5,"78,5",none (used = published),78.5,index (Dec 2024 = 100),all-urban,4.4,B1 2018-08 and 2019-08,statssa-cpihistory,"page 1, Table B1, row 2019, column Aug",,complete
+2019-09,78.6,"78,6",none (used = published),78.6,index (Dec 2024 = 100),all-urban,4.1,B1 2018-09 and 2019-09,statssa-cpihistory,"page 1, Table B1, row 2019, column Sep",,complete
+2019-10,78.6,"78,6",none (used = published),78.6,index (Dec 2024 = 100),all-urban,3.6,B1 2018-10 and 2019-10,statssa-cpihistory,"page 1, Table B1, row 2019, column Oct",,complete
+2019-11,78.7,"78,7",none (used = published),78.7,index (Dec 2024 = 100),all-urban,3.6,B1 2018-11 and 2019-11,statssa-cpihistory,"page 1, Table B1, row 2019, column Nov",,complete
+2019-12,78.9,"78,9",none (used = published),78.9,index (Dec 2024 = 100),all-urban,4.0,B1 2018-12 and 2019-12,statssa-cpihistory,"page 1, Table B1, row 2019, column Dec",,complete
+2020-01,79.2,"79,2",none (used = published),79.2,index (Dec 2024 = 100),all-urban,4.6,B1 2019-01 and 2020-01,statssa-cpihistory,"page 1, Table B1, row 2020, column Jan",,complete
+2020-02,79.9,"79,9",none (used = published),79.9,index (Dec 2024 = 100),all-urban,4.7,B1 2019-02 and 2020-02,statssa-cpihistory,"page 1, Table B1, row 2020, column Feb",,complete
+2020-03,80.2,"80,2",none (used = published),80.2,index (Dec 2024 = 100),all-urban,4.2,B1 2019-03 and 2020-03,statssa-cpihistory,"page 1, Table B1, row 2020, column Mar",,complete
+2020-04,79.8,"79,8",none (used = published),79.8,index (Dec 2024 = 100),all-urban,3.1,B1 2019-04 and 2020-04,statssa-cpihistory,"page 1, Table B1, row 2020, column Apr",,complete
+2020-05,79.2,"79,2",none (used = published),79.2,index (Dec 2024 = 100),all-urban,1.9,B1 2019-05 and 2020-05,statssa-cpihistory,"page 1, Table B1, row 2020, column May",,complete
+2020-06,79.7,"79,7",none (used = published),79.7,index (Dec 2024 = 100),all-urban,2.2,B1 2019-06 and 2020-06,statssa-cpihistory,"page 1, Table B1, row 2020, column Jun",,complete
+2020-07,80.7,"80,7",none (used = published),80.7,index (Dec 2024 = 100),all-urban,3.2,B1 2019-07 and 2020-07,statssa-cpihistory,"page 1, Table B1, row 2020, column Jul",,complete
+2020-08,80.9,"80,9",none (used = published),80.9,index (Dec 2024 = 100),all-urban,3.1,B1 2019-08 and 2020-08,statssa-cpihistory,"page 1, Table B1, row 2020, column Aug",,complete
+2020-09,81.0,"81,0",none (used = published),81.0,index (Dec 2024 = 100),all-urban,3.1,B1 2019-09 and 2020-09,statssa-cpihistory,"page 1, Table B1, row 2020, column Sep",,complete
+2020-10,81.2,"81,2",none (used = published),81.2,index (Dec 2024 = 100),all-urban,3.3,B1 2019-10 and 2020-10,statssa-cpihistory,"page 1, Table B1, row 2020, column Oct",,complete
+2020-11,81.2,"81,2",none (used = published),81.2,index (Dec 2024 = 100),all-urban,3.2,B1 2019-11 and 2020-11,statssa-cpihistory,"page 1, Table B1, row 2020, column Nov",,complete
+2020-12,81.3,"81,3",none (used = published),81.3,index (Dec 2024 = 100),all-urban,3.0,B1 2019-12 and 2020-12,statssa-cpihistory,"page 1, Table B1, row 2020, column Dec",,complete
+2021-01,81.7,"81,7",none (used = published),81.7,index (Dec 2024 = 100),all-urban,3.2,B1 2020-01 and 2021-01,statssa-cpihistory,"page 1, Table B1, row 2021, column Jan",,complete
+2021-02,82.2,"82,2",none (used = published),82.2,index (Dec 2024 = 100),all-urban,2.9,B1 2020-02 and 2021-02,statssa-cpihistory,"page 1, Table B1, row 2021, column Feb",,complete
+2021-03,82.8,"82,8",none (used = published),82.8,index (Dec 2024 = 100),all-urban,3.2,B1 2020-03 and 2021-03,statssa-cpihistory,"page 1, Table B1, row 2021, column Mar",,complete
+2021-04,83.3,"83,3",none (used = published),83.3,index (Dec 2024 = 100),all-urban,4.4,B1 2020-04 and 2021-04,statssa-cpihistory,"page 1, Table B1, row 2021, column Apr",,complete
+2021-05,83.4,"83,4",none (used = published),83.4,index (Dec 2024 = 100),all-urban,5.3,B1 2020-05 and 2021-05,statssa-cpihistory,"page 1, Table B1, row 2021, column May",,complete
+2021-06,83.5,"83,5",none (used = published),83.5,index (Dec 2024 = 100),all-urban,4.8,B1 2020-06 and 2021-06,statssa-cpihistory,"page 1, Table B1, row 2021, column Jun",,complete
+2021-07,84.5,"84,5",none (used = published),84.5,index (Dec 2024 = 100),all-urban,4.7,B1 2020-07 and 2021-07,statssa-cpihistory,"page 1, Table B1, row 2021, column Jul",,complete
+2021-08,84.8,"84,8",none (used = published),84.8,index (Dec 2024 = 100),all-urban,4.8,B1 2020-08 and 2021-08,statssa-cpihistory,"page 1, Table B1, row 2021, column Aug",,complete
+2021-09,85.0,"85,0",none (used = published),85.0,index (Dec 2024 = 100),all-urban,4.9,B1 2020-09 and 2021-09,statssa-cpihistory,"page 1, Table B1, row 2021, column Sep",,complete
+2021-10,85.3,"85,3",none (used = published),85.3,index (Dec 2024 = 100),all-urban,5.0,B1 2020-10 and 2021-10,statssa-cpihistory,"page 1, Table B1, row 2021, column Oct",,complete
+2021-11,85.6,"85,6",none (used = published),85.6,index (Dec 2024 = 100),all-urban,5.4,B1 2020-11 and 2021-11,statssa-cpihistory,"page 1, Table B1, row 2021, column Nov",,complete
+2021-12,86.1,"86,1",none (used = published),86.1,index (Dec 2024 = 100),all-urban,5.9,B1 2020-12 and 2021-12,statssa-cpihistory,"page 1, Table B1, row 2021, column Dec",,complete
+2022-01,86.3,"86,3",none (used = published),86.3,index (Dec 2024 = 100),all-urban,5.6,B1 2021-01 and 2022-01,statssa-cpihistory,"page 1, Table B1, row 2022, column Jan",,complete
+2022-02,86.8,"86,8",none (used = published),86.8,index (Dec 2024 = 100),all-urban,5.6,B1 2021-02 and 2022-02,statssa-cpihistory,"page 1, Table B1, row 2022, column Feb",,complete
+2022-03,87.7,"87,7",none (used = published),87.7,index (Dec 2024 = 100),all-urban,5.9,B1 2021-03 and 2022-03,statssa-cpihistory,"page 1, Table B1, row 2022, column Mar",,complete
+2022-04,88.2,"88,2",none (used = published),88.2,index (Dec 2024 = 100),all-urban,5.9,B1 2021-04 and 2022-04,statssa-cpihistory,"page 1, Table B1, row 2022, column Apr",,complete
+2022-05,88.8,"88,8",none (used = published),88.8,index (Dec 2024 = 100),all-urban,6.5,B1 2021-05 and 2022-05,statssa-cpihistory,"page 1, Table B1, row 2022, column May",,complete
+2022-06,89.8,"89,8",none (used = published),89.8,index (Dec 2024 = 100),all-urban,7.5,B1 2021-06 and 2022-06,statssa-cpihistory,"page 1, Table B1, row 2022, column Jun",,complete
+2022-07,91.1,"91,1",none (used = published),91.1,index (Dec 2024 = 100),all-urban,7.8,B1 2021-07 and 2022-07,statssa-cpihistory,"page 1, Table B1, row 2022, column Jul",,complete
+2022-08,91.3,"91,3",none (used = published),91.3,index (Dec 2024 = 100),all-urban,7.7,B1 2021-08 and 2022-08,statssa-cpihistory,"page 1, Table B1, row 2022, column Aug",,complete
+2022-09,91.4,"91,4",none (used = published),91.4,index (Dec 2024 = 100),all-urban,7.5,B1 2021-09 and 2022-09,statssa-cpihistory,"page 1, Table B1, row 2022, column Sep",,complete
+2022-10,91.7,"91,7",none (used = published),91.7,index (Dec 2024 = 100),all-urban,7.5,B1 2021-10 and 2022-10,statssa-cpihistory,"page 1, Table B1, row 2022, column Oct",,complete
+2022-11,92.0,"92,0",none (used = published),92.0,index (Dec 2024 = 100),all-urban,7.5,B1 2021-11 and 2022-11,statssa-cpihistory,"page 1, Table B1, row 2022, column Nov",,complete
+2022-12,92.3,"92,3",none (used = published),92.3,index (Dec 2024 = 100),all-urban,7.2,B1 2021-12 and 2022-12,statssa-cpihistory,"page 1, Table B1, row 2022, column Dec",,complete
+2023-01,92.2,"92,2",none (used = published),92.2,index (Dec 2024 = 100),all-urban,6.8,B1 2022-01 and 2023-01,statssa-cpihistory,"page 1, Table B1, row 2023, column Jan",,complete
+2023-02,92.9,"92,9",none (used = published),92.9,index (Dec 2024 = 100),all-urban,7.0,B1 2022-02 and 2023-02,statssa-cpihistory,"page 1, Table B1, row 2023, column Feb",,complete
+2023-03,93.9,"93,9",none (used = published),93.9,index (Dec 2024 = 100),all-urban,7.1,B1 2022-03 and 2023-03,statssa-cpihistory,"page 1, Table B1, row 2023, column Mar",,complete
+2023-04,94.2,"94,2",none (used = published),94.2,index (Dec 2024 = 100),all-urban,6.8,B1 2022-04 and 2023-04,statssa-cpihistory,"page 1, Table B1, row 2023, column Apr",,complete
+2023-05,94.4,"94,4",none (used = published),94.4,index (Dec 2024 = 100),all-urban,6.3,B1 2022-05 and 2023-05,statssa-cpihistory,"page 1, Table B1, row 2023, column May",,complete
+2023-06,94.6,"94,6",none (used = published),94.6,index (Dec 2024 = 100),all-urban,5.3,B1 2022-06 and 2023-06,statssa-cpihistory,"page 1, Table B1, row 2023, column Jun",,complete
+2023-07,95.4,"95,4",none (used = published),95.4,index (Dec 2024 = 100),all-urban,4.7,B1 2022-07 and 2023-07,statssa-cpihistory,"page 1, Table B1, row 2023, column Jul",,complete
+2023-08,95.7,"95,7",none (used = published),95.7,index (Dec 2024 = 100),all-urban,4.8,B1 2022-08 and 2023-08,statssa-cpihistory,"page 1, Table B1, row 2023, column Aug",,complete
+2023-09,96.3,"96,3",none (used = published),96.3,index (Dec 2024 = 100),all-urban,5.4,B1 2022-09 and 2023-09,statssa-cpihistory,"page 1, Table B1, row 2023, column Sep",,complete
+2023-10,97.2,"97,2",none (used = published),97.2,index (Dec 2024 = 100),all-urban,6.0,B1 2022-10 and 2023-10,statssa-cpihistory,"page 1, Table B1, row 2023, column Oct",,complete
+2023-11,97.1,"97,1",none (used = published),97.1,index (Dec 2024 = 100),all-urban,5.5,B1 2022-11 and 2023-11,statssa-cpihistory,"page 1, Table B1, row 2023, column Nov",,complete
+2023-12,97.1,"97,1",none (used = published),97.1,index (Dec 2024 = 100),all-urban,5.2,B1 2022-12 and 2023-12,statssa-cpihistory,"page 1, Table B1, row 2023, column Dec",,complete
+2024-01,97.2,"97,2",none (used = published),97.2,index (Dec 2024 = 100),all-urban,5.4,B1 2023-01 and 2024-01,statssa-cpihistory,"page 1, Table B1, row 2024, column Jan",,complete
+2024-02,98.1,"98,1",none (used = published),98.1,index (Dec 2024 = 100),all-urban,5.6,B1 2023-02 and 2024-02,statssa-cpihistory,"page 1, Table B1, row 2024, column Feb",,complete
+2024-03,98.9,"98,9",none (used = published),98.9,index (Dec 2024 = 100),all-urban,5.3,B1 2023-03 and 2024-03,statssa-cpihistory,"page 1, Table B1, row 2024, column Mar",,complete
+2024-04,99.1,"99,1",none (used = published),99.1,index (Dec 2024 = 100),all-urban,5.2,B1 2023-04 and 2024-04,statssa-cpihistory,"page 1, Table B1, row 2024, column Apr",,complete
+2024-05,99.3,"99,3",none (used = published),99.3,index (Dec 2024 = 100),all-urban,5.2,B1 2023-05 and 2024-05,statssa-cpihistory,"page 1, Table B1, row 2024, column May",,complete
+2024-06,99.4,"99,4",none (used = published),99.4,index (Dec 2024 = 100),all-urban,5.1,B1 2023-06 and 2024-06,statssa-cpihistory,"page 1, Table B1, row 2024, column Jun",,complete
+2024-07,99.8,"99,8",none (used = published),99.8,index (Dec 2024 = 100),all-urban,4.6,B1 2023-07 and 2024-07,statssa-cpihistory,"page 1, Table B1, row 2024, column Jul",,complete
+2024-08,99.9,"99,9",none (used = published),99.9,index (Dec 2024 = 100),all-urban,4.4,B1 2023-08 and 2024-08,statssa-cpihistory,"page 1, Table B1, row 2024, column Aug",,complete
+2024-09,100.0,"100,0",none (used = published),100.0,index (Dec 2024 = 100),all-urban,3.8,B1 2023-09 and 2024-09,statssa-cpihistory,"page 1, Table B1, row 2024, column Sep",,complete
+2024-10,99.9,"99,9",none (used = published),99.9,index (Dec 2024 = 100),all-urban,2.8,B1 2023-10 and 2024-10,statssa-cpihistory,"page 1, Table B1, row 2024, column Oct",,complete
+2024-11,99.9,"99,9",none (used = published),99.9,index (Dec 2024 = 100),all-urban,2.9,B1 2023-11 and 2024-11,statssa-cpihistory,"page 1, Table B1, row 2024, column Nov",,complete
+2024-12,100.0,"100,0",none (used = published),100.0,index (Dec 2024 = 100),all-urban,3.0,B1 2023-12 and 2024-12,statssa-cpihistory,"page 1, Table B1, row 2024, column Dec",,complete
+2025-01,100.3,"100,3",none (used = published),100.3,index (Dec 2024 = 100),all-urban,3.2,B1 2024-01 and 2025-01,statssa-cpihistory,"page 1, Table B1, row 2025, column Jan",,complete
+2025-02,101.2,"101,2",none (used = published),101.2,index (Dec 2024 = 100),all-urban,3.2,B1 2024-02 and 2025-02,statssa-cpihistory,"page 1, Table B1, row 2025, column Feb",,complete
+2025-03,101.6,"101,6",none (used = published),101.6,index (Dec 2024 = 100),all-urban,2.7,B1 2024-03 and 2025-03,statssa-cpihistory,"page 1, Table B1, row 2025, column Mar",,complete
+2025-04,101.9,"101,9",none (used = published),101.9,index (Dec 2024 = 100),all-urban,2.8,B1 2024-04 and 2025-04,statssa-cpihistory,"page 1, Table B1, row 2025, column Apr",,complete
+2025-05,102.1,"102,1",none (used = published),102.1,index (Dec 2024 = 100),all-urban,2.8,B1 2024-05 and 2025-05,statssa-cpihistory,"page 1, Table B1, row 2025, column May",,complete
+2025-06,102.4,"102,4",none (used = published),102.4,index (Dec 2024 = 100),all-urban,3.0,B1 2024-06 and 2025-06,statssa-cpihistory,"page 1, Table B1, row 2025, column Jun",,complete
+2025-07,103.3,"103,3",none (used = published),103.3,index (Dec 2024 = 100),all-urban,3.5,B1 2024-07 and 2025-07,statssa-cpihistory,"page 1, Table B1, row 2025, column Jul",,complete
+2025-08,103.2,"103,2",none (used = published),103.2,index (Dec 2024 = 100),all-urban,3.3,B1 2024-08 and 2025-08,statssa-cpihistory,"page 1, Table B1, row 2025, column Aug",,complete
+2025-09,103.4,"103,4",none (used = published),103.4,index (Dec 2024 = 100),all-urban,3.4,B1 2024-09 and 2025-09,statssa-cpihistory,"page 1, Table B1, row 2025, column Sep",,complete
+2025-10,103.5,"103,5",none (used = published),103.5,index (Dec 2024 = 100),all-urban,3.6,B1 2024-10 and 2025-10,statssa-cpihistory,"page 1, Table B1, row 2025, column Oct",,complete
+2025-11,103.4,"103,4",none (used = published),103.4,index (Dec 2024 = 100),all-urban,3.5,B1 2024-11 and 2025-11,statssa-cpihistory,"page 1, Table B1, row 2025, column Nov",,complete
+2025-12,103.6,"103,6",none (used = published),103.6,index (Dec 2024 = 100),all-urban,3.6,B1 2024-12 and 2025-12,statssa-cpihistory,"page 1, Table B1, row 2025, column Dec",,complete
+2026-01,103.8,"103,8",none (used = published),103.8,index (Dec 2024 = 100),all-urban,3.5,B1 2025-01 and 2026-01,statssa-cpihistory,"page 1, Table B1, row 2026, column Jan",,complete
+2026-02,104.2,"104,2",none (used = published),104.2,index (Dec 2024 = 100),all-urban,3.0,B1 2025-02 and 2026-02,statssa-cpihistory,"page 1, Table B1, row 2026, column Feb",,complete
+2026-03,104.8,"104,8",none (used = published),104.8,index (Dec 2024 = 100),all-urban,3.1,B1 2025-03 and 2026-03,statssa-cpihistory,"page 1, Table B1, row 2026, column Mar",,complete
+2026-04,106.0,"106,0",none (used = published),106.0,index (Dec 2024 = 100),all-urban,4.0,B1 2025-04 and 2026-04,statssa-cpihistory,"page 1, Table B1, row 2026, column Apr",,complete
+2026-05,106.7,"106,7",none (used = published),106.7,index (Dec 2024 = 100),all-urban,4.5,B1 2025-05 and 2026-05,statssa-cpihistory,"page 1, Table B1, row 2026, column May",,complete
+2026-06,107.5,"107,5",none (used = published),107.5,index (Dec 2024 = 100),all-urban,5.0,B1 2025-06 and 2026-06,statssa-cpihistory,"page 1, Table B1, row 2026, column Jun",,complete
+2026-07,107.7,"107,7",none (used = published),107.7,index (Dec 2024 = 100),all-urban,4.3,B1 2025-07 and 2026-07,statssa-cpihistory,"page 1, Table B1, row 2026, column Jul",,complete
+2026-08,107.7,"107,7",none (used = published),107.7,index (Dec 2024 = 100),all-urban,4.4,B1 2025-08 and 2026-08,statssa-cpihistory,"page 1, Table B1, row 2026, column Aug",,complete
+2026-09,108.1,"108,1",none (used = published),108.1,index (Dec 2024 = 100),all-urban,4.5,B1 2025-09 and 2026-09,statssa-cpihistory,"page 1, Table B1, row 2026, column Sep",,complete
+2026-10,108.9,"108,9",none (used = published),108.9,index (Dec 2024 = 100),all-urban,5.2,B1 2025-10 and 2026-10,statssa-cpihistory,"page 1, Table B1, row 2026, column Oct",,complete
+2026-11,,,,,index (Dec 2024 = 100),,,,statssa-cpihistory,,,not-yet-published
+2026-12,,,,,index (Dec 2024 = 100),,,,statssa-cpihistory,,,not-yet-published

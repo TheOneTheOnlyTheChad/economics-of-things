@@ -29,3 +29,11 @@ details.explain summary{cursor:pointer;color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chart:focus{outline:2px solid var(--accent)}
 #summary table.wide td:last-child,#summary table.wide th:last-child{min-width:300px}
+.insp{border:1px solid var(--line-strong);background:var(--card);padding:10px 14px;margin:10px 0;position:relative}
+.insp h3{margin:0 0 6px;font:600 16px/1.3 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.insp h4{margin:12px 0 4px;font:600 14px/1.3 var(--display);text-transform:uppercase}
+.insp .close{position:absolute;top:8px;right:8px;min-height:36px}
+.insp li{margin:6px 0;font-size:13px}.insp code{font-size:11px;word-break:break-all}
+.readout button{margin-left:8px;min-height:36px}
+fieldset.strip svg{display:block}
+@media (max-width:480px){.top nav{flex-wrap:wrap}.top nav a{padding:10px 7px}}
